@@ -21,3 +21,5 @@ seo:
 The whale theory mistakes the Zhuangzi for the Shanhaijing. A bestiary entry can, in principle, hide a real animal; a philosophical parable cannot, because its exaggeration is the argument. Zhuangzi needs a creature too big for any net, any pond, any horizon — and a whale, however grand, fits in the ocean.
 
 Still, the theory tells us something true about reading: given a text that measures an animal in thousands of li, we instinctively reach for the biggest thing in nature. The ancients reached in the opposite direction — given the biggest thing in nature, they invented a text to outgrow it.
+
+For the transformation itself and its place in Zhuangzi's parable, see the [Kun-Peng creature entry](/creatures/kun-peng/).
