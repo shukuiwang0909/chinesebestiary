@@ -4,6 +4,15 @@ import Base from '../../layouts/Base.astro';
 import CreatureCard from '../../components/CreatureCard.astro';
 import { CATEGORY_LABELS, CATEGORY_ORDER } from '../../utils/taxonomy';
 
+const CATEGORY_ZH: Record<string, string> = {
+  divine_beast: '神兽',
+  fierce_beast: '凶兽',
+  auspicious_beast: '祥兽',
+  deity: '神',
+  strange_being: '异人',
+  hybrid: '混种',
+};
+
 const creatures = await getCollection('creatures');
 const byCategory = new Map<string, typeof creatures>();
 for (const c of creatures) {
@@ -16,60 +25,535 @@ const groups = CATEGORY_ORDER
   .map(cat => ({
     cat,
     label: CATEGORY_LABELS[cat],
+    zh: CATEGORY_ZH[cat] ?? '',
     items: (byCategory.get(cat) ?? []).sort((a, b) => a.data.id.localeCompare(b.data.id)),
   }));
+
+const categoryCounts = CATEGORY_ORDER
+  .map(cat => ({
+    cat,
+    label: CATEGORY_LABELS[cat],
+    zh: CATEGORY_ZH[cat] ?? '',
+    count: byCategory.get(cat)?.length ?? 0,
+  }))
+  .filter(row => row.count > 0);
+
+const stripTones = (value: string) => {
+  const lowered = value.toLowerCase().replace(/[üǖǘǚǜ]/g, 'v');
+  return lowered
+    .normalize('NFD')
+    .split('')
+    .filter(ch => {
+      const code = ch.charCodeAt(0);
+      return code < 768 || code > 879;
+    })
+    .join('');
+};
+
+const searchRecords = creatures
+  .map(c => {
+    const pinyin = c.data.name.pinyin;
+    const href = `/creatures/${c.data.id}/`;
+    return {
+      id: c.data.id,
+      slug: c.data.id,
+      name: c.data.name.en,
+      en: c.data.name.en,
+      english: c.data.name.en,
+      zh: c.data.name.zh_cn,
+      zh_cn: c.data.name.zh_cn,
+      chinese: c.data.name.zh_cn,
+      pinyin,
+      pinyin_plain: stripTones(pinyin),
+      pinyinPlain: stripTones(pinyin),
+      alt_names: c.data.name.alt_names ?? [],
+      category: c.data.taxonomy.category,
+      categoryLabel: `${CATEGORY_LABELS[c.data.taxonomy.category]} ${CATEGORY_ZH[c.data.taxonomy.category] ?? ''}`.trim(),
+      href,
+      url: href,
+      path: href,
+    };
+  })
+  .sort((a, b) => a.pinyin_plain.localeCompare(b.pinyin_plain) || a.name.localeCompare(b.name));
+
+const pinyinGroups: Array<[string, typeof searchRecords]> = [];
+for (const record of searchRecords) {
+  const letter = (record.pinyin_plain.charAt(0) || '#').toUpperCase();
+  const existing = pinyinGroups.find(([key]) => key === letter);
+  if (existing) existing[1].push(record);
+  else pinyinGroups.push([letter, [record]]);
+}
+pinyinGroups.sort(([a], [b]) => a.localeCompare(b));
+
+const componentModules: Record<string, any> = {
+  ...import.meta.glob('../../components/**/*.astro', { eager: true }),
+  ...import.meta.glob('../../**/CreatureSearch.astro', { eager: true }),
+  ...import.meta.glob('../../**/UpgradeCta.astro', { eager: true }),
+};
+const componentEntries = Object.entries(componentModules);
+const pickComponent = (name: string) => {
+  const hit = componentEntries.find(([path]) => path.endsWith(`/${name}.astro`));
+  return hit ? (hit[1] as any)?.default : undefined;
+};
+const CreatureSearch = pickComponent('CreatureSearch');
+const UpgradeCta = pickComponent('UpgradeCta');
+
+const pageModules = import.meta.glob('../../**/creaturesPage.ts', { eager: true }) as Record<string, any>;
+const creaturesPageModule = Object.values(pageModules)[0] as any;
+const pageData = creaturesPageModule?.default ?? creaturesPageModule;
+const pageSections = Array.isArray(pageData?.sections)
+  ? pageData.sections
+  : Array.isArray(pageData?.SECTIONS)
+    ? pageData.SECTIONS
+    : [];
+const pageText = (id: string, fallback: string) => {
+  const hit = pageSections.find((section: any) =>
+    section && (section.id === id || section.slug === id || section.anchor === id)
+  );
+  if (!hit) return fallback;
+  const value = hit.summary ?? hit.description ?? hit.lede ?? hit.intro;
+  return typeof value === 'string' ? value : fallback;
+};
+const pageIntro = typeof pageData?.intro === 'string' ? pageData.intro : null;
+
+const copy = {
+  overview: pageText('overview', `This is the front door to classic of mountains and seas creatures. The Classic of Mountains and Seas (山海经, Shan Hai Jing) is a composite Chinese text of geography, fauna, ritual, and myth; its creatures range from real animals to composite beings and humanoid peoples. This catalogue is a curated shan hai jing creatures list, not a raw dump: each of the 72 entries here appears in a surviving chapter, has a passage that can be quoted, and has enough visual or cultural material to support a full entry. It also works as a chinese mythology creatures list, and it is built so you can browse chinese mythical creatures by name in English, Chinese characters, or pinyin.`),
+  categories: pageText('categories', `Counts below come from the creature collection and the shared taxonomy, so they stay in sync as entries are added. The kind labels are the same ones used on every card and detail page.`),
+  search: pageText('search', `Search by English name, Chinese characters, or pinyin — tones are optional. The example bái hǔ → 白虎 shows the index convention: romanized name first, Chinese name second.`),
+  entry: pageText('entry', `Every entry is built as a research note, not a bare name. You get the original passage and its chapter, a plain-English translation, a historical illustration when one is available, and a D&D 5E-style stat block for tabletop play.`),
+  continue: pageText('continue', `The catalogue is one door into the bestiary. Follow the constellation map, the Four Perils and Four Divine, the story archive, or the name generators when you need a character or a plot hook.`),
+  faq: pageText('faq', `Short answers to the questions readers ask most often about the Classic of Mountains and Seas and about what this catalogue includes.`),
+};
+
+const faqItems = [
+  {
+    q: '山海经是什么？ What is the Classic of Mountains and Seas?',
+    a: 'The Classic of Mountains and Seas (山海经, Shan Hai Jing) is an ancient Chinese compilation of geography, strange animals, peoples, and myths. It is not a single novel or a modern field guide; it is a layered text that later readers used as a source for Chinese mythology, art, and fiction.',
+  },
+  {
+    q: '这 72 个条目是怎么选出来的？ What is the inclusion standard?',
+    a: 'An entry is included when it has a named passage in a surviving chapter, a clear Chinese name, and enough material to support original text, translation, illustration, and tabletop statistics. The catalogue is selective by design; it is a usable shan hai jing creatures list, not a claim to contain every name in the text.',
+  },
+  {
+    q: '这是一个完整的 chinese mythology creatures list 吗？ Is this list complete?',
+    a: 'No. It is a curated catalogue of 72 entries, not an exhaustive chinese mythology creatures list. It concentrates on creatures from the Classic of Mountains and Seas and on names that English readers are most likely to encounter.',
+  },
+  {
+    q: 'How do I search chinese mythical creatures by name?',
+    a: 'Use the search box above the results. You can type an English name, Chinese characters such as 白虎, or pinyin such as bái hǔ; the search ignores tone marks, so bai hu and bái hǔ both work.',
+  },
+];
+
+const siteBase = Astro.site ?? new URL('https://chinesebestiary.com');
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqItems.map(item => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
+    },
+  })),
+};
+const collectionJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Chinese Mythical Creatures by Name — The Chinese Bestiary',
+  description: 'A searchable catalogue of Classic of Mountains and Seas creatures, with Chinese names, pinyin, translations, historical illustrations, and tabletop statistics.',
+  url: new URL('/creatures/', siteBase).href,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: searchRecords.length,
+    itemListElement: searchRecords.map((record, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: `${record.name} (${record.zh})`,
+      url: new URL(record.href, siteBase).href,
+    })),
+  },
+};
 ---
-<Base title="All Creatures — The Chinese Bestiary" description="Every mythical creature cataloged in the Classic of Mountains and Seas (山海经): original texts, new translations, historical illustrations, and D&D 5E stat blocks." image="/images/creatures/nine-tailed-fox.jpg" wide={true}>
-  <h2>All Creatures <span class="zh">神兽总目</span></h2>
+
+<Base title='All Creatures — The Chinese Bestiary' description='Every mythical creature cataloged in the Classic of Mountains and Seas (山海经): original texts, new translations, historical illustrations, and D&D 5E stat blocks.' image='/images/creatures/nine-tailed-fox.jpg' wide={true}>
+  <h2>All Creatures <span class='zh'>神兽总目</span></h2>
   <p>Every entry in the bestiary, grouped by kind. Looking for something specific? Search any name in the box above.</p>
-  <nav class="toc" aria-label="Jump to category">
+  <p class='hero-actions'><a class='button' href='#search-by-name'>Search by name or pinyin ↓</a></p>
+
+  <section id='overview' class='page-section'>
+    <h2 class='section-heading'>总目是什么：山海经与这 72 个条目的取舍范围</h2>
+    <p>{copy.overview}</p>
+    {pageIntro && <p>{pageIntro}</p>}
+  </section>
+
+  <section id='browse-by-category' class='page-section'>
+    <h2 class='section-heading'>按类浏览：神兽、凶兽、祥兽、神、异人各多少条</h2>
+    <p class='category-summary'>
+      <strong>{creatures.length}</strong> entries in the current catalogue, grouped by the taxonomy used across the site:
+      {categoryCounts.map((row, i) => (
+        <span>{i > 0 ? ' · ' : ''}<a href={`#${row.cat}`}>{row.label} <span class='zh'>{row.zh}</span> <strong>{row.count}</strong></a></span>
+      ))}
+    </p>
+    <p>{copy.categories}</p>
+    <nav class='toc' aria-label='Jump to category'>
+      {groups.map(g => (
+        <a href={`#${g.cat}`} class='toc-pill' data-category={g.cat}>
+          {g.label} <span class='zh'>{g.zh}</span> <span class='toc-count'>{g.items.length}</span>
+        </a>
+      ))}
+    </nav>
     {groups.map(g => (
-      <a href={`#${g.cat}`} class="toc-pill" data-category={g.cat}>
-        {g.label} <span class="toc-count">{g.items.length}</span>
-      </a>
+      <section id={g.cat}>
+        <h3 class='cat-heading' data-category={g.cat}>{g.label} <span class='zh'>{g.zh}</span></h3>
+        <div class='grid'>
+          {g.items.map(c => <CreatureCard creature={c} />)}
+        </div>
+      </section>
     ))}
-  </nav>
-  {groups.map(g => (
-    <section id={g.cat}>
-      <h3 class="cat-heading" data-category={g.cat}>{g.label}</h3>
-      <div class="grid">
-        {g.items.map(c => <CreatureCard creature={c} />)}
-      </div>
-    </section>
-  ))}
+  </section>
+
+  <section id='search-by-name' class='page-section'>
+    <h2 class='section-heading'>按名称检索与拼音索引（bái hǔ → 白虎）</h2>
+    <p class='pinyin-example'>bái hǔ → 白虎</p>
+    <p>{copy.search}</p>
+    <div class='search-and-index'>
+      <details class='pinyin-index'>
+        <summary><span class='zh'>拼音索引</span> Pinyin index A–Z <span class='pinyin-example-inline'>bái hǔ → 白虎</span></summary>
+        <div class='pinyin-columns'>
+          {pinyinGroups.map(([letter, items]) => (
+            <div class='pinyin-group'>
+              <h4>{letter}</h4>
+              <ul>
+                {items.map(record => (
+                  <li>
+                    <a href={record.href}>
+                      <span class='pinyin'>{record.pinyin}</span> → <span class='zh'>{record.zh}</span> <span class='en'>{record.name}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </details>
+
+      {CreatureSearch ? (
+        <CreatureSearch
+          creatures={creatures}
+          records={searchRecords}
+          items={searchRecords}
+          entries={searchRecords}
+          searchRecords={searchRecords}
+          searchIndex={searchRecords}
+          placeholder='Try bái hǔ, 白虎, or White Tiger'
+        />
+      ) : (
+        <div class='creature-search-fallback' data-creature-search>
+          <label for='creature-search-input'>Search by English name, Chinese name, or pinyin</label>
+          <input id='creature-search-input' data-creature-search-input type='search' placeholder='Try bái hǔ, 白虎, or White Tiger' autocomplete='off' />
+          <p class='search-status' data-creature-search-status aria-live='polite'>Showing all {searchRecords.length} entries. Type a name to narrow the list.</p>
+          <div class='search-results' data-creature-search-results>
+            {searchRecords.map(record => (
+              <a class='search-result' href={record.href}>
+                <span class='search-result-names'>
+                  <strong>{record.name}</strong>
+                  <span class='zh'>{record.zh}</span>
+                  <em>{record.pinyin}</em>
+                </span>
+                <span class='search-result-badge'>{record.categoryLabel}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <div class='upgrade-slot'>
+    {UpgradeCta ? (
+      <UpgradeCta source='creatures' context='creature-search' />
+    ) : (
+      <aside class='upgrade-fallback' aria-label='Upgrade'>
+        <p><strong>Go deeper into the bestiary.</strong> The search result is the end of the free path; the full plan adds the complete entry toolkit, story links, and the constellation map.</p>
+        <p><a href='/pricing/'>See the plans →</a></p>
+      </aside>
+    )}
+  </div>
+
+  <section id='entry-anatomy' class='page-section'>
+    <h2 class='section-heading'>每个条目包含什么：原文、译文、历史图、跑团数值</h2>
+    <p>{copy.entry}</p>
+    <ul class='entry-parts'>
+      <li><strong>原文 Source text</strong> — the passage, its chapter, and a note on where it sits in the Classic.</li>
+      <li><strong>译文 Translation</strong> — a plain-English rendering written for readers who do not read Classical Chinese.</li>
+      <li><strong>历史图 Historical image</strong> — a public-domain illustration when one survives, with the source named.</li>
+      <li><strong>跑团数值 Tabletop statistics</strong> — a D&amp;D 5E-style stat block you can copy into a session.</li>
+    </ul>
+  </section>
+
+  <section id='continue' class='page-section'>
+    <h2 class='section-heading'>从这里继续：星图、四凶四灵、故事与名字生成器</h2>
+    <p>{copy.continue}</p>
+    <div class='continue-grid'>
+      <a href='/constellation/'><strong>星图 Constellation Map</strong><span>See the creatures mapped to the night sky.</span></a>
+      <a href='/four-perils/'><strong>四凶 Four Perils</strong><span>The four troublemakers of Chinese myth.</span></a>
+      <a href='/four-divine/'><strong>四灵 Four Divine</strong><span>The four auspicious guardians.</span></a>
+      <a href='/four-symbols/'><strong>四象 Four Symbols</strong><span>The directional symbols behind the constellations.</span></a>
+      <a href='/stories/'><strong>故事 Stories</strong><span>Narratives that put the bestiary in motion.</span></a>
+      <a href='/name-generator/'><strong>名字生成器 Name Generator</strong><span>Generate a xianxia or cultivator name.</span></a>
+    </div>
+  </section>
+
+  <section id='faq' class='page-section'>
+    <h2 class='section-heading'>常见问题：山海经是什么、条目收录标准</h2>
+    <p>{copy.faq}</p>
+    <div class='faq-list'>
+      {faqItems.map(item => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+
+  <script type='application/ld+json' set:html={JSON.stringify(faqJsonLd)} />
+  <script type='application/ld+json' set:html={JSON.stringify(collectionJsonLd)} />
+  <script is:inline define:vars={{ searchRecords }}>
+    (function () {
+      function init() {
+        var root = document.querySelector('[data-creature-search]');
+        if (!root) return;
+        var input = root.querySelector('[data-creature-search-input]');
+        var resultsEl = root.querySelector('[data-creature-search-results]');
+        var statusEl = root.querySelector('[data-creature-search-status]');
+        if (!input || !resultsEl || !statusEl) return;
+
+        function normalize(value) {
+          return String(value || '')
+            .toLowerCase()
+            .replace(/[üǖǘǚǜ]/g, 'v')
+            .normalize('NFD')
+            .split('')
+            .filter(function (ch) {
+              var code = ch.charCodeAt(0);
+              return code < 768 || code > 879;
+            })
+            .join('');
+        }
+        function searchable(record) {
+          return [
+            record.name,
+            record.en,
+            record.english,
+            record.zh,
+            record.zh_cn,
+            record.chinese,
+            record.pinyin,
+            record.pinyin_plain,
+            (record.alt_names || []).join(' ')
+          ].join(' ');
+        }
+        function resultNode(record) {
+          var link = document.createElement('a');
+          link.className = 'search-result';
+          link.href = record.href || record.url || record.path;
+          var names = document.createElement('span');
+          names.className = 'search-result-names';
+          var strong = document.createElement('strong');
+          strong.textContent = record.name || record.english || record.en;
+          names.appendChild(strong);
+          var zh = document.createElement('span');
+          zh.className = 'zh';
+          zh.textContent = record.zh || record.chinese || record.zh_cn;
+          names.appendChild(zh);
+          var py = document.createElement('em');
+          py.textContent = record.pinyin;
+          names.appendChild(py);
+          var badge = document.createElement('span');
+          badge.className = 'search-result-badge';
+          badge.textContent = record.categoryLabel || record.category;
+          link.appendChild(names);
+          link.appendChild(badge);
+          return link;
+        }
+        function render(query) {
+          var q = normalize(query);
+          var list = q
+            ? searchRecords.filter(function (record) {
+                return normalize(searchable(record)).indexOf(q) !== -1;
+              })
+            : searchRecords;
+          resultsEl.innerHTML = '';
+          if (!list.length) {
+            var empty = document.createElement('p');
+            empty.className = 'search-empty';
+            empty.textContent = 'No entry matches that name. Try a Chinese character, pinyin without tones, or an English name.';
+            resultsEl.appendChild(empty);
+            statusEl.textContent = 'No entries match “' + query + '”.';
+            return;
+          }
+          var frag = document.createDocumentFragment();
+          list.forEach(function (record) { frag.appendChild(resultNode(record)); });
+          resultsEl.appendChild(frag);
+          statusEl.textContent = q
+            ? list.length + (list.length === 1 ? ' entry matches ' : ' entries match ') + '“' + query + '”.'
+            : 'Showing all ' + list.length + ' entries. Type a name to narrow the list.';
+        }
+        input.addEventListener('input', function () { render(input.value.trim()); });
+        render('');
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
 </Base>
 
 <style>
-  .toc { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.2rem 0 2rem; padding: 0; }
-  .toc-pill {
-    display: inline-flex; align-items: center; gap: 0.5rem;
-    padding: 0.3rem 0.85rem; border-radius: 2rem;
-    font-size: 0.82rem; text-decoration: none;
-    border: 1.5px solid var(--pill-color, var(--gold));
-    color: var(--pill-color, var(--gold));
+  .page-section { margin: 2.5rem 0; }
+  .section-heading { margin-top: 2.8rem; }
+  .hero-actions { margin: 1rem 0 0; }
+  .hero-actions .button {
+    display: inline-block; padding: 0.55rem 1rem;
+    border: 1.5px solid var(--gold); border-radius: 3px;
+    color: var(--ink); text-decoration: none; font-size: 0.9rem;
     transition: background 0.15s, color 0.15s;
   }
-  .toc-pill:hover { background: var(--pill-color, var(--gold)); color: #fff; }
-  .toc-pill[data-category="divine_beast"]     { --pill-color: var(--cat-divine); }
-  .toc-pill[data-category="fierce_beast"]     { --pill-color: var(--cat-fierce); }
-  .toc-pill[data-category="auspicious_beast"] { --pill-color: var(--cat-auspicious); }
-  .toc-pill[data-category="deity"]            { --pill-color: var(--cat-deity); }
-  .toc-pill[data-category="strange_being"]    { --pill-color: var(--cat-strange); }
-  .toc-pill[data-category="hybrid"]           { --pill-color: var(--cat-hybrid); }
-  .toc-count { font-size: 0.75rem; opacity: 0.7; }
+  .hero-actions .button:hover { background: var(--gold); color: #fff; }
 
-  .cat-heading {
-    border-left: 4px solid var(--cat-color, var(--gold));
-    border-bottom: none;
-    padding-left: 0.7rem;
-    margin-bottom: 0.8rem;
+  .category-summary {
+    margin: 0 0 0.5rem;
+    font-size: 0.92rem;
+    color: var(--mist);
+    line-height: 1.8;
   }
-  .cat-heading[data-category="divine_beast"]     { --cat-color: var(--cat-divine); }
-  .cat-heading[data-category="fierce_beast"]     { --cat-color: var(--cat-fierce); }
-  .cat-heading[data-category="auspicious_beast"] { --cat-color: var(--cat-auspicious); }
-  .cat-heading[data-category="deity"]            { --cat-color: var(--cat-deity); }
-  .cat-heading[data-category="strange_being"]    { --cat-color: var(--cat-strange); }
-  .cat-heading[data-category="hybrid"]           { --cat-color: var(--cat-hybrid); }
+  .category-summary a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+  .category-summary a:hover { color: var(--vermillion); }
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 1.25rem; margin: 0 0 2.5rem; }
+  .pinyin-example {
+    display: inline-block;
+    margin: 0.2rem 0 0.8rem;
+    padding: 0.3rem 0.75rem;
+    border: 1px solid #e0d9c8;
+    border-left: 3px solid var(--gold);
+    background: #fffdf7;
+    border-radius: 0 3px 3px 0;
+    font-size: 1rem;
+  }
+  .search-and-index { margin: 1rem 0 0; }
+  .pinyin-index {
+    margin: 0 0 1rem;
+    border: 1px solid #e0d9c8;
+    border-radius: 4px;
+    background: #fff;
+    padding: 0.6rem 0.8rem;
+  }
+  .pinyin-index summary { cursor: pointer; font-size: 0.9rem; color: var(--ink); }
+  .pinyin-example-inline { color: var(--mist); font-size: 0.82rem; margin-left: 0.4rem; }
+  .pinyin-columns { columns: 2; column-gap: 1.5rem; margin-top: 0.8rem; }
+  .pinyin-group { break-inside: avoid; margin: 0 0 0.8rem; }
+  .pinyin-group h4 { margin: 0 0 0.2rem; font-family: 'Cinzel', Georgia, serif; font-size: 0.8rem; color: var(--gold); border: none; }
+  .pinyin-group ul { list-style: none; margin: 0; padding: 0; }
+  .pinyin-group li { margin: 0.12rem 0; font-size: 0.82rem; line-height: 1.5; }
+  .pinyin-group a { color: var(--ink); text-decoration: none; }
+  .pinyin-group a:hover { color: var(--vermillion); }
+  .pinyin-group .pinyin { color: var(--mist); }
+  .pinyin-group .en { color: #aaa; font-size: 0.78rem; }
+
+  .creature-search-fallback {
+    border: 1px solid #e0d9c8;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 4px;
+  }
+  .creature-search-fallback label {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--mist);
+    margin-bottom: 0.35rem;
+  }
+  .creature-search-fallback input[type='search'] {
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    font-size: 1rem;
+    border: 1.5px solid #d8cfb8;
+    border-radius: 3px;
+    background: #fffdf7;
+    color: var(--ink);
+  }
+  .creature-search-fallback input[type='search']:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+  .search-status { font-size: 0.8rem; color: var(--mist); margin: 0.55rem 0; }
+  .search-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.5rem;
+    max-height: 26rem;
+    overflow: auto;
+    padding-right: 0.2rem;
+  }
+  .search-result {
+    display: flex; flex-direction: column; gap: 0.25rem;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid #ede7d4;
+    border-radius: 3px;
+    background: #fffdf7;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .search-result:hover { border-color: var(--gold); background: #fff; }
+  .search-result-names { display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: baseline; }
+  .search-result-names strong { font-size: 0.86rem; }
+  .search-result-names .zh { font-size: 0.82rem; color: var(--mist); }
+  .search-result-names em { font-size: 0.76rem; color: #aaa; }
+  .search-result-badge { font-size: 0.72rem; color: var(--vermillion); font-weight: 600; }
+  .search-empty { grid-column: 1 / -1; font-size: 0.88rem; color: var(--mist); margin: 0.4rem 0; }
+
+  .upgrade-slot { margin: 1.5rem 0 2.5rem; }
+  .upgrade-fallback {
+    border: 1px solid #e0d9c8;
+    border-left: 4px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    background: #fffdf7;
+    padding: 0.9rem 1rem;
+  }
+  .upgrade-fallback p { margin: 0.25rem 0; font-size: 0.9rem; }
+  .upgrade-fallback a { color: var(--vermillion); font-weight: 600; }
+
+  .entry-parts { margin: 1rem 0; padding-left: 1.2rem; }
+  .entry-parts li { margin: 0.45rem 0; }
+
+  .continue-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0.7rem;
+    margin: 1rem 0 0;
+  }
+  .continue-grid a {
+    display: flex; flex-direction: column; gap: 0.15rem;
+    padding: 0.7rem 0.8rem;
+    border: 1px solid #e0d9c8;
+    border-radius: 3px;
+    background: #fffdf7;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .continue-grid a:hover { border-color: var(--gold); background: #fff; }
+  .continue-grid strong { font-size: 0.88rem; }
+  .continue-grid span { font-size: 0.8rem; color: var(--mist); }
+
+  .faq-list details {
+    border-bottom: 1px solid #e0d9c8;
+    padding: 0.65rem 0;
+  }
+  .faq-list summary { cursor: pointer; font-weight: 600; font-size: 0.92rem; }
+  .faq-list p { margin: 0.55rem 0 0; font-size: 0.9rem; color: #444; }
+
+  @media (max-width: 46rem) {
+    .pinyin-columns { columns: 1; }
+    .search-results { grid-template-columns: 1fr; }
+  }
 </style>
