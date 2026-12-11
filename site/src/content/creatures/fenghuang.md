@@ -67,6 +67,8 @@ For all the name "Chinese phoenix," the two birds are near opposites. The Wester
 
 From the Han dynasty onward, dragon and phoenix moved as a matched set. Where the dragon came to stand for the emperor — yang, authority, the east — the fenghuang settled onto the empress: her coronet was a phoenix crown (*fengguan* 凤冠), her ceremonial robes embroidered with the bird in flight. The idiom "dragon and phoenix bring blessing" (*longfeng chengxiang* 龙凤呈祥) became the standard wish for weddings, anniversaries, and imperial harmony. Unlike the dragon, which China shares with half of Asia, the phoenix-empress pairing is entirely domestic — five thousand years of court portraiture compressed into one image.
 
+The dragon's own brood, the nine sons, dispersed into the furniture of the empire — the smoke-loving [suanni 狻猊](/creatures/suanni) settling onto incense burners, its brothers onto bell handles and bridge rails — but none of them ever took the empress's crown from the fenghuang.
+
 ---
 
 > 🎲 **D&D 5E**: See the full stat block in the lore box below. CR 12 celestial (auspicious great bird), lawful good.
