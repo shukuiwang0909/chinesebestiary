@@ -1,0 +1,185 @@
+---
+/**
+ * UpgradeCta — the upgrade step of the /creatures conversion sequence:
+ * land on the tool -> use the tool (search / browse) -> get a result -> upgrade.
+ *
+ * Placement contract: render this directly after the search and result region,
+ * so the offer appears only once the visitor has a result in hand.
+ *
+ * No price is authored here. Every amount comes from `getPlanContract()`, which
+ * reads the site's plan / payment contract. When the repository has no plan
+ * contract the CTA still renders, but with no price, amount or placeholder.
+ */
+import { getPlanContract } from '../../utils/planPrices';
+import type { PlanPrice } from '../../utils/planPrices';
+
+interface Props {
+  eyebrow?: string;
+  heading?: string;
+  description?: string;
+  /** Optional override for the upgrade link; otherwise the contract entrypoint is used. */
+  href?: string;
+  id?: string;
+}
+
+const {
+  eyebrow = 'Go further 更进一步',
+  heading = 'Unlock the full bestiary',
+  description = 'The search above shows what is inside. Upgrading opens every entry in full: the original Classical Chinese passage, the English translation, historical illustrations and D&D 5E stat blocks — plus the constellation map and the story archive.',
+  href,
+  id = 'upgrade',
+} = Astro.props;
+
+const contract = getPlanContract();
+const plans: PlanPrice[] = contract?.plans ?? [];
+const ctaHref: string | null = href ?? contract?.entrypoint ?? null;
+const headingId = `${id}-heading`;
+
+function formatPrice(plan: PlanPrice): string {
+  const amount = plan.price;
+  const fractionDigits = Number.isInteger(amount) ? 0 : 2;
+
+  if (plan.currency && /^[A-Z]{3}$/.test(plan.currency)) {
+    try {
+      return new Intl.NumberFormat('en', {
+        style: 'currency',
+        currency: plan.currency,
+        minimumFractionDigits: fractionDigits,
+        maximumFractionDigits: fractionDigits,
+      }).format(amount);
+    } catch {
+      // Fall through to the bare amount below.
+    }
+  }
+
+  return String(amount);
+}
+
+function planDetail(plan: PlanPrice): string | null {
+  return plan.interval ? `per ${plan.interval}` : null;
+}
+---
+
+<section
+  id={id}
+  class="upgrade-cta"
+  data-cta-placement="post-result"
+  data-has-price={plans.length > 0 ? 'true' : 'false'}
+  aria-labelledby={headingId}
+>
+  <div class="upgrade-copy">
+    <p class="upgrade-eyebrow">{eyebrow}</p>
+    <h3 class="upgrade-heading" id={headingId}>{heading}</h3>
+    <p class="upgrade-desc">{description}</p>
+    {ctaHref && <a class="upgrade-link" href={ctaHref}>See the plans →</a>}
+  </div>
+
+  {plans.length > 0 && (
+    <ul class="upgrade-plans" aria-label="Plans">
+      {plans.map((plan) => (
+        <li class="upgrade-plan">
+          <span class="upgrade-plan-name">{plan.name}</span>
+          <span class="upgrade-plan-price">{formatPrice(plan)}</span>
+          {planDetail(plan) && <span class="upgrade-plan-detail">{planDetail(plan)}</span>}
+        </li>
+      ))}
+    </ul>
+  )}
+</section>
+
+<style>
+  .upgrade-cta {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 1.75rem;
+    align-items: center;
+    background:
+      radial-gradient(ellipse at 0% 0%, rgba(184, 147, 61, 0.16) 0%, transparent 55%),
+      linear-gradient(135deg, #0e0c1c 0%, #1a1030 100%);
+    border: 1px solid rgba(184, 147, 61, 0.28);
+    border-radius: 6px;
+    padding: 1.75rem 1.5rem;
+    margin: 0 0 2rem;
+    color: #faf8f3;
+  }
+  .upgrade-cta[data-has-price='false'] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .upgrade-eyebrow {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--gold);
+    margin: 0 0 0.5rem;
+  }
+  .upgrade-heading {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 1.2rem;
+    color: #faf8f3;
+    margin: 0 0 0.6rem;
+    border: none;
+    padding: 0;
+  }
+  .upgrade-desc {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: rgba(250, 248, 243, 0.8);
+    margin: 0 0 0.9rem;
+    max-width: 46rem;
+  }
+  .upgrade-link {
+    display: inline-block;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    background: var(--vermillion, #8c2b1c);
+    color: #faf8f3;
+    border-radius: 3px;
+    padding: 0.55rem 1.1rem;
+    transition: background 0.15s;
+  }
+  .upgrade-link:hover { background: #a5301f; }
+
+  .upgrade-plans {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .upgrade-plan {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 0.6rem;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(184, 147, 61, 0.25);
+    border-radius: 4px;
+    padding: 0.6rem 0.8rem;
+  }
+  .upgrade-plan-name {
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+    color: rgba(250, 248, 243, 0.85);
+  }
+  .upgrade-plan-price {
+    margin-left: auto;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.95rem;
+    color: var(--gold-light, #e6cf92);
+  }
+  .upgrade-plan-detail {
+    font-size: 0.75rem;
+    color: rgba(250, 248, 243, 0.55);
+  }
+
+  @media (max-width: 46rem) {
+    .upgrade-cta {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.25rem;
+      padding: 1.4rem 1.1rem;
+    }
+  }
+</style>
