@@ -1,0 +1,324 @@
+---
+import { CATEGORY_LABELS, CATEGORY_ORDER } from '../../utils/taxonomy';
+import { buildPinyinIndex, toSearchEntries } from '../../utils/creatureSearch';
+import type { CreatureSearchInput } from '../../utils/creatureSearch';
+
+interface Props {
+  /** JSON-serializable creature records from the `creatures` content collection. */
+  creatures: CreatureSearchInput[];
+  id?: string;
+  placeholder?: string;
+  allLabel?: string;
+  showIndex?: boolean;
+}
+
+const {
+  creatures = [],
+  id = 'creature-search',
+  placeholder = '',
+  allLabel = 'All',
+  showIndex = true,
+} = Astro.props;
+
+const entries = toSearchEntries(creatures);
+const index = buildPinyinIndex(creatures);
+const categories = CATEGORY_ORDER.filter((category) =>
+  entries.some((entry) => entry.category === category),
+);
+
+const counts = new Map<string, number>();
+for (const entry of entries) {
+  if (!entry.category) continue;
+  counts.set(entry.category, (counts.get(entry.category) ?? 0) + 1);
+}
+
+const payload = entries.map((entry) => ({
+  id: entry.id,
+  slug: entry.slug,
+  title: entry.title,
+  pinyin: entry.pinyin,
+  pinyinPlain: entry.pinyinPlain,
+  aliases: entry.aliases,
+  category: entry.category,
+  href: entry.href,
+}));
+
+const payloadJson = JSON.stringify(payload).replace(/</g, '\\u003c');
+const hasResultsSlot = Astro.slots.has('results');
+---
+
+<div class="creature-search" data-creature-search id={id}>
+  <form class="cs-controls" role="search" data-creature-search-form>
+    <label class="cs-field">
+      <input
+        type="search"
+        class="cs-input"
+        data-creature-search-input
+        placeholder={placeholder}
+        autocomplete="off"
+        spellcheck="false"
+        aria-label={placeholder || 'Search'}
+      />
+    </label>
+    {categories.length > 0 && (
+      <div class="cs-filters" role="group" aria-label="Filter">
+        <button type="button" class="cs-chip" data-creature-search-category="all" aria-pressed="true">
+          {allLabel}
+        </button>
+        {categories.map((category) => (
+          <button
+            type="button"
+            class="cs-chip"
+            data-creature-search-category={category}
+            data-category={category}
+            aria-pressed="false"
+          >
+            {CATEGORY_LABELS[category] ?? category}
+            <span class="cs-chip-count">{counts.get(category) ?? 0}</span>
+          </button>
+        ))}
+      </div>
+    )}
+  </form>
+
+  <div class="cs-results" data-creature-search-results>
+    {hasResultsSlot ? (
+      <slot name="results" />
+    ) : (
+      <ul class="cs-fallback">
+        {entries.map((entry) => (
+          <li class="cs-result" data-creature-id={entry.id}>
+            <a href={entry.href}>
+              <span class="cs-zh">{entry.title}</span>
+              <span class="cs-pinyin">{entry.pinyin || entry.pinyinPlain}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+
+  {showIndex && index.length > 0 && (
+    <nav class="cs-index" aria-label="Pinyin index">
+      {index.map((group) => (
+        <section class="cs-index-group" data-index-letter={group.letter}>
+          <h3 class="cs-index-letter">{group.letter}</h3>
+          <ul class="cs-index-list">
+            {group.rows.map((row) => (
+              <li class="cs-index-row" data-creature-id={row.id}>
+                <a href={row.href}>
+                  <span class="cs-pinyin">{row.pinyin}</span>
+                  <span class="cs-arrow" aria-hidden="true">→</span>
+                  <span class="cs-zh">{row.title}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </nav>
+  )}
+
+  <script type="application/json" data-creature-search-data is:inline set:html={payloadJson} />
+</div>
+
+<style>
+  .creature-search {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-family: inherit;
+  }
+  .cs-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+  }
+  .cs-field {
+    flex: 1 1 16rem;
+    display: block;
+  }
+  .cs-input {
+    width: 100%;
+    padding: 0.55rem 0.8rem;
+    font: inherit;
+    font-size: 0.95rem;
+    color: var(--ink, #1a1a2e);
+    background: #fff;
+    border: 1.5px solid #e0d9c8;
+    border-radius: 3px;
+  }
+  .cs-input:focus {
+    outline: none;
+    border-color: var(--gold, #b8933d);
+  }
+  .cs-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .cs-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.28rem 0.7rem;
+    font: inherit;
+    font-size: 0.78rem;
+    color: var(--gold, #b8933d);
+    background: #fff;
+    border: 1.5px solid currentColor;
+    border-radius: 2rem;
+    cursor: pointer;
+  }
+  .cs-chip[aria-pressed='true'] {
+    color: #fff;
+    background: var(--gold, #b8933d);
+  }
+  .cs-chip[data-category='divine_beast'] { color: var(--cat-divine, #b8933d); }
+  .cs-chip[data-category='fierce_beast'] { color: var(--cat-fierce, #b23a2e); }
+  .cs-chip[data-category='auspicious_beast'] { color: var(--cat-auspicious, #c98b1f); }
+  .cs-chip[data-category='deity'] { color: var(--cat-deity, #4a5fa5); }
+  .cs-chip[data-category='strange_being'] { color: var(--cat-strange, #4f7a52); }
+  .cs-chip[data-category='hybrid'] { color: var(--cat-hybrid, #7a4f8a); }
+  .cs-chip[aria-pressed='true'] { color: #fff; }
+  .cs-chip-count {
+    font-size: 0.72rem;
+    opacity: 0.65;
+  }
+  .cs-fallback {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.9rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cs-result a {
+    display: inline-flex;
+    gap: 0.35rem;
+    align-items: baseline;
+    text-decoration: none;
+    color: var(--ink, #1a1a2e);
+  }
+  .cs-zh {
+    font-family: 'Noto Serif SC', serif;
+  }
+  .cs-pinyin {
+    font-size: 0.82rem;
+    color: #7b7466;
+  }
+  .cs-index {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    border-top: 1px solid #e0d9c8;
+    padding-top: 1rem;
+  }
+  .cs-index-letter {
+    font-size: 0.85rem;
+    letter-spacing: 0.14em;
+    margin: 0 0 0.35rem;
+    color: var(--gold, #b8933d);
+    border: none;
+    padding: 0;
+  }
+  .cs-index-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cs-index-row a {
+    display: inline-flex;
+    gap: 0.3rem;
+    align-items: baseline;
+    text-decoration: none;
+    color: var(--ink, #1a1a2e);
+    font-size: 0.85rem;
+  }
+  .cs-index-row a:hover .cs-zh,
+  .cs-index-row a:hover .cs-pinyin {
+    color: var(--gold, #b8933d);
+  }
+  .cs-arrow {
+    color: #b3ab99;
+    font-size: 0.75rem;
+  }
+</style>
+
+<style is:global>
+  [data-creature-search-results] [hidden] {
+    display: none !important;
+  }
+</style>
+
+<script>
+  import { searchCreatures } from '../../utils/creatureSearch';
+
+  const roots = document.querySelectorAll('[data-creature-search]');
+
+  roots.forEach((root) => {
+    const dataEl = root.querySelector('script[data-creature-search-data]');
+    const form = root.querySelector('[data-creature-search-form]');
+    const input = root.querySelector('[data-creature-search-input]');
+    const results = root.querySelector('[data-creature-search-results]');
+    const chips = Array.from(root.querySelectorAll('[data-creature-search-category]'));
+    if (!dataEl || !input || !results) return;
+
+    let creatures = [];
+    try {
+      creatures = JSON.parse(dataEl.textContent || '[]');
+    } catch (error) {
+      creatures = [];
+    }
+    if (!Array.isArray(creatures)) creatures = [];
+
+    const items = Array.from(results.querySelectorAll('[data-creature-id]'));
+    let category = 'all';
+
+    const apply = () => {
+      const matched = searchCreatures(creatures, input.value, { category });
+      const visible = new Set(matched.map((entry) => entry.id));
+      items.forEach((item) => {
+        item.hidden = !visible.has(item.getAttribute('data-creature-id') || '');
+      });
+      results.dispatchEvent(
+        new CustomEvent('creature-search:results', {
+          bubbles: true,
+          detail: { query: input.value, category, ids: Array.from(visible) },
+        }),
+      );
+    };
+
+    const setCategory = (next) => {
+      category = next || 'all';
+      chips.forEach((chip) => {
+        const value = chip.getAttribute('data-creature-search-category') || 'all';
+        chip.setAttribute('aria-pressed', value === category ? 'true' : 'false');
+      });
+      apply();
+    };
+
+    input.addEventListener('input', apply);
+    input.addEventListener('search', apply);
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const value = chip.getAttribute('data-creature-search-category') || 'all';
+        setCategory(category === value && value !== 'all' ? 'all' : value);
+      });
+    });
+
+    if (form) {
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        apply();
+      });
+    }
+
+    apply();
+  });
+</script>
