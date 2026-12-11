@@ -64,7 +64,7 @@ The catalogue was never just reference. In the old logic, to name a demon correc
 
 ## The Sage's Omen
 
-Like the qilin, Bai Ze appears only to a ruler whose virtue has ordered the world — the beast on the shore is heaven's stamp on the emperor's reign. Later ages kept the discernment and dropped the zoology: the Ming imperial guard carried a Bai Ze banner as the emblem of judgment that sees through deception, and magistrates adopted the beast as patron. Across the sea, Japan received it as the hakutaku — same white body, same encyclopedic smirk, now dosing out diagnoses of demons — while in the Chinese-speaking world, the name survives wherever someone needs a mascot for knowing things cold. This website is, structurally speaking, a Bai Ze Tu; it seems only right to thank the beast on its own page.
+Like the qilin, Bai Ze appears only to a ruler whose virtue has ordered the world — the beast on the shore is heaven's stamp on the emperor's reign. Later ages kept the discernment and dropped the zoology: the Ming imperial guard carried a Bai Ze banner as the emblem of judgment that sees through deception, and magistrates adopted the beast as patron. Across the sea, Japan received it as the hakutaku — same white body, same encyclopedic smirk, now dosing out diagnoses of demons — while in the Chinese-speaking world, the name survives wherever someone needs a mascot for knowing things cold. Its fellow auspicious beasts keep their own entries in this same catalogue: the qilin, the fenghuang, and the lion-shaped [suanni 狻猊](/creatures/suanni), each with its source text, its iconography, and its own 5E block. This website is, structurally speaking, a Bai Ze Tu; it seems only right to thank the beast on its own page.
 
 ---
 
