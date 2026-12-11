@@ -55,4 +55,4 @@ You cannot defeat what you require in order to exist.
 
 ---
 
-*See [Yanwei](/creatures/yanwei/) for the double-headed serpent's full entry and its connection to the Zhuangzi's Duke Huan story. See [Hundun](/creatures/hundun/) for the faceless creature and the philosophical tradition it anchors. For a creature that also challenges the categories in a different way, see [Xingxing](/creatures/xingxing/) — the ape that speaks but remains a beast, sitting at the edge of the human/animal distinction rather than the before/after one.*
+*See [Yanwei](/creatures/yanwei/) for the double-headed serpent's full entry and its connection to the Zhuangzi's Duke Huan story. See the entry on [Hundun (混沌), the faceless chaos beast of Shanhaijing and Zhuangzi](/creatures/hundun/) for the faceless creature and the philosophical tradition it anchors. For a creature that also challenges the categories in a different way, see [Xingxing](/creatures/xingxing/) — the ape that speaks but remains a beast, sitting at the edge of the human/animal distinction rather than the before/after one.*
