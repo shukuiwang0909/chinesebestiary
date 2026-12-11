@@ -50,4 +50,4 @@ The *Shanhaijing*'s Hundun is different: a creature of the western wilderness, a
 
 Both traditions agree on the central attribute: Hundun has no openings, no differentiation, no specific structure. What makes it dangerous in one tradition and precious in the other is the difference between seeing chaos as threat or as source.
 
-See the [Hundun entry](/creatures/hundun/) for the Shanhaijing creature; for the Kun-Peng's transformation from the same author, see [Kun-Peng Transforms](/stories/kun-peng-transforms/).
+See the entry on [Hundun (混沌), the faceless creature of the Shanhaijing](/creatures/hundun/); for the Kun-Peng's transformation from the same author, see [Kun-Peng Transforms](/stories/kun-peng-transforms/).

@@ -46,30 +46,64 @@ dnd5e:
   cr: 23
   stat_block: "AC 19 (natural), HP 490 (28d20+196), Speed 30 ft., swim 80 ft., fly 150 ft. STR 28, DEX 16, CON 24, INT 18, WIS 20, CHA 22. Amphibious Colossus, Legendary Resistance (3/day), Magic Resistance. Multiattack: beak +14 (5d10+8) and two talons +14 (3d8+8, target grappled, DC 20 escape). Wingbeat That Darkens the Sky (Recharge 5-6): every creature in an 80-ft. cone, DC 20 Dex save, 110 (20d10) bludgeoning damage and pushed 60 ft., half on success."
 seo:
-  primary_keyword: "kun peng origin"
-  secondary_keywords: ["kun peng chinese mythology", "zhuangzi peng bird", "roc of the northern darkness", "kun peng meaning"]
-  meta_title: "Kun-Peng (鲲鹏) — The Fish That Became a Bird in the Zhuangzi"
-  meta_description: "Kun-Peng (鲲鹏): a giant fish becomes a sky-darkening bird. Original text, new translation, and lore from the Zhuangzi's 'Free and Easy Wandering.'"
+  primary_keyword: "fish called kun"
+  secondary_keywords: ["kun peng chinese mythology", "zhuangzi peng bird", "roc of the northern darkness", "kun peng transformation", "kun peng meaning"]
+  meta_title: "Kun-Peng (鲲鹏): The Fish Called Kun and the Giant Bird Peng"
+  meta_description: "The fish called Kun fills the Northern Darkness, then becomes the giant bird Peng in the Zhuangzi. Read the original text, meaning, and later lore."
   related_entries: ["hundun", "nuwa", "fenghuang", "nine-tailed-fox"]
 ---
 
-## The Fish in the Northern Darkness
+## The Fish Called Kun in the Northern Darkness
 
-The *Zhuangzi* does not open with a sage. It opens with a fish. In the Northern Darkness (北冥, Beiming) — the black, sunless sea of the far north — lives the Kun, a fish so vast that no one can say how many thousand li it spans. The text mentions this immensity the way a fisherman might mention a good catch: without apology.
+The **fish called Kun** is the colossal sea creature that opens the *Zhuangzi*, the Warring States philosophical classic. In 'Free and Easy Wandering' (逍遥游), it lives in the Northern Darkness (北冥, Beiming) and is so vast that no one knows how many thousand *li* it spans. In this passage, **Kun is the fish's name and Peng is the name of the bird it becomes**; Kun-Peng is the commonly used combined name for the being across those forms.
 
-## Transformation
+## How the Fish Kun Transforms into the Peng Bird
 
-When the Kun changes, it becomes a bird called the Peng. The Peng's back alone stretches thousands of li; when it rouses itself to fly, its wings hang down like clouds from the edge of the sky. Its takeoff churns three thousand li of water into spray, and it climbs ninety thousand li up the spiraling summer cyclone (扶摇, fuyao), riding the great wind of the sixth month southward. For over two millennia, readers have debated what the creature 'is' — fish, bird, or one being wearing two bodies.
+The *Zhuangzi* says that the Kun transforms and becomes a bird called Peng. The Peng's back is likewise beyond measure, and when it rouses itself to fly, its wings hang like clouds from the sky. Its takeoff churns three thousand *li* of water, and it climbs ninety thousand *li* on the spiraling cyclone (扶摇, fuyao), setting out on the great seasonal wind. These extraordinary measurements establish the creature's immense scale; they are not presented as zoological measurements of a known animal.
+
+## Kun and Peng: Fish, Bird, or One Being?
+
+The primary text presents a change of form: one fish named Kun becomes a bird named Peng. It does not introduce two coexisting animals or explain the process as natural biology. Readers commonly treat Kun and Peng as one being in two states, but that is a way of understanding the transformation, not an additional statement the passage makes.
+
+The full episode can be followed in [the Kun-Peng transformation story from the Zhuangzi](/stories/kun-peng-transforms/), including the small creatures that question the Peng's journey.
 
 ## Small and Great (小大之辩)
 
-English-speaking readers often ask what the Kun-Peng 'means.' Zhuangzi answers a few lines later, in the fable of the quail. The little bird hops a few paces among the bushes and laughs at the Peng: where does that one think it is going? From the quail's vantage, ninety thousand li is a category error — no one needs to go that far, and no life lasts long enough to bother.
+English-speaking readers often ask what the Kun-Peng 'means.' Zhuangzi answers in the episode that follows, when a small bird laughs at the Peng: where does that one think it is going? From the bird's vantage, ninety thousand *li* is a category error — no one needs to go that far, and no life lasts long enough to bother.
 
-Zhuangzi's point is not that the Peng wins. It is that every being judges the world by the scale of its own life: a morning mushroom cannot conceive of a month, and a cicada cannot conceive of a season. The Kun-Peng is the largest movable frame of reference in the chapter — the horizon against which smaller minds measure, and misjudge, the world. To be free and easy (逍遥, xiaoyao) is to stop demanding that every creature share your scale.
+Zhuangzi's point is not that the Peng wins a contest. It is that every being judges the world by the scale of its own life: a morning mushroom cannot conceive of a month, and a cicada cannot conceive of a season. The Kun-Peng supplies a frame of reference so large that smaller perspectives reveal their limits. To be free and easy (逍遥, xiaoyao) is to stop demanding that every creature share your scale.
+
+## Source Text and Later Interpretation
+
+The opening account belongs to a philosophical parable, not a natural-history catalogue. Modern attempts to identify the Kun-Peng with a whale or another giant sea animal are therefore later explanations, not claims made in the *Zhuangzi*. Such theories may help explain the image's appeal, but none securely identifies the creature; the parable's deliberately impossible scale is central to its argument. The [real-world investigation of the Kun-Peng and the whale theory](/real-world/kun-peng/) examines that distinction in detail.
+
+Kun-Peng should also be kept distinct from other vast northern beings. [Yuqiang, the North Sea deity](/creatures/yuqiang/) comes from the *Shanhaijing* tradition and has a human face and bird body, while [Zhulong](/creatures/zhulong/) is another colossal being from a separate source tradition.
 
 ## The Peng of the Poets
 
-Centuries later, the Tang dynasty poet Li Bai (701–762) reached for the bird as a self-portrait in 'To Li Yong' (上李邕): 'One day the great Peng rises with the wind, spiraling straight up ninety thousand li' (大鹏一日同风起，扶摇直上九万里) — lines still quoted whenever someone sets out to do something absurdly ambitious. In modern Chinese, 'Kun-Peng spreading its wings' (鲲鹏展翅) is simply the idiom for grand endeavor taking flight. The fish became a bird; the philosophy became a metaphor; the metaphor became a blessing.
+Centuries later, the Tang dynasty poet Li Bai (701–762) used the bird as a self-portrait in 'To Li Yong' (上李邕): 'One day the great Peng rises with the wind, spiraling straight up ninety thousand *li*' (大鹏一日同风起，扶摇直上九万里). Lines of this kind are still quoted when someone sets out to do something audaciously ambitious. In modern Chinese, 'Kun-Peng spreading its wings' (鲲鹏展翅) is an idiom for grand endeavor taking flight. The fish became a bird in the parable; the philosophy then became a poetic metaphor and a blessing.
+
+## Frequently Asked Questions About Kun-Peng
+
+### What is the fish called Kun?
+
+Kun is the giant fish in the opening of 'Free and Easy Wandering.' The *Zhuangzi* places it in the Northern Darkness and says its length is unknown and immense, extending for an uncounted number of thousands of *li*.
+
+### Is Kun-Peng one creature or two?
+
+The passage describes one fish, Kun, transforming into one bird, Peng. Kun and Peng are the two names in that transformation account; Kun-Peng is a convenient combined label for the being associated with both forms.
+
+### How big are Kun and Peng?
+
+The text deliberately avoids an exact measurement. Neither the fish's length nor the bird's back is known in thousands of *li*. It also says the Peng climbs ninety thousand *li* on the cyclone, an expression of the parable's vast scale rather than a practical flight specification.
+
+### Is the Kun-Peng based on a real fish or whale?
+
+No real animal has been securely identified with it. Whale theories are modern interpretations, not statements in the *Zhuangzi*, and the opening functions as a philosophical parable whose exaggeration helps make its argument about perspective.
+
+### What does Kun-Peng symbolize?
+
+In the *Zhuangzi*, it dramatizes the difference between small and great perspectives. In later poetry and modern Chinese, the Peng in particular often symbolizes ambition, ascent, and grand endeavor taking flight.
 
 ---
 

@@ -98,7 +98,7 @@ Strip away the nationalism and the branding analysis, and the system remains ele
 - **Compressible.** Each name carries a cosmological job description — the Dipper navigates, the Palace houses, the Bridge relays.
 - **Legible across time.** The names were chosen from texts that have been continuously read for over two thousand years, which is more than can be said of most mission nomenclature.
 
-Other spacefaring nations chose gods and heroes for their rockets — Apollo, Saturn, Soyuz's folk names, Gagarin. China's distinction is not that it mythologizes its hardware, but that it keeps the paperwork: every name comes with a source, a chapter, and an original text. This bestiary exists to hold that paperwork.
+Other spacefaring nations chose gods and heroes for their rockets — Apollo, Saturn, Soyuz's folk names, Gagarin. China's distinction is not that it mythologizes its hardware, but that it keeps the paperwork: every name comes with a source, a chapter, and an original text. This bestiary exists to hold that paperwork. That context includes [Zhuangzi's Kun-Peng](/creatures/kun-peng/), the giant fish that becomes a sky-darkening bird: its transformation has made it an enduring symbol of ambition, even though it is not itself a spacecraft namesake.
 
 ---
 
