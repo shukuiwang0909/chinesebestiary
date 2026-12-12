@@ -1,0 +1,470 @@
+---
+import { buildCreatureSearchPayload } from '../../utils/creatureSearch';
+import type { CreatureSearchInput } from '../../utils/creatureSearch';
+import { CATEGORY_LABELS, CATEGORY_ORDER } from '../../utils/taxonomy';
+
+interface Props {
+  records?: CreatureSearchInput[];
+  creatures?: CreatureSearchInput[];
+  label?: string;
+  placeholder?: string;
+  resultLimit?: number;
+  indexLabel?: string;
+}
+
+const {
+  records,
+  creatures,
+  label = 'Search by name, pinyin, or Chinese characters',
+  placeholder = 'bái hǔ · bai hu · bai-hu · 白虎',
+  resultLimit = 50,
+  indexLabel = 'Pinyin index',
+} = Astro.props;
+
+const payload = buildCreatureSearchPayload((records ?? creatures ?? []) as CreatureSearchInput[]);
+
+const categoryCounts = new Map<string, number>();
+for (const entry of payload.entries) {
+  categoryCounts.set(entry.category, (categoryCounts.get(entry.category) ?? 0) + 1);
+}
+const orderedCategories = [
+  ...CATEGORY_ORDER.filter((category) => categoryCounts.has(category)),
+  ...[...categoryCounts.keys()].filter((category) => !CATEGORY_ORDER.includes(category)).sort(),
+];
+const categoryOptions = orderedCategories.map((value) => ({
+  value,
+  label: CATEGORY_LABELS[value] ?? value,
+  count: categoryCounts.get(value) ?? 0,
+}));
+
+const payloadJson = JSON.stringify(payload)
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/&/g, '\\u0026');
+---
+
+<div class="creature-search" data-creature-search data-result-limit={resultLimit}>
+  <form class="creature-search-form" role="search" data-creature-search-form>
+    <label class="creature-search-field creature-search-query">
+      <span class="creature-search-label">{label}</span>
+      <input
+        type="search"
+        name="q"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder={placeholder}
+        data-creature-search-input
+      />
+    </label>
+    <label class="creature-search-field">
+      <span class="creature-search-label">Category</span>
+      <select name="category" data-creature-search-category>
+        <option value="">All categories</option>
+        {categoryOptions.map((option) => (
+          <option value={option.value} data-category={option.value}>
+            {option.label} · {option.count}
+          </option>
+        ))}
+      </select>
+    </label>
+    <button type="button" class="creature-search-reset" data-creature-search-reset>Reset</button>
+  </form>
+
+  <p class="creature-search-status" role="status" aria-live="polite" data-creature-search-status>
+    {payload.entries.length} entries indexed
+  </p>
+
+  <slot name="result">
+    <ol class="creature-search-results" data-creature-search-results hidden></ol>
+  </slot>
+
+  <nav class="creature-search-index" aria-label={indexLabel} data-creature-search-index>
+    {payload.pinyinIndex.map((group) => (
+      <section class="creature-search-index-group" data-index-letter={group.letter}>
+        <h3 class="creature-search-index-letter">{group.letter.toUpperCase()}</h3>
+        <ul class="creature-search-index-list">
+          {group.entries.map((entry) => (
+            <li class="creature-search-index-row" data-category={entry.category}>
+              <a href={`/creatures/${entry.id}/`} class="creature-search-index-link">
+                <span class="creature-search-index-pinyin">{entry.pinyin}</span>
+                <span class="creature-search-index-arrow" aria-hidden="true">→</span>
+                <span class="creature-search-index-zh">{entry.zh}</span>
+                <span class="creature-search-index-en">{entry.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </nav>
+
+  <script type="application/json" data-creature-search-data set:html={payloadJson}></script>
+</div>
+
+<script is:inline>
+  (function () {
+    var COMBINING = /[\u0300-\u036f]/g;
+    var SEPARATORS = /[\s\-_·•'"‘’.,，、\/\\()（）\[\]]+/g;
+
+    function stripToneMarks(value) {
+      return String(value == null ? '' : value)
+        .normalize('NFD')
+        .replace(COMBINING, '')
+        .replace(/[üǖǘǚǜ]/gi, 'u')
+        .normalize('NFC');
+    }
+
+    function compactForm(value) {
+      return stripToneMarks(value).toLowerCase().replace(SEPARATORS, '');
+    }
+
+    function scoreKey(query, key, weight) {
+      if (!query || !key) return 0;
+      if (key === query) return weight * 3;
+      if (key.indexOf(query) === 0) return weight * 2;
+      if (key.indexOf(query) !== -1) return weight;
+      return 0;
+    }
+
+    function initSearch(root) {
+      var dataElement = root.querySelector('[data-creature-search-data]');
+      var form = root.querySelector('[data-creature-search-form]');
+      var input = root.querySelector('[data-creature-search-input]');
+      var select = root.querySelector('[data-creature-search-category]');
+      var results = root.querySelector('[data-creature-search-results]');
+      var status = root.querySelector('[data-creature-search-status]');
+      var reset = root.querySelector('[data-creature-search-reset]');
+      if (!dataElement || !input) return;
+
+      var payload;
+      try {
+        payload = JSON.parse(dataElement.textContent || '{}');
+      } catch (error) {
+        return;
+      }
+
+      var entries = payload.entries || [];
+      var keys = payload.keys || {};
+      var limit = parseInt(root.getAttribute('data-result-limit') || '50', 10);
+      if (!limit || limit < 1) limit = 50;
+
+      function emit(matches) {
+        root.dispatchEvent(
+          new CustomEvent('creature-search:results', {
+            bubbles: true,
+            detail: {
+              query: input.value,
+              category: select ? select.value : '',
+              results: matches.map(function (match) {
+                return match.entry;
+              }),
+            },
+          }),
+        );
+      }
+
+      function search(query, category) {
+        var matches = [];
+        for (var i = 0; i < entries.length; i++) {
+          var entry = entries[i];
+          if (category && entry.category !== category) continue;
+          if (!query) {
+            matches.push({ entry: entry, score: 0 });
+            continue;
+          }
+          var entryKeys = keys[entry.id] || [];
+          var best = 0;
+          for (var k = 0; k < entryKeys.length; k++) {
+            var score = scoreKey(query, entryKeys[k][0], entryKeys[k][1]);
+            if (score > best) best = score;
+          }
+          if (best > 0) matches.push({ entry: entry, score: best });
+        }
+        matches.sort(function (a, b) {
+          return (
+            b.score - a.score ||
+            String(a.entry.zh || a.entry.title).localeCompare(String(b.entry.zh || b.entry.title), 'zh') ||
+            a.entry.id.localeCompare(b.entry.id)
+          );
+        });
+        return matches;
+      }
+
+      function render(matches) {
+        if (results) {
+          results.replaceChildren();
+          var shown = matches.slice(0, limit);
+          for (var i = 0; i < shown.length; i++) {
+            var entry = shown[i].entry;
+            var item = document.createElement('li');
+            item.className = 'creature-search-result';
+            item.setAttribute('data-category', entry.category || '');
+
+            var link = document.createElement('a');
+            link.className = 'creature-search-result-link';
+            link.href = '/creatures/' + encodeURIComponent(entry.id) + '/';
+
+            var zh = document.createElement('strong');
+            zh.textContent = entry.zh || entry.title;
+
+            var pinyin = document.createElement('em');
+            pinyin.textContent = entry.pinyin || entry.pinyinPlain;
+
+            var title = document.createElement('span');
+            title.textContent = entry.title;
+
+            link.appendChild(zh);
+            link.appendChild(pinyin);
+            link.appendChild(title);
+            item.appendChild(link);
+            results.appendChild(item);
+          }
+          results.hidden = shown.length === 0;
+        }
+
+        if (status) {
+          if (matches.length === 0) {
+            status.textContent = 'No matching entry';
+          } else {
+            status.textContent =
+              matches.length +
+              (matches.length === 1 ? ' match' : ' matches') +
+              (matches.length > limit ? ' · showing first ' + limit : '');
+          }
+        }
+
+        emit(matches);
+      }
+
+      function update() {
+        var query = compactForm(input.value);
+        var category = select ? select.value : '';
+
+        if (!query && !category) {
+          if (results) {
+            results.replaceChildren();
+            results.hidden = true;
+          }
+          if (status) status.textContent = entries.length + ' entries indexed';
+          emit([]);
+          return;
+        }
+
+        render(search(query, category));
+      }
+
+      input.addEventListener('input', update);
+      if (select) select.addEventListener('change', update);
+      if (form) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          update();
+        });
+      }
+      if (reset) {
+        reset.addEventListener('click', function () {
+          input.value = '';
+          if (select) select.value = '';
+          update();
+          input.focus();
+        });
+      }
+    }
+
+    function boot() {
+      var roots = document.querySelectorAll('[data-creature-search]');
+      for (var i = 0; i < roots.length; i++) initSearch(roots[i]);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', boot);
+    } else {
+      boot();
+    }
+  })();
+</script>
+
+<style>
+  .creature-search {
+    display: block;
+    margin: 1.4rem 0 1.6rem;
+  }
+
+  .creature-search-form {
+    display: grid;
+    grid-template-columns: minmax(12rem, 1fr) minmax(11rem, 0.65fr) auto;
+    gap: 0.8rem;
+    align-items: end;
+    padding: 1.1rem;
+    border: 1px solid #e0d9c8;
+    border-top: 3px solid var(--gold);
+    border-radius: 5px;
+    background: #fff;
+  }
+
+  .creature-search-field {
+    display: block;
+  }
+
+  .creature-search-label {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: var(--mist);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+  }
+
+  .creature-search-field input,
+  .creature-search-field select {
+    width: 100%;
+    min-height: 2.65rem;
+    padding: 0.5rem 0.65rem;
+    border: 1px solid #d0c9b8;
+    border-radius: 3px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.88rem;
+  }
+
+  .creature-search-field input:focus,
+  .creature-search-field select:focus {
+    border-color: var(--gold);
+    outline: 2px solid rgba(184, 147, 61, 0.16);
+  }
+
+  .creature-search-reset {
+    min-height: 2.65rem;
+    padding: 0.55rem 1rem;
+    border: 1px solid #d0c9b8;
+    border-radius: 3px;
+    background: transparent;
+    color: var(--mist);
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .creature-search-reset:hover {
+    border-color: var(--gold);
+    color: var(--vermillion);
+  }
+
+  .creature-search-status {
+    margin: 0.6rem 0 0;
+    color: var(--mist);
+    font-size: 0.78rem;
+  }
+
+  .creature-search-results {
+    margin: 0.9rem 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 0.5rem;
+  }
+
+  .creature-search-results[hidden] {
+    display: none;
+  }
+
+  .creature-search-result {
+    border: 1px solid #e0d9c8;
+    border-radius: 4px;
+    background: #fff;
+  }
+
+  .creature-search-result-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    align-items: baseline;
+    padding: 0.6rem 0.75rem;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .creature-search-result-link:hover {
+    color: var(--vermillion);
+  }
+
+  .creature-search-result-link strong,
+  .creature-search-index-zh {
+    font-family: 'Noto Serif SC', serif;
+  }
+
+  .creature-search-result-link em,
+  .creature-search-index-pinyin {
+    color: #8a7b5c;
+    font-size: 0.78rem;
+    font-style: normal;
+  }
+
+  .creature-search-result-link span,
+  .creature-search-index-en {
+    color: var(--mist);
+    font-size: 0.78rem;
+  }
+
+  .creature-search-index {
+    margin-top: 1.4rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e0d9c8;
+    columns: 2;
+    column-gap: 1.6rem;
+  }
+
+  .creature-search-index-group {
+    break-inside: avoid;
+    margin: 0 0 0.9rem;
+  }
+
+  .creature-search-index-letter {
+    margin: 0 0 0.25rem;
+    color: var(--gold);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+  }
+
+  .creature-search-index-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .creature-search-index-row {
+    margin: 0;
+  }
+
+  .creature-search-index-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    align-items: baseline;
+    padding: 0.1rem 0;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .creature-search-index-link:hover .creature-search-index-zh {
+    color: var(--vermillion);
+  }
+
+  .creature-search-index-arrow {
+    color: #b8a27a;
+    font-size: 0.7rem;
+  }
+
+  @media (max-width: 46rem) {
+    .creature-search-form {
+      grid-template-columns: 1fr;
+    }
+    .creature-search-index {
+      columns: 1;
+    }
+  }
+</style>
