@@ -78,6 +78,110 @@ const CAT_DISPLAY: Record<string, string> = {
   strange_being: 'Strange Being 异物', hybrid: 'Hybrid 混合',
 };
 
+const SAN_YUAN = [
+  {
+    zh: '紫微垣',
+    pinyin: 'Zǐwēi yuán',
+    en: 'Purple Forbidden Enclosure',
+    note: 'The circumpolar court around the pole star: the emperor’s palace and the central axis of the Chinese sky. It never sets below the northern horizon.',
+  },
+  {
+    zh: '太微垣',
+    pinyin: 'Tàiwēi yuán',
+    en: 'Supreme Palace Enclosure',
+    note: 'The court of ministers and officials, located near the ecliptic in the eastern sky. Its stars were read as the administrative ranks of heaven.',
+  },
+  {
+    zh: '天市垣',
+    pinyin: 'Tiānshì yuán',
+    en: 'Heavenly Market Enclosure',
+    note: 'The celestial market, with stars named for states, merchants, and goods. It turns the sky into a working economy as well as a court.',
+  },
+];
+
+const MANSION_GROUPS = [
+  {
+    creature: 'qinglong',
+    creatureEn: 'Qinglong',
+    creatureZh: '青龙',
+    symbolEn: 'Azure Dragon of the East',
+    direction: 'East 东',
+    season: 'Spring 春',
+    element: 'Wood 木',
+    planet: 'Jupiter 岁星',
+    start: 1,
+    mansions: [
+      { zh: '角', pinyin: 'Jiǎo', en: 'Horn' },
+      { zh: '亢', pinyin: 'Kàng', en: 'Neck' },
+      { zh: '氐', pinyin: 'Dǐ', en: 'Root' },
+      { zh: '房', pinyin: 'Fáng', en: 'Room' },
+      { zh: '心', pinyin: 'Xīn', en: 'Heart' },
+      { zh: '尾', pinyin: 'Wěi', en: 'Tail' },
+      { zh: '箕', pinyin: 'Jī', en: 'Winnowing Basket' },
+    ],
+  },
+  {
+    creature: 'xuanwu',
+    creatureEn: 'Xuanwu',
+    creatureZh: '玄武',
+    symbolEn: 'Black Tortoise of the North',
+    direction: 'North 北',
+    season: 'Winter 冬',
+    element: 'Water 水',
+    planet: 'Mercury 辰星',
+    start: 8,
+    mansions: [
+      { zh: '斗', pinyin: 'Dǒu', en: 'Dipper' },
+      { zh: '牛', pinyin: 'Niú', en: 'Ox' },
+      { zh: '女', pinyin: 'Nǚ', en: 'Girl' },
+      { zh: '虚', pinyin: 'Xū', en: 'Emptiness' },
+      { zh: '危', pinyin: 'Wēi', en: 'Rooftop' },
+      { zh: '室', pinyin: 'Shì', en: 'Encampment' },
+      { zh: '壁', pinyin: 'Bì', en: 'Wall' },
+    ],
+  },
+  {
+    creature: 'bai-hu',
+    creatureEn: 'Bai Hu',
+    creatureZh: '白虎',
+    symbolEn: 'White Tiger of the West',
+    direction: 'West 西',
+    season: 'Autumn 秋',
+    element: 'Metal 金',
+    planet: 'Venus 太白',
+    start: 15,
+    mansions: [
+      { zh: '奎', pinyin: 'Kuí', en: 'Legs' },
+      { zh: '娄', pinyin: 'Lóu', en: 'Bond' },
+      { zh: '胃', pinyin: 'Wèi', en: 'Stomach' },
+      { zh: '昴', pinyin: 'Mǎo', en: 'Hairy Head' },
+      { zh: '毕', pinyin: 'Bì', en: 'Net' },
+      { zh: '觜', pinyin: 'Zī', en: 'Turtle Beak' },
+      { zh: '参', pinyin: 'Shēn', en: 'Three Stars' },
+    ],
+  },
+  {
+    creature: 'zhu-que',
+    creatureEn: 'Zhu Que',
+    creatureZh: '朱雀',
+    symbolEn: 'Vermilion Bird of the South',
+    direction: 'South 南',
+    season: 'Summer 夏',
+    element: 'Fire 火',
+    planet: 'Mars 荧惑',
+    start: 22,
+    mansions: [
+      { zh: '井', pinyin: 'Jǐng', en: 'Well' },
+      { zh: '鬼', pinyin: 'Guǐ', en: 'Ghosts' },
+      { zh: '柳', pinyin: 'Liǔ', en: 'Willow' },
+      { zh: '星', pinyin: 'Xīng', en: 'Star' },
+      { zh: '张', pinyin: 'Zhāng', en: 'Extended Net' },
+      { zh: '翼', pinyin: 'Yì', en: 'Wings' },
+      { zh: '轸', pinyin: 'Zhěn', en: 'Chariot Platform' },
+    ],
+  },
+];
+
 const pageJsonLd = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
@@ -97,9 +201,14 @@ const pageJsonLd = {
   <script type="application/ld+json" set:html={JSON.stringify(pageJsonLd)} />
 
   <h1>Constellation Map <span class="zh">星图</span></h1>
+
+  <section id='star-map' class='guide-section' aria-labelledby='star-map-title'>
+    <h2 id='star-map-title' class='section-title'>第一屏：星图交互 <span class='en'>The star map, first</span></h2>
   <p class="intro">
-    {graphNodes.length} creatures, {linkList.length} connections — mapped from their relationships in the
-    <em>Shanhaijing</em>, myths, and battles. Hover to trace connections. Click to enter a creature's story.
+    This Chinese constellation map is a working Chinese star map: {graphNodes.length} creatures, {linkList.length}
+    connections — mapped from their relationships in the <em>Shanhaijing</em>, myths, and battles. Hover to trace
+    connections. Click a node to enter a creature's story. The 28 mansions, the Three Enclosures, and the Four
+    Symbols that organize the same sky are explained in the reading guide below.
   </p>
 
   <div class="controls-wrap">
@@ -226,6 +335,209 @@ const pageJsonLd = {
   <div class="hint-text">
     Scroll or pinch to zoom · Drag to pan · Hover to highlight connections · Click to open creature
   </div>
+  </section>
+
+  <section id='reading-the-map' class='guide-section' aria-labelledby='reading-title'>
+    <h2 id='reading-title' class='section-title'>读图：三垣与二十八宿的方位</h2>
+    <p class='section-lede'>
+      A Chinese star map is read from the centre outward and from the horizon up. The <strong>三垣</strong>
+      (Three Enclosures) occupy the central and circumpolar sky; the <strong>二十八宿</strong> (28 mansions)
+      form the belt of lunar stations around the celestial equator. The Four Symbols divide that belt into four
+      seven-mansion quadrants.
+    </p>
+    <div class='guide-grid guide-grid--three'>
+      {SAN_YUAN.map(y => (
+        <article class='guide-card'>
+          <h3>{y.zh} <span class='card-zh'>{y.pinyin}</span></h3>
+          <p class='card-en'>{y.en}</p>
+          <p>{y.note}</p>
+        </article>
+      ))}
+    </div>
+    <h3>二十八宿：月亮每晚停一站</h3>
+    <p>
+      The <strong>28 mansions</strong> are not 28 separate constellations in the Western sense. They are
+      <em>lunar lodges</em> — a ring of reference asterisms the moon passes through in a sidereal month. Each lodge
+      is a marker, and the moon's position among them gives a rough date and a direction. Seven lodges are assigned
+      to each of the Four Symbols, so the 28 mansions are also a map of the four seasons.
+    </p>
+    <p>
+      To read a historical Chinese star map, locate the pole and the Three Enclosures first, then follow the
+      equatorial belt through the 28 lodges. The lodge names below run in the traditional order: east, north, west,
+      south — the sequence in which the sky was usually circumscribed.
+    </p>
+  </section>
+
+  <section id='four-symbols-mapping' class='guide-section' aria-labelledby='symbols-title'>
+    <h2 id='symbols-title' class='section-title'>四象与四方神兽的对应</h2>
+    <p class='section-lede'>
+      The Four Symbols (四象) are the four divine beasts that govern the cardinal directions. Each one owns seven
+      of the 28 mansions, a season, an element, a colour, and a planet. The mapping is the backbone of the whole
+      Chinese constellation system.
+    </p>
+    <div class='symbol-map'>
+      {MANSION_GROUPS.map(g => (
+        <article class='symbol-map-card'>
+          <h3>
+            {creatureIds.has(g.creature)
+              ? <a href={`/creatures/${g.creature}/`}>{g.creatureZh} {g.creatureEn}</a>
+              : <>{g.creatureZh} {g.creatureEn}</>}
+          </h3>
+          <p class='symbol-map-sub'>{g.symbolEn}</p>
+          <dl class='symbol-map-attrs'>
+            <dt>Direction</dt><dd>{g.direction}</dd>
+            <dt>Season</dt><dd>{g.season}</dd>
+            <dt>Element</dt><dd>{g.element}</dd>
+            <dt>Planet</dt><dd>{g.planet}</dd>
+            <dt>Mansions</dt><dd>{g.start}–{g.start + 6}</dd>
+          </dl>
+        </article>
+      ))}
+    </div>
+    <p>
+      Read the four cards by direction and season: <strong>Qinglong</strong> rises in the east with spring,
+      <strong>Zhu Que</strong> culminates in the south at summer, <strong>Bai Hu</strong> sets in the west as autumn
+      begins, and <strong>Xuanwu</strong> stands highest in the north at winter. The site's
+      <a href='/four-symbols/'>Four Symbols overview</a> gives the source passages and the later history.
+    </p>
+  </section>
+
+  <section id='mansion-list' class='guide-section' aria-labelledby='mansion-list-title'>
+    <h2 id='mansion-list-title' class='section-title'>二十八宿一览</h2>
+    <p class='section-lede'>
+      All 28 mansions, grouped by their Four Symbols quadrant. Each lodge links to its guardian's creature entry
+      where that entry exists in the bestiary, so the star map and the creature pages stay connected.
+    </p>
+    <div class='mansion-groups'>
+      {MANSION_GROUPS.map(g => (
+        <article class='mansion-card'>
+          <header class='mansion-card-head'>
+            <h3>{g.creatureZh} · {g.creatureEn}</h3>
+            <p>{g.symbolEn} · {g.direction} · {g.season} · {g.element}</p>
+          </header>
+          <ol class='mansion-list' start={g.start}>
+            {g.mansions.map(m => (
+              <li>
+                <span class='mansion-zh'>{m.zh}</span>
+                <span class='mansion-py'>{m.pinyin}</span>
+                <span class='mansion-en'>{m.en}</span>
+                {creatureIds.has(g.creature) && (
+                  <a class='mansion-link' href={`/creatures/${g.creature}/`} aria-label={`${m.en} — ${g.creatureEn} entry`}>
+                    {g.creatureEn} →
+                  </a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </article>
+      ))}
+    </div>
+    <p class='mansion-note'>
+      The Chinese names are the lodge names as they appear in traditional star manuals; the English glosses are
+      conventional translations, not one-to-one equivalents. The numbering follows the standard 1–28 sequence.
+    </p>
+  </section>
+
+  <section id='mixed-up' class='guide-section' aria-labelledby='mixed-title'>
+    <h2 id='mixed-title' class='section-title'>中西星座常被混用的地方</h2>
+    <p class='section-lede'>
+      English uses “constellation” for both the Western zodiac and the Chinese sky, which causes most of the
+      confusion around the <strong>chinese constellations</strong>. The Chinese system is built from asterisms,
+      lodges, and enclosures, not from 12 zodiac signs.
+    </p>
+    <ul class='mixed-list'>
+      <li><strong>星官 is not a constellation.</strong> A <em>xīngguān</em> is an asterism or “celestial officer” — a named group of stars with a courtly function. Western constellations have IAU boundaries; Chinese asterisms do not.</li>
+      <li><strong>The 28 mansions are lunar lodges, not the zodiac.</strong> They mark the moon's path through the month. The 12 Western zodiac signs are solar; the Chinese animal zodiac is a year cycle. Neither is the same as the 28 mansions.</li>
+      <li><strong>The Four Symbols are quadrants, not single constellations.</strong> Qinglong, Zhu Que, Bai Hu, and Xuanwu each contain seven lodges and many smaller asterisms. They are not the Western constellations Draco, Phoenix, Tiger, or Aquarius.</li>
+      <li><strong>The Big Dipper is not a mansion.</strong> 北斗 (Běidǒu) belongs to the circumpolar region around 紫微垣; it is a pointer and calendar marker, not one of the 28 lodges.</li>
+      <li><strong>A “Chinese star map” is usually a planisphere.</strong> Traditional charts show the circumpolar centre, the equator, and the lodge belt together. They are not zodiac wheels with 12 equal houses.</li>
+    </ul>
+  </section>
+
+  <section id='creature-routes' class='guide-section' aria-labelledby='routes-title'>
+    <h2 id='routes-title' class='section-title'>从星图进入神兽条目</h2>
+    <p class='section-lede'>
+      The interactive map is the fastest route from a star or a lodge name into the bestiary. The nodes are
+      creatures, not stars; the links are relationships, not orbital paths.
+    </p>
+    <ol class='route-list'>
+      <li><strong>Click a node</strong> in the star map to open that creature's entry. Hover first to see its category, element, and connection count.</li>
+      <li><strong>Use the map search</strong> above the canvas for an English name, pinyin, or Chinese characters. A single match zooms to the node.</li>
+      <li><strong>Open the list view</strong> on a narrow screen to browse every node by category, or use the no-JavaScript list if scripts are unavailable.</li>
+      <li><strong>Start from a lodge</strong> in the 二十八宿一览 above: each lodge's guardian link opens its creature page.</li>
+    </ol>
+    <div class='route-links'>
+      <a class='route-card' href='/creatures/'>
+        <strong>Open the creature catalogue <span class='zh'>神兽总目</span></strong>
+        <span>Search all entries by name, pinyin, Chinese characters, or category.</span>
+      </a>
+      <a class='route-card' href='/four-symbols/'>
+        <strong>Read the Four Symbols overview <span class='zh'>四象</span></strong>
+        <span>Source passages, directional correspondences, and the history of the quartet.</span>
+      </a>
+      {MANSION_GROUPS.map(g => creatureIds.has(g.creature) ? (
+        <a class='route-card route-card--small' href={`/creatures/${g.creature}/`}>
+          <strong>{g.creatureZh} {g.creatureEn}</strong>
+          <span>{g.symbolEn} · seven mansions</span>
+        </a>
+      ) : null)}
+    </div>
+  </section>
+
+  <section id='tabletop' class='guide-section' aria-labelledby='tabletop-title'>
+    <h2 id='tabletop-title' class='section-title'>5E 与桌游里的用法</h2>
+    <p class='section-lede'>
+      The 28 mansions make a ready-made travel clock for a tabletop campaign, and the Four Symbols work as
+      regional patrons, faction banners, or high-CR guardians. The site's 5E data blocks are adaptations, not
+      official rules.
+    </p>
+    <div class='tabletop-grid'>
+      <article>
+        <h3>Use a lodge as a day</h3>
+        <p>Let the moon advance one mansion per long rest. Roll or choose the lodge for the night; its guardian sets the weather, the encounter table, or the omen the party receives.</p>
+      </article>
+      <article>
+        <h3>Use a quadrant as a region</h3>
+        <p>Assign Qinglong to the eastern wood, Zhu Que to the southern fire, Bai Hu to the western metal, and Xuanwu to the northern water. Each quadrant can have its own shrine, calendar, and guardian NPC.</p>
+      </article>
+      <article>
+        <h3>Use the star map as a handout</h3>
+        <p>Give players the lodge list, not the answer. A successful Arcana, Nature, or Survival check reveals the next station; a failed check sends them to the wrong guardian's territory.</p>
+      </article>
+      <article>
+        <h3>Find a stat block</h3>
+        <p>Open the creature entries for <a href='/creatures/qinglong/'>Qinglong</a>, <a href='/creatures/zhu-que/'>Zhu Que</a>, <a href='/creatures/bai-hu/'>Bai Hu</a>, and <a href='/creatures/xuanwu/'>Xuanwu</a> for the site's 5E reference blocks and lore.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id='faq' class='guide-section' aria-labelledby='faq-title'>
+    <h2 id='faq-title' class='section-title'>常见问题</h2>
+    <details>
+      <summary>What is a Chinese constellation map?</summary>
+      <p>A Chinese constellation map or Chinese star map is a chart of the sky as Chinese astronomers organized it: the Three Enclosures around the pole, the 28 lunar mansions along the equator, and the Four Symbols that divide the lodge belt into four quadrants. It is not a chart of the 12 Western zodiac signs.</p>
+    </details>
+    <details>
+      <summary>Are the 28 mansions the same as the 12 zodiac signs?</summary>
+      <p>No. The 28 mansions are lunar lodges — stations the moon passes through in a sidereal month. The 12 Western zodiac signs are solar divisions of the ecliptic; the Chinese animal zodiac is a cycle of years. The three systems are often confused because all three are called “zodiac” or “constellation” in English.</p>
+    </details>
+    <details>
+      <summary>Why are there 28 mansions?</summary>
+      <p>The moon completes a sidereal circuit in roughly 27.3 days, so 28 stations give a practical nightly marker. The count also divides neatly into four quadrants of seven, matching the Four Symbols.</p>
+    </details>
+    <details>
+      <summary>What are the 三垣?</summary>
+      <p>The Three Enclosures are 紫微垣 (Purple Forbidden Enclosure), 太微垣 (Supreme Palace Enclosure), and 天市垣 (Heavenly Market Enclosure). They occupy the central and circumpolar sky and are not part of the 28-mansion belt.</p>
+    </details>
+    <details>
+      <summary>Is the Vermilion Bird the same as the fenghuang?</summary>
+      <p>No. Zhu Que (朱雀) is the southern guardian of the Four Symbols, a cosmological quadrant. The fenghuang (凤凰) is an omen bird of virtuous rule. They are often conflated in popular art, but the classical traditions keep them distinct.</p>
+    </details>
+    <details>
+      <summary>Can I use this in D&amp;D 5E?</summary>
+      <p>Yes. The mansion list works as a travel or omen clock, and the Four Symbols can serve as regional guardians or high-CR patrons. The creature entries carry the site's 5E reference blocks; treat them as adaptations, not official rules.</p>
+    </details>
+  </section>
 
   <script type="application/json" id="graph-data" set:html={graphData}></script>
 
@@ -878,6 +1190,264 @@ const pageJsonLd = {
     transition: opacity 0.12s;
     max-width: 280px;
     line-height: 1.5;
+  }
+
+  .guide-section {
+    margin: 0 0 3rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid #e0d9c8;
+  }
+  #star-map {
+    border-top: none;
+    padding-top: 0;
+  }
+  .section-title {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+    line-height: 1.25;
+    margin: 0 0 0.8rem;
+  }
+  .section-title .en {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--mist);
+    font-size: 0.72em;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+  }
+  .section-lede {
+    max-width: 58rem;
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+  .guide-section h3 {
+    font-family: 'Cinzel', Georgia, serif;
+    margin: 1.6rem 0 0.6rem;
+  }
+  .guide-grid {
+    display: grid;
+    gap: 1rem;
+    margin: 1.2rem 0;
+  }
+  .guide-grid--three {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+  .guide-card,
+  .symbol-map-card,
+  .mansion-card,
+  .route-card,
+  .tabletop-grid article {
+    border: 1px solid #e0d9c8;
+    border-top: 3px solid var(--gold);
+    border-radius: 4px;
+    background: #fff;
+    padding: 1rem 1.1rem;
+  }
+  .guide-card h3 {
+    margin-top: 0;
+    font-size: 1rem;
+  }
+  .card-zh {
+    margin-left: 0.3rem;
+    color: var(--mist);
+    font-family: Georgia, serif;
+    font-size: 0.78rem;
+    font-weight: 400;
+  }
+  .card-en {
+    margin: -0.25rem 0 0.55rem;
+    color: var(--mist);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .symbol-map {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+    margin: 1.2rem 0;
+  }
+  .symbol-map-card h3 {
+    margin: 0 0 0.15rem;
+    font-size: 1.05rem;
+  }
+  .symbol-map-card h3 a {
+    color: var(--vermillion);
+    text-decoration: none;
+  }
+  .symbol-map-card h3 a:hover {
+    color: var(--gold);
+  }
+  .symbol-map-sub {
+    margin: 0 0 0.7rem;
+    color: var(--mist);
+    font-size: 0.8rem;
+    font-style: italic;
+  }
+  .symbol-map-attrs {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.15rem 0.6rem;
+    margin: 0;
+    font-size: 0.82rem;
+  }
+  .symbol-map-attrs dt {
+    color: var(--mist);
+  }
+  .symbol-map-attrs dd {
+    margin: 0;
+  }
+  .mansion-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    gap: 1rem;
+    margin: 1.2rem 0;
+  }
+  .mansion-card {
+    padding: 0;
+    overflow: hidden;
+  }
+  .mansion-card-head {
+    padding: 0.85rem 1rem 0.7rem;
+    border-bottom: 1px solid #e0d9c8;
+    background: rgba(184, 147, 61, 0.06);
+  }
+  .mansion-card-head h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1rem;
+  }
+  .mansion-card-head p {
+    margin: 0;
+    color: var(--mist);
+    font-size: 0.78rem;
+    line-height: 1.45;
+  }
+  .mansion-list {
+    margin: 0;
+    padding: 0.5rem 0.6rem 0.7rem 2.4rem;
+    font-size: 0.84rem;
+  }
+  .mansion-list li {
+    padding: 0.28rem 0;
+    border-bottom: 1px dotted #eee5d4;
+  }
+  .mansion-list li:last-child {
+    border-bottom: none;
+  }
+  .mansion-zh {
+    margin-right: 0.35rem;
+    font-family: 'Noto Serif SC', Georgia, serif;
+    font-weight: 600;
+  }
+  .mansion-py {
+    margin-right: 0.4rem;
+    color: var(--mist);
+    font-style: italic;
+  }
+  .mansion-en {
+    color: #555;
+  }
+  .mansion-link {
+    float: right;
+    color: var(--vermillion);
+    font-size: 0.75rem;
+    text-decoration: none;
+  }
+  .mansion-link:hover {
+    color: var(--gold);
+  }
+  .mansion-note {
+    max-width: 58rem;
+    color: var(--mist);
+    font-size: 0.82rem;
+  }
+  .mixed-list {
+    max-width: 58rem;
+    padding-left: 1.2rem;
+  }
+  .mixed-list li {
+    margin: 0.8rem 0;
+    line-height: 1.65;
+  }
+  .route-list {
+    max-width: 58rem;
+    padding-left: 1.3rem;
+  }
+  .route-list li {
+    margin: 0.7rem 0;
+    line-height: 1.6;
+  }
+  .route-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.2rem;
+  }
+  .route-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .route-card:hover {
+    border-color: var(--gold);
+    color: var(--ink);
+  }
+  .route-card strong {
+    color: var(--vermillion);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.92rem;
+  }
+  .route-card span {
+    color: #555;
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+  .route-card--small strong {
+    font-size: 0.86rem;
+  }
+  .tabletop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1rem;
+    margin-top: 1.2rem;
+  }
+  .tabletop-grid h3 {
+    margin-top: 0;
+    font-size: 0.95rem;
+  }
+  .tabletop-grid p {
+    margin: 0;
+    font-size: 0.86rem;
+    line-height: 1.6;
+  }
+  #faq details {
+    border-bottom: 1px solid #e0d9c8;
+    padding: 0.7rem 0;
+  }
+  #faq summary {
+    color: var(--ink);
+    cursor: pointer;
+    font-weight: 600;
+  }
+  #faq details p {
+    max-width: 58rem;
+    margin: 0.6rem 0 0.3rem;
+  }
+  @media (max-width: 600px) {
+    .mansion-groups,
+    .guide-grid,
+    .symbol-map,
+    .route-links,
+    .tabletop-grid {
+      grid-template-columns: 1fr;
+    }
+    .mansion-link {
+      float: none;
+      display: inline-block;
+      margin-left: 0.4rem;
+    }
   }
 
   .static-links {
