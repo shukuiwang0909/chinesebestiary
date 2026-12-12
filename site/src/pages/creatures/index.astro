@@ -5,6 +5,7 @@ import CreatureCard from '../../components/CreatureCard.astro';
 import { CATEGORY_LABELS, CATEGORY_ORDER } from '../../utils/taxonomy';
 
 const creatures = await getCollection('creatures');
+
 const byCategory = new Map<string, typeof creatures>();
 for (const c of creatures) {
   const list = byCategory.get(c.data.taxonomy.category) ?? [];
@@ -18,6 +19,23 @@ const groups = CATEGORY_ORDER
     label: CATEGORY_LABELS[cat],
     items: (byCategory.get(cat) ?? []).sort((a, b) => a.data.id.localeCompare(b.data.id)),
   }));
+
+const CATEGORY_ZH: Record<string, string> = {
+  divine_beast: '神兽',
+  fierce_beast: '凶兽',
+  auspicious_beast: '祥兽',
+  deity: '神',
+  strange_being: '异人',
+  hybrid: '异类',
+};
+
+const categoryStats = groups.map(g => ({
+  cat: g.cat,
+  label: g.label,
+  zh: CATEGORY_ZH[g.cat] ?? '',
+  count: g.items.length,
+}));
+const totalEntries = creatures.length;
 
 const starterIds = [
   'nine-tailed-fox',
@@ -43,6 +61,16 @@ for (const creature of [...creatures].sort((a, b) => a.data.id.localeCompare(b.d
   }
 }
 
+const pinyinIndex = [...creatures]
+  .map(c => ({
+    id: c.data.id,
+    en: c.data.name.en,
+    zh: c.data.name.zh_cn,
+    pinyin: c.data.name.pinyin,
+    pinyinPlain: c.data.name.pinyin_plain,
+  }))
+  .sort((a, b) => a.pinyinPlain.localeCompare(b.pinyinPlain) || a.en.localeCompare(b.en));
+
 const finderData = JSON.stringify(creatures.map(c => ({
   id: c.data.id,
   name: c.data.name.en,
@@ -58,10 +86,9 @@ const finderData = JSON.stringify(creatures.map(c => ({
   .replace(/&/g, '\\u0026');
 ---
 <Base title="Shanhaijing Creatures: 72 Beasts & Gods | Chinese Bestiary" description="Browse 72 Shanhaijing creatures with the original Chinese text, fresh English translations, historical illustrations, and D&D 5E stat blocks." image="/images/creatures/nine-tailed-fox.jpg" wide={true}>
-  <section id="catalog-search" class="page-section">
-    <h2>All Creatures <span class="zh">神兽总目与检索入口</span></h2>
-    <p class="section-intro">Explore shanhaijing creatures by name, pinyin, Chinese characters, or category. Each entry connects the original passage with a fresh English translation, visual history, and tabletop reference material.</p>
-    <p>Every entry in the bestiary, grouped by kind. Looking for something specific? Search any name in the box above.</p>
+  <section id="overview" class="page-section">
+    <h2>What This Catalogue Is <span class="zh">总目是什么：山海经与这 72 个条目的取舍范围</span></h2>
+    <p class="section-intro">Explore shanhaijing creatures by name, pinyin, Chinese characters, or category. Each entry connects the original passage with a fresh English translation, visual history, and tabletop reference material. Start with the finder below: it searches the whole catalogue at once.</p>
 
     <form id="creature-finder" class="finder" aria-describedby="finder-help">
       <div class="finder-field finder-query">
@@ -78,18 +105,44 @@ const finderData = JSON.stringify(creatures.map(c => ({
       <button type="submit" class="finder-button">Find a creature</button>
       <p id="finder-help" class="finder-help">Choose a category on its own, or enter a name to find a closer match.</p>
     </form>
+    <noscript><p class="finder-help">Enable JavaScript for the quick finder, or use the site search and the category catalogue below.</p></noscript>
 
     <div id="creature-result" class="finder-result" role="status" aria-live="polite" hidden></div>
-    <aside id="payment-offer" class="payment-offer" aria-label="Paid bestiary offer" hidden>
-      <strong>Enjoying your match?</strong>
-      <p>Support future translations, illustration research, and tabletop notes by choosing the paid bestiary edition.</p>
+
+    <aside id="upgrade-cta" class="upgrade-cta" aria-label="Paid bestiary edition" hidden>
+      <div class="upgrade-copy">
+        <strong>Enjoying your match?</strong>
+        <p>Support future translations, illustration research, and tabletop notes by choosing the paid bestiary edition.</p>
+      </div>
+      <a class="upgrade-button" href="/pricing/">See the edition</a>
     </aside>
-    <noscript><p class="finder-help">Enable JavaScript for the quick finder, or use the site search and category catalog below.</p></noscript>
+
+    <p>This catalogue is a reading collection, not a full translation of the <em>Classic of Mountains and Seas</em> <span class="zh">（山海经）</span>. It gathers the named beings whose passages can still be located and quoted, and it keeps the classical wording, the modern reading, and the later visual tradition on the same page so that a retelling is never mistaken for a quotation.</p>
+    <ul class="scope-list">
+      <li><strong>Included <span class="zh">收录</span>:</strong> gods and ancestral figures, omen beasts, fierce beasts, strange peoples, and hybrid beings — each with a chapter citation and at least one surviving passage.</li>
+      <li><strong>Not included <span class="zh">未收录</span>:</strong> creatures that appear only in later encyclopedias or local legend without a classical passage, and the many unnamed “strange beasts” formulas that give no usable name.</li>
+      <li><strong>How the scope was chosen <span class="zh">取舍</span>:</strong> an entry has to be identifiable, quotable, and visually documentable, so that the {totalEntries} pages here can each carry text, translation, image history, and tabletop notes.</li>
+    </ul>
   </section>
 
   <section id="categories" class="page-section">
-    <h2>Browse by Category <span class="zh">按类别浏览</span></h2>
-    <p class="section-intro">Move from auspicious omens to fierce beasts, deities, strange peoples, and hybrid beings. The colored labels match the catalog cards.</p>
+    <h2>Browse by Category <span class="zh">按类浏览：神兽、凶兽、祥兽、神、异人各多少条</span></h2>
+    <p class="section-intro">Every entry in the bestiary, grouped by kind. Looking for something specific? Search any name in the box above. Read as a chinese mythology creatures list, the catalogue runs from auspicious omens to fierce beasts, deities, strange peoples, and hybrid beings; the colored labels match the catalog cards.</p>
+
+    <p class="count-line"><strong>{totalEntries}</strong> entries in total: {categoryStats.map(s => <span class="count-item"><span class="zh">{s.zh}</span> <strong>{s.count}</strong></span>)}</p>
+
+    <ul class="category-stats">
+      {categoryStats.map(s => (
+        <li data-category={s.cat}>
+          <a href={`#${s.cat}`}>
+            <span class="stat-zh zh">{s.zh}</span>
+            <span class="stat-count">{s.count}</span>
+            <span class="stat-label">{s.label}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
     <nav class="toc" aria-label="Jump to category">
       {groups.map(g => (
         <a href={`#${g.cat}`} class="toc-pill" data-category={g.cat}>
@@ -105,51 +158,110 @@ const finderData = JSON.stringify(creatures.map(c => ({
         </div>
       </section>
     ))}
-  </section>
 
-  <section id="classic-starters" class="page-section">
-    <h2>Ten Classic Creatures to Start With <span class="zh">十大经典神兽入门</span></h2>
-    <p class="section-intro">If you are new to classic of mountains and seas creatures, begin with these ten familiar beings. Their entries show how a short classical passage can grow into a rich life in art, literature, and popular culture.</p>
-    <div class="grid starter-grid">
-      {starters.map(c => <CreatureCard creature={c} />)}
+    <div id="classic-starters" class="starter-block">
+      <h3>Ten Classic Creatures to Start With <span class="zh">十大经典神兽入门</span></h3>
+      <p class="section-intro">If you are new to classic of mountains and seas creatures, begin with these ten familiar beings. Their entries show how a short classical passage can grow into a rich life in art, literature, and popular culture.</p>
+      <div class="grid starter-grid">
+        {starters.map(c => <CreatureCard creature={c} />)}
+      </div>
     </div>
   </section>
 
-  <section id="reading-guide" class="page-section">
-    <h2>How to Read the Original and New Translation <span class="zh">如何阅读原文与新译</span></h2>
-    <p class="section-intro">For readers researching chinese mythical creatures, every creature page keeps the source and interpretation close together rather than presenting a modern retelling as an ancient quotation.</p>
-    <ol class="reading-steps">
-      <li><strong>Start with the chapter citation.</strong> It identifies where the passage appears in the <em>Classic of Mountains and Seas</em>.</li>
-      <li><strong>Read the original Chinese beside the English.</strong> Names, directions, colors, and repeated formulas often reveal details that a summary leaves out.</li>
-      <li><strong>Check the translator’s notes.</strong> They clarify uncertain phrases and distinguish the fresh translation from later legend or commentary.</li>
-      <li><strong>Follow the entry’s related links.</strong> Later stories and connected creatures can show how the figure changed over time.</li>
-    </ol>
-    <p>Visit <a href="/about/">About &amp; Sources</a> for the site’s textual and translation approach.</p>
+  <section id="name-index" class="page-section">
+    <h2>Search by Name and Pinyin <span class="zh">按名称检索与拼音索引（bái hǔ → 白虎）</span></h2>
+    <p class="section-intro">This shan hai jing creatures list is indexed twice: once in Hanyu Pinyin with tone marks and once in Chinese characters, so you can browse chinese mythical creatures by name even when you only know how a name sounds. The finder at the top of the page matches an English name, a pinyin spelling with or without tone marks, Chinese characters, or an alternate name, and you can narrow the result with a category.</p>
+    <p class="pinyin-example"><span class="py">bái hǔ</span> <span class="arrow" aria-hidden="true">→</span> <span class="zh">白虎</span> <span class="idx-en">White Tiger</span></p>
+    <div class="pinyin-index">
+      <ol class="pinyin-list">
+        {pinyinIndex.map(c => (
+          <li>
+            <a href={`/creatures/${c.id}/`}>
+              <span class="py">{c.pinyin}</span>
+              <span class="arrow" aria-hidden="true">→</span>
+              <span class="zh">{c.zh}</span>
+              <span class="idx-en">{c.en}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
   </section>
 
-  <section id="media-rules" class="page-section">
-    <h2>Illustrations and Tabletop Reference Notes <span class="zh">插图与桌面规则资料说明</span></h2>
-    <p class="section-intro">Use the shanhaijing bestiary as both a reading companion and a visual reference. Historical images come from public-domain Ming–Qing illustrated editions where available; they are evidence of how later artists imagined a being, not photographs of the original text’s world.</p>
-    <p>Selected entries also include stat blocks compatible with D&amp;D 5E. These are playable interpretations based on the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">SRD 5.1 (CC-BY-4.0)</a>, so Challenge Ratings and abilities should be read as tabletop adaptations rather than claims from the classical source. Full image attribution is collected on <a href="/about/">About &amp; Sources</a>.</p>
+  <section id="entry-anatomy" class="page-section">
+    <h2>What Each Entry Contains <span class="zh">每个条目包含什么：原文、译文、历史图、跑团数值</span></h2>
+    <p class="section-intro">For readers researching chinese mythical creatures, every creature page keeps the source and the interpretation close together rather than presenting a modern retelling as an ancient quotation.</p>
+
+    <div class="entry-parts">
+      <div class="entry-part">
+        <strong>原文 Source text</strong>
+        <p>The chapter citation and the classical Chinese passage, quoted as it survives.</p>
+      </div>
+      <div class="entry-part">
+        <strong>译文 Translation</strong>
+        <p>A fresh English translation with notes wherever the wording is uncertain.</p>
+      </div>
+      <div class="entry-part">
+        <strong>历史图 Historical illustration</strong>
+        <p>Public-domain Ming–Qing imagery where it survives, with full attribution.</p>
+      </div>
+      <div class="entry-part">
+        <strong>跑团数值 Tabletop notes</strong>
+        <p>Optional D&amp;D 5E reference material adapted from the SRD 5.1.</p>
+      </div>
+    </div>
+
+    <div id="reading-guide" class="entry-subsection">
+      <h3>How to Read the Original and New Translation <span class="zh">如何阅读原文与新译</span></h3>
+      <ol class="reading-steps">
+        <li><strong>Start with the chapter citation.</strong> It identifies where the passage appears in the <em>Classic of Mountains and Seas</em>.</li>
+        <li><strong>Read the original Chinese beside the English.</strong> Names, directions, colors, and repeated formulas often reveal details that a summary leaves out.</li>
+        <li><strong>Check the translator’s notes.</strong> They clarify uncertain phrases and distinguish the fresh translation from later legend or commentary.</li>
+        <li><strong>Follow the entry’s related links.</strong> Later stories and connected creatures can show how the figure changed over time.</li>
+      </ol>
+      <p>Visit <a href="/about/">About &amp; Sources</a> for the site’s textual and translation approach.</p>
+    </div>
+
+    <div id="media-rules" class="entry-subsection">
+      <h3>Illustrations and Tabletop Reference Notes <span class="zh">插图与桌面规则资料说明</span></h3>
+      <p>Use the shanhaijing bestiary as both a reading companion and a visual reference. Historical images come from public-domain Ming–Qing illustrated editions where available; they are evidence of how later artists imagined a being, not photographs of the original text’s world.</p>
+      <p>Selected entries also include stat blocks compatible with D&amp;D 5E. These are playable interpretations based on the <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">SRD 5.1 (CC-BY-4.0)</a>, so Challenge Ratings and abilities should be read as tabletop adaptations rather than claims from the classical source. Full image attribution is collected on <a href="/about/">About &amp; Sources</a>.</p>
+    </div>
   </section>
 
   <section id="continue-exploring" class="page-section">
-    <h2>Continue Exploring the Constellation and Stories <span class="zh">继续探索星图与故事</span></h2>
-    <p class="section-intro">A catalog entry tells you what a creature is; its relationships and tales show why it matters.</p>
+    <h2>Keep Exploring <span class="zh">从这里继续：星图、四凶四灵、故事与名字生成器</span></h2>
+    <p class="section-intro">A catalog entry tells you what a creature is; its relationships, its tales, and its names show why it matters.</p>
     <div class="explore-links">
       <a class="explore-card" href="/constellation/">
         <strong>Constellation Map <span class="zh">星图</span></strong>
         <span>Trace family ties, shared stories, related entries, and legendary battles on the interactive map.</span>
       </a>
+      <a class="explore-card" href="/four-perils/">
+        <strong>Four Perils &amp; Four Divine <span class="zh">四凶四灵</span></strong>
+        <span>Compare the four troublemakers with the four auspicious guardians, entry by entry.</span>
+      </a>
       <a class="explore-card" href="/stories/">
         <strong>Stories <span class="zh">民间故事</span></strong>
         <span>Read English retellings with key original passages from Chinese folk-tale and literary traditions.</span>
+      </a>
+      <a class="explore-card" href="/name-generator/">
+        <strong>Name Generators <span class="zh">名字生成器</span></strong>
+        <span>Build a xianxia style name, a sect, a sword, or a fox spirit name from the same source vocabulary.</span>
       </a>
     </div>
   </section>
 
   <section id="faq" class="page-section">
-    <h2>Frequently Asked Questions <span class="zh">常见问题</span></h2>
+    <h2>Frequently Asked Questions <span class="zh">常见问题：山海经是什么、条目收录标准</span></h2>
+    <details>
+      <summary>What is the Shanhaijing?</summary>
+      <p>The <em>Classic of Mountains and Seas</em> <span class="zh">（山海经）</span> is a Chinese compilation of geographical lore, bestiary entries, and myth that took shape over many centuries and reached its present form in the Han period. It describes mountains, rivers, and the beings associated with them, often in short, formulaic passages.</p>
+    </details>
+    <details>
+      <summary>How were these {totalEntries} entries chosen?</summary>
+      <p>An entry is included when it has a locatable chapter and a passage that can be quoted, plus enough surviving description to support a translation and, where possible, an illustration or a stat block. Beings known only from much later fiction, or mentioned without a usable name, are left out — this is a curated catalogue, not a complete register of every name in the text.</p>
+    </details>
     <details>
       <summary>What does each creature entry contain?</summary>
       <p>Entries identify the source chapter and quote the original Chinese passages with new English translations. Depending on the surviving material, they also include appearance, abilities, symbolism, cultural references, historical illustrations, and D&amp;D 5E reference notes.</p>
@@ -160,7 +272,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
     </details>
     <details>
       <summary>How should I search for a name with several spellings?</summary>
-      <p>Try the quick finder with English, pinyin, or Chinese characters. You can also use the site search above or browse the category catalog when you are not sure of a spelling.</p>
+      <p>Try the quick finder with English, pinyin, or Chinese characters, or scan the pinyin index above. You can also use the site search in the header when you are not sure of a spelling.</p>
     </details>
     <details>
       <summary>Can I use the creature statistics in a tabletop game?</summary>
@@ -175,8 +287,8 @@ const finderData = JSON.stringify(creatures.map(c => ({
         var form = document.getElementById('creature-finder');
         var dataElement = document.getElementById('creature-finder-data');
         var result = document.getElementById('creature-result');
-        var offer = document.getElementById('payment-offer');
-        if (!form || !dataElement || !result || !offer) return;
+        var upgrade = document.getElementById('upgrade-cta');
+        if (!form || !dataElement || !result) return;
 
         var entries = JSON.parse(dataElement.textContent || '[]');
         var queryInput = document.getElementById('finder-query');
@@ -190,12 +302,20 @@ const finderData = JSON.stringify(creatures.map(c => ({
           return 1;
         }
 
+        function hideUpgrade() {
+          if (upgrade) upgrade.hidden = true;
+        }
+
+        function showUpgrade() {
+          if (upgrade) upgrade.hidden = false;
+        }
+
         form.addEventListener('submit', function (event) {
           event.preventDefault();
           var query = queryInput.value.trim().toLowerCase();
           var category = categoryInput.value;
           result.replaceChildren();
-          offer.hidden = true;
+          hideUpgrade();
 
           if (!query && !category) {
             var prompt = document.createElement('p');
@@ -223,7 +343,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
             heading.textContent = 'No matching creature found';
             result.appendChild(heading);
             var suggestion = document.createElement('p');
-            suggestion.textContent = 'Try another spelling, remove the category filter, or browse the complete catalog below.';
+            suggestion.textContent = 'Try another spelling, remove the category filter, or browse the complete catalogue below.';
             result.appendChild(suggestion);
             result.hidden = false;
             return;
@@ -246,7 +366,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
           });
           result.appendChild(list);
           result.hidden = false;
-          offer.hidden = false;
+          showUpgrade();
         });
       }
 
@@ -262,7 +382,16 @@ const finderData = JSON.stringify(creatures.map(c => ({
 <style>
   .page-section { margin-bottom: 3rem; }
   .section-intro { max-width: 54rem; }
-  .page-section h2 .zh { font-size: 0.85rem; color: var(--mist); font-weight: 400; }
+  .page-section h2 .zh {
+    display: block;
+    margin-top: 0.2rem;
+    font-size: 0.85rem;
+    color: var(--mist);
+    font-weight: 400;
+  }
+
+  .scope-list { padding-left: 1.2rem; margin: 1rem 0 0; }
+  .scope-list li { margin: 0.55rem 0; }
 
   .finder {
     display: grid;
@@ -318,24 +447,82 @@ const finderData = JSON.stringify(creatures.map(c => ({
     color: var(--mist);
     font-size: 0.78rem;
   }
-  .finder-result, .payment-offer {
+  .finder-result {
     margin-top: 1rem;
     padding: 1rem 1.2rem;
+    border: 1px solid #e0d9c8;
     border-radius: 4px;
+    background: #fff;
   }
-  .finder-result { border: 1px solid #e0d9c8; background: #fff; }
-  .finder-result[hidden], .payment-offer[hidden] { display: none; }
+  .finder-result[hidden] { display: none; }
   .finder-result :global(h3) { margin-top: 0; }
   .finder-result :global(p) { margin: 0.35rem 0; }
   .finder-result :global(.finder-match-list) { margin: 0; padding-left: 1.2rem; }
   .finder-result :global(.finder-match-list li) { margin: 0.7rem 0; }
   .finder-result :global(.finder-match-list p) { color: #555; font-size: 0.85rem; line-height: 1.55; }
-  .payment-offer {
+
+  .upgrade-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem 1.2rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+    padding: 1rem 1.2rem;
+    border: 1px solid #e0d9c8;
     border-left: 4px solid var(--gold);
+    border-radius: 0 4px 4px 0;
     background: rgba(184,147,61,0.08);
   }
-  .payment-offer strong { font-family: 'Cinzel', Georgia, serif; }
-  .payment-offer p { margin: 0.3rem 0 0; }
+  .upgrade-cta[hidden] { display: none; }
+  .upgrade-copy strong { font-family: 'Cinzel', Georgia, serif; }
+  .upgrade-copy p { margin: 0.3rem 0 0; max-width: 40rem; }
+  .upgrade-button {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    border-radius: 3px;
+    background: var(--vermillion);
+    color: #fff;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.85rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .upgrade-button:hover { background: #a5301f; color: #fff; }
+
+  .count-line { color: var(--mist); font-size: 0.86rem; margin: 0.6rem 0 0; }
+  .count-item { margin-right: 0.9rem; white-space: nowrap; }
+
+  .category-stats {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+    gap: 0.7rem;
+    margin: 1.2rem 0 0.4rem;
+    padding: 0;
+  }
+  .category-stats a {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid #e0d9c8;
+    border-top: 3px solid var(--cat-color, var(--gold));
+    border-radius: 4px;
+    background: #fff;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .category-stats a:hover { border-color: var(--gold); color: var(--ink); }
+  .category-stats li[data-category="divine_beast"] a     { --cat-color: var(--cat-divine); }
+  .category-stats li[data-category="fierce_beast"] a     { --cat-color: var(--cat-fierce); }
+  .category-stats li[data-category="auspicious_beast"] a { --cat-color: var(--cat-auspicious); }
+  .category-stats li[data-category="deity"] a            { --cat-color: var(--cat-deity); }
+  .category-stats li[data-category="strange_being"] a    { --cat-color: var(--cat-strange); }
+  .category-stats li[data-category="hybrid"] a           { --cat-color: var(--cat-hybrid); }
+  .stat-count { font-family: 'Cinzel', Georgia, serif; font-size: 1.3rem; line-height: 1.2; }
+  .stat-zh { font-size: 0.9rem; }
+  .stat-label { font-size: 0.78rem; color: var(--mist); }
 
   .toc { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.2rem 0 2rem; padding: 0; }
   .toc-pill {
@@ -369,7 +556,60 @@ const finderData = JSON.stringify(creatures.map(c => ({
   .cat-heading[data-category="hybrid"]           { --cat-color: var(--cat-hybrid); }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 1.25rem; margin: 0 0 2.5rem; }
+  .starter-block { margin-top: 2.5rem; }
   .starter-grid { margin-top: 1.4rem; }
+
+  .pinyin-example {
+    margin: 0.9rem 0 0;
+    padding: 0.55rem 0.9rem;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    background: rgba(184,147,61,0.08);
+    font-size: 0.9rem;
+  }
+  .pinyin-example .py { font-style: italic; color: var(--mist); }
+  .pinyin-index { margin-top: 1.2rem; }
+  .pinyin-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 0.2rem 1.4rem;
+    font-size: 0.88rem;
+  }
+  .pinyin-list a {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    align-items: baseline;
+    padding: 0.25rem 0;
+    border-bottom: 1px dotted #e0d9c8;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .pinyin-list a:hover { color: var(--vermillion); }
+  .pinyin-list .py { font-style: italic; color: var(--mist); }
+  .pinyin-list .arrow { color: var(--gold); }
+  .pinyin-list .idx-en { color: #777; font-size: 0.8rem; }
+
+  .entry-parts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: 0.9rem;
+    margin: 1.2rem 0 1.6rem;
+  }
+  .entry-part {
+    padding: 0.9rem 1rem;
+    border: 1px solid #e0d9c8;
+    border-top: 3px solid var(--gold);
+    border-radius: 4px;
+    background: #fff;
+  }
+  .entry-part strong { display: block; margin-bottom: 0.3rem; font-family: 'Cinzel', Georgia, serif; font-size: 0.9rem; }
+  .entry-part p { margin: 0; font-size: 0.86rem; color: #555; }
+  .entry-subsection { margin-top: 2rem; }
+
   .reading-steps { padding-left: 1.4rem; }
   .reading-steps li { margin: 0.7rem 0; padding-left: 0.25rem; }
 
