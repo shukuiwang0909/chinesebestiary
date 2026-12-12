@@ -73,6 +73,8 @@ The Eight Trigrams (八卦 bāguà) are eight combinations of three broken and u
 
 The *Fengsu Tongyi* credits Fuxi with inventing the knotted net for fishing and hunting. This is a less dramatic origin story than the trigrams, but it carries the same structural logic: a net is a pattern imposed on formlessness. The sea is chaos; the net gives it a grid. Whatever falls through the grid is not yet catchable — but everything that enters the grid is ordered, named, and catchable. The trigrams do to change what the net does to water.
 
+The same civilizing work is later carried on by the ministers of the sage-kings rather than by a sovereign: [伯益 bo yi](/creatures/boyi/), whom Shun appointed master of forests and animals and whom tradition credits with co-compiling the *Shanhaijing*, extends Fuxi's ordering impulse outward from patterns and nets to the living creatures of the world — naming them, taming them, and writing them down.
+
 ## Fuxi and Nüwa
 
 The pairing of Fuxi and Nüwa — brother-sister, husband-wife, or simply the two primal forces — is one of the most enduring images in Chinese mythology. Han dynasty tomb murals from Shandong, Xinjiang, and elsewhere show them entwined at the tail, their upper bodies human and upright, their lower bodies a single serpentine coil. Fuxi holds a carpenter's square (矩, representing measurement and the earth); Nüwa holds a compass (规, representing curves and heaven). The tools are the cosmological key: heaven is round, earth is square — the fundamental premise of Chinese cosmology, held in the hands of the two figures who made both.

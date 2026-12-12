@@ -4,6 +4,8 @@ import Base from '../../layouts/Base.astro';
 import { getCreatureImage } from '../../utils/creatureImage';
 import { CATEGORY_LABELS } from '../../utils/taxonomy';
 import ReadingList from '../../components/ReadingList.astro';
+import CreatureSearch from '../../components/creatures/CreatureSearch.astro';
+import type { CreatureSearchInput } from '../../utils/creatureSearch';
 
 export async function getStaticPaths() {
   const creatures = await getCollection('creatures');
@@ -21,6 +23,8 @@ const imageSrc = getCreatureImage(d.id);
 const rwIds = new Set((await getCollection('realworld')).map(e => e.data.id));
 const storyLinks = (await getCollection('stories')).filter(s => s.data.related_creatures.includes(d.id));
 const allCreatures = await getCollection('creatures');
+/** The same catalogue the /creatures index feeds to CreatureSearch, reused here. */
+const searchRecords = allCreatures as unknown as CreatureSearchInput[];
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -101,6 +105,16 @@ const jsonLd = {
         <pre class="stat-block-body">{d.dnd5e.stat_block}</pre>
       </div>
     )}
+
+    <section class="creature-search-block" aria-labelledby="creature-search-heading">
+      <h3 id="creature-search-heading">Search Other Creatures <span class="zh">继续检索其他神兽</span></h3>
+      <p class="creature-search-intro">
+        This page covers one entry. The site-wide search matches names, pinyin and Chinese characters —
+        try <em>kun peng</em>, <em>jiu wei hu</em> or 九尾狐 — or browse the complete list at the
+        <a href="/creatures/">creature index</a>.
+      </p>
+      <CreatureSearch records={searchRecords} showIndex={false} />
+    </section>
 
     <ReadingList />
 
@@ -261,6 +275,17 @@ const jsonLd = {
     font-family: Georgia, serif;
     border-top: 3px solid #c9a96e;
     color: var(--ink);
+  }
+  .creature-search-block {
+    margin: 2.5rem 0 0;
+    padding-top: 1.4rem;
+    border-top: 2px solid var(--gold);
+  }
+  .creature-search-block h3 { margin-top: 0; }
+  .creature-search-intro {
+    margin: 0 0 0.6rem;
+    color: var(--mist);
+    font-size: 0.9rem;
   }
   .constellation-entry {
     margin: 2rem 0 0.5rem;
