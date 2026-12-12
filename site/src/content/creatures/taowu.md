@@ -54,7 +54,7 @@ seo:
 
 ## The Unteachable Son
 
-The *Zuo Zhuan* — a chronicle of the Spring and Autumn period, compiled around the 4th century BCE — delivers the earliest verdict on taowu. He began as a man: the unworthy son of Zhuanxu, one of the ancient Five August emperors. No teacher could reach him; no words would register. Correct him and he turned mulishly defiant (顽); leave him alone and he grew brazen and loud (嚚). He scorned bright virtue itself and threw Heaven's constant order into confusion, so the people named him Taowu. In the same passage, the sage-king Shun drives him out with three fellow reprobates to the four edges of the world to fend off demons — the act that assembles the Four Perils.
+The *Zuo Zhuan* — a chronicle of the Spring and Autumn period, compiled around the 4th century BCE — delivers the earliest verdict on taowu. He began as a man: the unworthy son of Zhuanxu, one of the ancient Five August emperors. No teacher could reach him; no words would register. Correct him and he turned mulishly defiant (顽); leave him alone and he grew brazen and loud (嚚). He scorned bright virtue itself and threw Heaven's constant order into confusion, so the people named him Taowu. In the same passage, the sage-king Shun drives him out with three fellow reprobates to the four edges of the world to fend off demons — the act that assembles the Four Perils, among them [hundun (混沌)](/creatures/hundun).
 
 ## The Beast of the Western Waste
 

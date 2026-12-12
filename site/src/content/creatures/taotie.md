@@ -57,7 +57,7 @@ The northern chapters of the *Classic of Mountains and Seas* (compiled roughly 4
 
 ## From Monster to Moral Verdict
 
-By the 7th century BCE the name had escaped the mountains. The *Zuo Zhuan* chronicle fastens Taotie onto the gluttonous son of the Jinyun clan — a man so greedy for food, bribes, and hoarded wealth that he shared nothing with widows or orphans — and the label hardened into the standard word for rapacious appetite. Later tradition folded him into the Four Perils (四凶): [Qiongqi](/creatures/qiongqi), [Hundun](/creatures/hundun), and [Taowu](/creatures/taowu), each a human vice given a monster's body.
+By the 7th century BCE the name had escaped the mountains. The *Zuo Zhuan* chronicle fastens Taotie onto the gluttonous son of the Jinyun clan — a man so greedy for food, bribes, and hoarded wealth that he shared nothing with widows or orphans — and the label hardened into the standard word for rapacious appetite. Later tradition folded him into the Four Perils (四凶): [Qiongqi](/creatures/qiongqi), [hundun (混沌)](/creatures/hundun), and [Taowu](/creatures/taowu), each a human vice given a monster's body.
 
 ## The Face That Ate the Bronze Age
 
