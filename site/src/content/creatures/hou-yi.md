@@ -59,6 +59,8 @@ This is the foundational moment of Hou Yi's myth — not the sun-shooting, which
 
 The name "Hou Yi" means roughly "Lord Archer Yi." The Shanhaijing calls him simply "Yi" (羿). The honorific "Hou" — a noble title — was added later, reflecting centuries of veneration. By the time the Han dynasty compiled the great mythological encyclopedias, Yi had become the model of the divine hero: the one who did the necessary thing and paid the full price.
 
+He is a different figure from [伯益 bo yi](/creatures/boyi/), the minister Shun appointed over birds and beasts: the archer's name is written 羿 and the minister's 益, two characters that English romanizes identically as "Yi". One clears the world by shooting it, the other by naming and taming it. The two lines are kept separate in the classical sources, and the shared syllable is a coincidence of transliteration rather than a shared identity.
+
 ## Ten Suns
 
 The crisis that made Yi's mission necessary was this: in the time of the sage-king Yao, ten suns appeared in the sky at once.
