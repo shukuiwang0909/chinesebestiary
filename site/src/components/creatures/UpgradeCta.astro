@@ -1,0 +1,134 @@
+---
+/**
+ * UpgradeCta — the upgrade step of the /creatures conversion sequence.
+ *
+ * Authored to sit directly after the search result region (#creature-result):
+ * the visitor lands on the tool, uses it, gets a result, and this block offers
+ * the paid edition immediately after that result.
+ *
+ * Every rendered price comes from the site's plan contract via the resolver.
+ * When no plan contract exists in the repository the resolver returns null and
+ * this block renders without any price, amount, or placeholder figure.
+ */
+import { resolvePlanCatalog } from '../../utils/planPrices';
+
+const catalog = resolvePlanCatalog();
+const entrypoint =
+  catalog?.entrypoint ?? catalog?.plans.find((plan) => plan.href)?.href ?? null;
+---
+<!-- Placed immediately after #creature-result so the result leads straight into the upgrade. -->
+<aside
+  id="creatures-upgrade"
+  class="upgrade-cta"
+  data-placement="post-result"
+  data-plan-source={catalog ? catalog.source : 'none'}
+  aria-label="Bestiary upgrade options"
+>
+  <div class="upgrade-inner">
+    <div class="upgrade-copy">
+      <p class="upgrade-eyebrow">After your match</p>
+      <h3 class="upgrade-heading">Take the whole bestiary with you</h3>
+      <p class="upgrade-desc">
+        The free catalogue covers every entry. The paid edition supports new translations,
+        illustration research, and the tabletop notes that sit beside each passage.
+      </p>
+    </div>
+
+    {catalog && catalog.plans.length > 0 && (
+      <ul class="upgrade-plans" aria-label="Upgrade plans">
+        {catalog.plans.map((plan) => (
+          <li class="upgrade-plan">
+            <span class="upgrade-plan-name">{plan.name}</span>
+            <span class="upgrade-plan-price">{plan.price}</span>
+          </li>
+        ))}
+      </ul>
+    )}
+
+    {entrypoint && (
+      <a class="upgrade-link" href={entrypoint}>See the upgrade options →</a>
+    )}
+  </div>
+</aside>
+
+<style>
+  .upgrade-cta {
+    margin: 1rem 0 0;
+    padding: 1.3rem 1.4rem;
+    border: 1px solid #e0d9c8;
+    border-left: 4px solid var(--gold);
+    border-radius: 4px;
+    background: linear-gradient(135deg, rgba(184, 147, 61, 0.09) 0%, rgba(184, 147, 61, 0.03) 100%);
+  }
+  .upgrade-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+  }
+  .upgrade-copy { flex: 1 1 20rem; }
+  .upgrade-eyebrow {
+    margin: 0 0 0.35rem;
+    color: var(--mist);
+    font-size: 0.74rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .upgrade-heading {
+    margin: 0 0 0.4rem;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 1.05rem;
+    border: none;
+    padding: 0;
+  }
+  .upgrade-desc {
+    margin: 0;
+    color: #555;
+    font-size: 0.88rem;
+    line-height: 1.6;
+  }
+  .upgrade-plans {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .upgrade-plan {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.5rem 0.9rem;
+    border: 1px solid rgba(184, 147, 61, 0.4);
+    border-radius: 3px;
+    background: #fff;
+  }
+  .upgrade-plan-name {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.78rem;
+    color: var(--mist);
+  }
+  .upgrade-plan-price {
+    font-size: 0.95rem;
+    color: var(--ink);
+  }
+  .upgrade-link {
+    align-self: center;
+    padding: 0.55rem 1rem;
+    border-radius: 3px;
+    background: var(--vermillion);
+    color: #fff;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.85rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .upgrade-link:hover { background: #a5301f; color: #fff; }
+
+  @media (max-width: 46rem) {
+    .upgrade-inner { flex-direction: column; align-items: flex-start; }
+    .upgrade-link { align-self: stretch; text-align: center; }
+  }
+</style>
