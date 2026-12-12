@@ -67,7 +67,7 @@ The *Shen Yi Jing* (神异经), a Han compendium attributed to the court wit Don
 
 ## One of the Four Perils
 
-With Taotie (饕餮), Hundun (混沌), and Taowu (梼杌), Qiongqi anchors the roster of the Four Perils — the anti-pantheon a ruler must exile to keep the realm in order. If the Four Divine creatures (四灵) embody harmony, the Four Perils embody its opposites: chaos, gluttony, obstinate ignorance, and perverted justice.
+With Taotie (饕餮), [hundun (混沌)](/creatures/hundun), and Taowu (梼杌), Qiongqi anchors the roster of the Four Perils — the anti-pantheon a ruler must exile to keep the realm in order. If the Four Divine creatures (四灵) embody harmony, the Four Perils embody its opposites: chaos, gluttony, obstinate ignorance, and perverted justice.
 
 ---
 
