@@ -10,6 +10,8 @@ interface Props {
   placeholder?: string;
   resultLimit?: number;
   indexLabel?: string;
+  /** Render the full pinyin index below the results (default true). */
+  showIndex?: boolean;
 }
 
 const {
@@ -19,6 +21,7 @@ const {
   placeholder = 'bái hǔ · bai hu · bai-hu · 白虎',
   resultLimit = 50,
   indexLabel = 'Pinyin index',
+  showIndex = true,
 } = Astro.props;
 
 const payload = buildCreatureSearchPayload((records ?? creatures ?? []) as CreatureSearchInput[]);
@@ -78,6 +81,7 @@ const payloadJson = JSON.stringify(payload)
     <ol class="creature-search-results" data-creature-search-results hidden></ol>
   </slot>
 
+  {showIndex && (
   <nav class="creature-search-index" aria-label={indexLabel} data-creature-search-index>
     {payload.pinyinIndex.map((group) => (
       <section class="creature-search-index-group" data-index-letter={group.letter}>
@@ -97,6 +101,7 @@ const payloadJson = JSON.stringify(payload)
       </section>
     ))}
   </nav>
+  )}
 
   <script type="application/json" data-creature-search-data set:html={payloadJson}></script>
 </div>
