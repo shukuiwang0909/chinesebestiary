@@ -108,3 +108,62 @@ In the *Zhuangzi*, it dramatizes the difference between small and great perspect
 ---
 
 > 🎲 **D&D 5E**: See the full stat block in the lore box below. CR 23 titan (colossal fish-bird shapeshifter), chaotic neutral.
+
+## Is the Kun a Fish? The Shanhaijing Text and Its Translation
+
+Yes. In the lines that open the *Zhuangzi*, the kun (鲲) is a fish by plain statement of the text: it is named as a fish in the first sentence, and it stays one until it transforms. The passage is short enough to quote whole:
+
+> 北冥有鱼，其名为鲲。鲲之大，不知其几千里也；化而为鸟，其名为鹏。鹏之背，不知其几千里也；怒而飞，其翼若垂天之云。
+>
+> "In the Northern Darkness there is a fish, and its name is Kun. The greatness of Kun is such that no one knows how many thousand *li* it spans. It transforms and becomes a bird, and its name is Peng. The back of Peng is so vast that no one knows how many thousand *li* it stretches. When it rouses itself and flies, its wings are like clouds hanging down from the sky."
+
+This is the sentence nearly every English translation renders as "there is a fish called kun", and it is the phrase that brings most readers to this page. One correction belongs here, because it is the commonest error about the creature: the paragraph is from the *Zhuangzi*, not from the *Shanhaijing* (Classic of Mountains and Seas). The two books are habitually shelved together as ancient Chinese bestiaries, and the *Shanhaijing* does name a great Peng bird of the far north — briefly, and with no transformation in it — so retellings fold the two into a single "Shanhaijing" account. The fish is Zhuangzi's; the catalogue of marvels knows only the bird. The full episode, including the small creatures who laugh at the flight, is retold in [the Kun-Peng transformation story](/stories/kun-peng-transforms/).
+
+## Kun and Peng as Two Different Source Traditions
+
+It helps to keep two inheritances apart. On one side stands the Shanhaijing kun — the fish as popular retellings imagine it, catalogued among the marvels of the far north. On the other stands the Zhuangzi peng, the bird of a philosophical parable, whose flight is an argument rather than a sighting. In the text as we have it the fish exists only in the *Zhuangzi*, and the philosopher signals that he is inventing: he cites a lost book of wonders, the *Qi Xie*, as a mock authority, a wink at the reader. The bird, by contrast, has an older and separate pedigree in the wonder-list tradition, where the *Shanhaijing* names a Peng of the northern seas and the *Liezi*'s "Questions of Tang" tells of the great flight across them.
+
+So the two halves of the compound come from two kinds of writing — the fish from philosophy, the bird from the catalogue of marvels — and it was later commentators who did the harmonising, identifying the Northern Darkness with the Bohai Gulf or the Arctic and treating the pair as one being in two states. [The real-world investigation of the whale theory](/real-world/kun-peng/) states the distinction bluntly: the whale reading "mistakes the Zhuangzi for the Shanhaijing." Both halves are old, but they are not the same kind of creature from the same shelf.
+
+## Why "Fish Called Kun" and "Peng Kun" Ask the Same Question
+
+The two queries arrive from opposite ends of the sentence. Readers who meet the translation "there is a fish called kun" search for the kun fish first; readers who hear the bird's name in a poem, a game or a film search "peng kun", putting the bird in front. Chinese fixes the order as 鲲鹏 (kun peng), fish before bird, because the transformation runs that way; English reverses it freely, so "peng kun" and "kun peng" circulate side by side, written solid, hyphenated, or with the tones marked.
+
+Both phrasings are asking one question: what is this thing, is it one animal or two, and where is it written down? The answer is the same paragraph of the *Zhuangzi* — one fish, one bird, one change of form — and the same three follow-ups: how big is it, what does it mean, and is any of it based on a real animal. The compound 鲲鹏 has outlived the parable in modern Chinese as an emblem of scale and ambition, which is why the name turns up in company slogans and spacecraft names as readily as in classics classrooms.
+
+## Size, Colour and Thousand-Li Wings
+
+The text refuses measurement on purpose. The formula 不知其几千里也 — "no one knows how many thousand *li*" — is used twice, once for the fish and once for the bird's back, and it is a refusal dressed as a number. What the parable does specify is motion: the takeoff beats the water for three thousand *li*, the ascent spirals ninety thousand *li* up the whirlwind (扶摇, fuyao), and the whole journey waits on the sixth-month wind. For the wings the image is qualitative rather than numeric — 其翼若垂天之云, "its wings are like clouds hanging down from the sky" — a curtain of cloud rather than a span. Later tellings round this into a wingspan of a thousand *li*; that figure is an embellishment, not a line of the *Zhuangzi*, and it is the reason "thousand-li wings" sticks in the memory.
+
+Colour is where the text is silent and the artists are not. The *Zhuangzi* assigns no colour to either form. The Qing illustration tradition behind this page's plate — the Peng soaring above the northern dark sea, from the *Gujin Tushu Jicheng* — and modern ink-wash treatments alike read the kun as ink-black, the colour of the Northern Darkness it inhabits and of the water element it belongs to, with the peng rendered in blue-black and gold as the same being in its sky form. Treat that palette as later pictorial convention: it fits the poem, but the poem does not state it.
+
+## Kun-Peng in Modern Works
+
+The pair never left circulation, and modern works tend to use one half or the other. Sources are noted with each:
+
+- ***Honor of Kings*** (王者荣耀, Tencent, 2015): the hero Zhuangzi rides a giant kun into battle — the fish treated as a mount rather than a philosopher's image.
+- ***Big Fish & Begonia*** (大鱼海棠, B&T Studio, 2016): souls take fish form, and the giant kun anchors the film's imagery — the most sustained modern visual reading of the fish half of the pair.
+- ***Chang An*** (长安三万里, Light Chaser Animation, 2023): an animated portrait of young Li Bai that uses his peng poem, "one day the great Peng rises with the wind", as its emblematic line.
+- ***Journey to the West*** (西游记, Ming dynasty novel): the Golden-Winged Great Peng (金翅大鹏) of Lion Camel Ridge, an adaptation that turns the bird into a demon prince and a match for Sun Wukong.
+- **Poetry and idiom**: Li Bai's "To Li Yong" (上李邕, Tang) keeps the peng on school syllabuses, and 鲲鹏展翅, "the kun peng spreads its wings", survives as a set phrase for a venture taking off.
+
+Screen and game dates above follow the works' own credits and release records; the classical citations sit in the source box at the top of this entry.
+
+## Other Fish-Bodied and Bird-Bodied Entries in the Bestiary
+
+Kun-Peng is the bestiary's most famous shapeshifter between sea and sky, but it is not the only fish-bodied or bird-bodied entry:
+
+- [Yingyu](/creatures/yingyu/) — the *Shanhaijing*'s fish with a bird's wings, whose call sounds like a mandarin duck: the closest thing in the catalogue to a literal fish-bird.
+- [Luan Bird](/creatures/luan-bird/) — the five-coloured pheasant whose appearance certifies peace under heaven (见则天下安宁), the bestiary's great omen-bird.
+- [Yuqiang](/creatures/yuqiang/) — the North Sea deity with a human face and a bird's body, another northern being that mixes bird form with water.
+- [Zhulong](/creatures/zhulong/) — the Torch Dragon, a colossal northern creature from a separate source tradition, useful for comparison with the Peng's scale.
+- [Xiezhi](/creatures/xiezhi/) — a hybrid beast of another kind, for readers tracing how the bestiary handles mixed bodies generally.
+
+## Further Reading
+
+- [The Kun-Peng transformation story](/stories/kun-peng-transforms/) — the full Zhuangzi episode with the cicada and the dove.
+- [Was the Kun-Peng really a whale?](/real-world/kun-peng/) — the whale theory examined against the text's genre.
+- [Zhulong](/creatures/zhulong/) and [Yuqiang](/creatures/yuqiang/) — other beings of the far north.
+- [Luan Bird](/creatures/luan-bird/) — the bestiary's other great bird of omen.
+
+Browse the rest in [the searchable bestiary](/creatures/), grouped by Four Perils, Four Divine and pinyin, or set the Kun-Peng against another colossus in the [beast-versus comparison](/versus/).
