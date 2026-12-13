@@ -65,7 +65,7 @@ The taotie's face was famous before the chronicle was ever written. From the Sha
 
 ## The Monster Hollywood Met
 
-For most Western viewers, one film defines the beast: Zhang Yimou's *The Great Wall* (2016), in which swarm-minded taotie pour out of the mountains every sixty years to devour everything in their path. The creature design keeps the antique anatomy — eyes clustered on the shoulders, a body low and ravenous — and scales it into a blockbuster horde.
+For most Western viewers, one film defines the beast: Zhang Yimou's *The Great Wall* (2016), in which swarm-minded taotie pour out of the mountains every sixty years to devour everything in their path. The creature design keeps the antique anatomy — eyes clustered on the shoulders, a body low and ravenous — and scales it into a blockbuster horde. Cinema is not the only modern industry that recruits the old monsters: Chinese aerospace storytelling does it too, peopling [the Nantianmen Project and its mythological ship names](/articles/nantianmen-project/) with beasts out of the same classic.
 
 ## Sanxingdui: A Different Bronze Tradition
 
