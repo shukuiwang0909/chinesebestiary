@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Nantianmen Project (南天门计划): What AVIC's Sci-Fi Space Fleet Really Is"
-description: "The Nantianmen Project (南天门计划) is AVIC's aerospace science-fiction universe: Luanniao carrier, Xuannü and Baidi fighters. Is it real, and who runs it?"
+title: "Nantianmen Project 南天门计划: What It Is and If It's Real"
+description: "What the Nantianmen Project actually is, where the claim came from, why it gets mistaken for a real Chinese space programme, and the myth behind the name."
 image: /images/creatures/jiutian-xuannu.jpg
 pubDate: 2026-10-14
 updated: 2026-12-13
