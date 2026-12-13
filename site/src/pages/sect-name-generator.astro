@@ -52,15 +52,32 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
         "@type": "Question",
         "name": "Can I use a generated sect name in my novel or game?",
         "acceptedAnswer": { "@type": "Answer", "text": "Yes. Individual names are not copyrightable and every component is public-domain classical vocabulary. Use them freely for novels, tabletop campaigns, and games." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I name a demonic sect?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Take the epithet from a demonic word family — erosion verbs (蚀, 断, 灭), netherworld nouns (幽冥, 九幽, 黄泉), or body and negation words (白骨, 万魂, 无赦) — then choose the institution word for the kind of evil organization you want: 教 for a mass cult, 宗 for a rival establishment that claims legitimacy, 派 for a clan of killers, 宫 or 殿 for a decadent court." }
+      },
+      {
+        "@type": "Question",
+        "name": "Should a sect name be two characters or three?",
+        "acceptedAnswer": { "@type": "Answer", "text": "The genre default is three characters total: a two-character epithet plus a one-character institution word, as in 紫霄宗 or 血河派. Grander sects sometimes take four characters with a two-character institution word (紫霄仙宗). A bare two-character name reads as a place or a concept, not an organization." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use real Chinese place names in a sect name?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — 昆仑, 峨眉, 终南 and 青城 are used constantly in the genre, and a real mountain buys instant geography. Take care with real living religious institutions such as 武当 and 少林, which carry their own history, and with modern real places that break the setting. The safe pattern is a real landscape word with an invented institution word." }
       }
     ]
   })} />
 
   <h1>Sect Name Generator <span class="zh">宗门名生成器</span></h1>
 
-  <p class="lede">Every cultivator answers to a banner. This generator builds xianxia sect names the way Chinese authors build them: a <strong>two-character classical epithet</strong> fused with an <strong>institution word</strong> that quietly announces the sect's social standing — a 宫 is rich and remote, a 谷 is reclusive, an 教 is one sermon away from heresy. Each result comes with pinyin, a literal meaning, and a <strong>patron beast from the Classic of Mountains and Seas</strong>.</p>
+  <p class="lede">Every cultivator answers to a banner. This xianxia sect name generator builds names the way Chinese authors do: a <strong>two-character classical epithet</strong> fused with an <strong>institution word</strong> that announces the sect's standing — a 宫 is old money, a 谷 is a recluse, an 教 is one sermon away from heresy. Every result carries pinyin, a literal meaning, a register note, and a <strong>patron beast from the Classic of Mountains and Seas</strong>.</p>
 
-  <div class="generator">
+  <div class="generator" id="generator">
+    <p class="tool-label"><span class="zh">宗门名生成器</span> <span class="en">Sect Name Generator · 正 / 魔 / 玄 / 山水 × 建制</span></p>
+    <p class="tool-caption">选道统（正 / 魔 / 玄 / 山水）与建制，生成带拼音、释义、语域与镇派神兽的宗门名，可一键复制。</p>
     <div class="controls">
       <label>
         Allegiance <span class="zh">正邪</span>
@@ -100,7 +117,7 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
       </dl>
       <div class="guardian" id="r-guardian"></div>
       <div class="result-actions">
-        <button id="copy-btn" class="ghost-btn" type="button">Copy result</button>
+        <button id="copy-btn" class="ghost-btn" type="button">Copy result <span class="zh">复制</span></button>
         <button id="again-btn" class="ghost-btn" type="button">Found another</button>
       </div>
     </div>
@@ -111,12 +128,86 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     </div>
   </div>
 
-  <h3>How sect names work <span class="zh">立派之道</span></h3>
-  <p>A xianxia sect name is one formula with two moving parts. The <strong>epithet</strong> is the claim: a celestial image (Purple Firmament 紫霄), a moral banner (Flood-like Righteousness 浩然, straight from Mencius), or a threat (Blood River 血河). The <strong>institution word</strong> is the social register — and it is doing more work than the epithet. 宗 and 派 are respectable. 宫 and 殿 are old money. 阁 and 楼 sell information in the jianghu. 谷 and 岛 are recluses. And 教 — the "Teaching" — is where fiction parks its heterodox movements, from the White Lotus to every demonic cult in web novels.</p>
-  <p>The demonic register has its own grammar: erosion verbs, netherworld nouns, negation. 幽冥 (Netherdark), 九幽 (the Nine Netherworlds), 白骨 (White Bone) — a righteous sect is named for what it reveres; a demonic sect is named for what it consumes. Meanwhile the reclusive schools take landscape names — Listening-to-Snow, Azure Waves — because in the logic of the genre, the mountain <em>is</em> the sect.</p>
-  <p>Founding a sect for a story? Name its members with the <a href="/cultivator-name-generator/">Cultivator Name Generator</a>, give the founder a title with the <a href="/name-generator/">Dao Hao Generator</a>, and arm them with the <a href="/sword-name-generator/">Sword Name Generator</a>.</p>
+  <h2>怎么读一个生成出来的宗门名：拼音、字面义、语域</h2>
+  <p class="section-sub">How to read a generated sect name: pinyin, literal gloss, register</p>
+  <p>Press <strong>立派</strong> and the card answers three separate questions about the same name, in a fixed order: <strong>拼音 pinyin</strong> — how do I say it; <strong>字面义 literal gloss</strong> — what does it actually claim; <strong>语域 register</strong> — what kind of organization does it sound like?</p>
+  <p><strong>Pinyin first.</strong> Tone marks are not decoration. 紫霄 Zǐxiāo rises and then levels off; it is built to be said aloud across a courtyard. Read your result out loud once before you put it in a chapter, and check that it does not collapse into a homophone on the way — 霄 xiāo ("firmament") and 宵 xiāo ("night") are pronounced identically, and a listener will hear whichever the epithet's meaning points at.</p>
+  <p><strong>The literal gloss second.</strong> The gloss stays deliberately literal: 紫霄 is "purple firmament", never "mystic sky". The literal sense is what the characters actually put in a reader's head — a colour, a weather, an animal, a threat. If the gloss fights the mood you wanted, the gloss wins, because it is what Chinese readers see first.</p>
+  <p><strong>Register last — and it is the layer most tools skip.</strong> The register line names the social class of the organization: orthodox mainstream, old money, heterodox, or reclusive. A sect name is a claim about where its members stand in the jianghu, and the institution word is how that claim is heard. A usable xianxia sect name generator shows all three layers; a string of characters is only a third of the answer. The fourth line on the card, the patron beast, is this site's own conceit — pick one whose <a href="/creatures/">山海经 entry</a> matches the sect's temperament.</p>
 
-  <h3>FAQ</h3>
+  <h2>公式只有两个部件：两字雅称 + 建制词</h2>
+  <p class="section-sub">The formula has exactly two parts: a two-character epithet plus an institution word</p>
+  <p>Strip the poetry away and every sect name in the genre is two pieces: a <strong>two-character epithet 雅称</strong> and an <strong>institution word 建制词</strong>. 紫霄宗 = 紫霄 + 宗. Nothing else is structural — not the founder, not the mountain, not the number of characters in an English rendering.</p>
+  <p>The epithet comes out of one of four word-hoards. <strong>Celestial imagery</strong>: 紫霄 (Purple Firmament), 太一 (the Supreme One), 紫微 (the imperial star palace). <strong>Moral claims</strong>: 浩然 (Mencius's "flood-like qi"), 明德 ("luminous virtue", straight from the Great Learning). <strong>Threats</strong>: 血河 (Blood River), 白骨 (White Bone), 万魂 (Ten Thousand Souls). <strong>Landscape</strong>: 听雪 (Listening to Snow), 沧浪 (Azure Waves, from the fisherman's song). Real authors raid the Daozang, the Shijing, the Chu Ci and local gazetteers for these; the best epithets are quotations a literate reader half-recognizes.</p>
+  <p>This is why the epithet pool decides the quality of the output. A chinese sect name generator with eighty pretty words produces eighty names with one flavour. The tool on this page keeps four separate pools — 正, 魔, 玄, 山水 — because in this genre the pools <em>are</em> the poetics: choosing 道统 above is really choosing which word-hoard the epithet is drawn from.</p>
+
+  <h2>建制词决定地位：宗/派、宫/殿、谷/岛、教各是什么</h2>
+  <p class="section-sub">The institution word decides status: 宗/派, 宫/殿, 谷/岛, 教</p>
+  <p>The second part of the name does more work than the two characters before it. It tells a reader whether the sect is a mainstream institution, an old fortune, a hermitage, or a movement — before a single plot point lands.</p>
+  <table class="guide-table">
+    <thead>
+      <tr><th>建制词</th><th>Pinyin</th><th>What it is</th><th>How it reads</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="zh">宗</td><td>zōng</td><td>The grand, ancestor-founded sect</td><td>Orthodox mainstream — the default righteous great sect</td></tr>
+      <tr><td class="zh">派</td><td>pài</td><td>A lineage or faction split off from a parent</td><td>Factional — implies inheritance disputes and internal politics</td></tr>
+      <tr><td class="zh">宫</td><td>gōng</td><td>A palace</td><td>Old money: wealthy, remote, above the fray</td></tr>
+      <tr><td class="zh">殿</td><td>diàn</td><td>A hall</td><td>Ritual gravity, temple-adjacent, imperial in feel</td></tr>
+      <tr><td class="zh">谷</td><td>gǔ</td><td>A valley</td><td>Reclusive — the sect is the place, and the place is hidden</td></tr>
+      <tr><td class="zh">岛</td><td>dǎo</td><td>An island</td><td>Overseas, beyond the mainland's law: immortal markets and sea fog</td></tr>
+      <tr><td class="zh">教</td><td>jiào</td><td>A teaching, a movement</td><td>Heterodox — from the White Lotus to every demonic cult in web novels</td></tr>
+    </tbody>
+  </table>
+  <p>Two pairs deserve special attention. <strong>宗 versus 派</strong>: a 宗 is the trunk, a 派 is a branch — if your story is about a schism, the parent house is a 宗 and the rebels are a 派. <strong>谷 versus 岛</strong>: both are reclusive, but a 谷 hides inside the map and an 岛 hides off it. A valley sect can be reached by a determined protagonist; an island sect needs a boat and a reason.</p>
+  <p>And <strong>教</strong> is the strongest lever in the system. Keep the epithet, change only the institution word, and the register flips: 九幽宗 is a grim but legitimate establishment you could negotiate with; 九幽教 is a congregation. When a name has to sound like a threat to the social order rather than a rival to the hero's school, 教 is the character you change.</p>
+
+  <h2>十个真名逐个拆：为什么听起来正或听起来邪</h2>
+  <p class="section-sub">Ten names, taken apart: why each one sounds 正 (orthodox) or 邪 (heterodox)</p>
+  <p>Ten names in the style this cultivation sect name generator produces, each split into its two parts with a verdict. Notice how often the verdict is settled by the institution word alone.</p>
+  <table class="guide-table">
+    <thead>
+      <tr><th>宗门名</th><th>Pinyin</th><th>拆解</th><th>听感</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="zh">紫霄宗</td><td>Zǐxiāo Zōng</td><td>紫霄 "purple firmament" + 宗</td><td><strong>正.</strong> Purple is the colour of the Daoist high heavens; 宗 makes it an institution. Reads as the default righteous great sect.</td></tr>
+      <tr><td class="zh">浩然宗</td><td>Hàorán Zōng</td><td>浩然 Mencius's "flood-like qi" + 宗</td><td><strong>正, stiff.</strong> A sect that quotes the classics at you: moral authority, slightly insufferable.</td></tr>
+      <tr><td class="zh">正一宫</td><td>Zhèngyī Gōng</td><td>正一 "Orthodox Unity" (a real Daoist lineage) + 宫</td><td><strong>正, wealthy.</strong> State-sponsored Daoism: imperial patronage, old money, distant from the jianghu.</td></tr>
+      <tr><td class="zh">太一殿</td><td>Tàiyī Diàn</td><td>太一 the Supreme One, a Han-dynasty high god + 殿</td><td><strong>正, ancient.</strong> Ritual gravity; the name feels older than the genre itself.</td></tr>
+      <tr><td class="zh">玄阴宗</td><td>Xuányīn Zōng</td><td>玄阴 "mysterious yin" + 宗</td><td><strong>邪 but respectable.</strong> Sinister and legitimate at once — the sect you can still negotiate with.</td></tr>
+      <tr><td class="zh">九幽教</td><td>Jiǔyōu Jiào</td><td>九幽 the Nine Netherworlds + 教</td><td><strong>邪.</strong> A mass movement from under the earth; 教 is what turns a gloomy name into a cult.</td></tr>
+      <tr><td class="zh">血河派</td><td>Xuèhé Pài</td><td>血河 "blood river" + 派</td><td><strong>邪, factional.</strong> A clan of killers with a family tree — violent, but not a church.</td></tr>
+      <tr><td class="zh">白骨教</td><td>Báigǔ Jiào</td><td>白骨 "white bone" + 教</td><td><strong>邪.</strong> The corpse-cult reading. The same epithet on 宗 would sound merely grim.</td></tr>
+      <tr><td class="zh">听雪谷</td><td>Tīngxuě Gǔ</td><td>听雪 "listening to snow" + 谷</td><td><strong>正, reclusive.</strong> Quiet and gentle; the sect is a place, and the place is hidden.</td></tr>
+      <tr><td class="zh">沧浪岛</td><td>Cānglàng Dǎo</td><td>沧浪 "azure waves" (the fisherman's song) + 岛</td><td><strong>Neutral, offshore.</strong> Immortals beyond the mainland's law: markets, sea fog, no jurisdiction.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>常见起名错误：雅称与建制词互相打架</h2>
+  <p class="section-sub">The common mistake: an epithet and an institution word that fight each other</p>
+  <p>Most bad sect names are not ugly — they are contradictory. The epithet promises one thing and the institution word promises another, and the reader's ear files the result as comedy or as a translation error.</p>
+  <ul class="error-list">
+    <li><strong>血河宫.</strong> 血河 says slaughter; 宫 says legitimacy, banquets and inherited porcelain. The combination can work if you want decadent villainy — a blood-soaked court with good taste — but as a straight demonic sect it reads as a punchline. 血河派 or 血河教 does the job cleanly.</li>
+    <li><strong>浩然教.</strong> 浩然 is the most Confucian epithet in the pool. On 教 it becomes an advertisement of hypocrisy: readers will assume the sect is corrupt precisely because it claims virtue. Excellent for a false righteous sect, wrong for a sincere one.</li>
+    <li><strong>听雪宗.</strong> 听雪 is a place-image and wants 谷, 山 or 峰. On 宗 it grows into a large institution and loses the hermit flavour that made the epithet worth choosing. 听雪谷 is quiet; 听雪宗 is a bureaucracy in the snow.</li>
+    <li><strong>两个雅称硬拼.</strong> 紫霄太一宗 stacks two epithets. The genre's ear expects two characters of image and one of institution; past that, the name reads like a translated title or a gazetteer entry rather than a school.</li>
+    <li><strong>建制词通胀.</strong> A two-hut school called 宗, or a continent-spanning orthodoxy called 门, both read as satire. Size the institution word to the organization you actually want.</li>
+    <li><strong>生僻字.</strong> If a reader cannot pronounce it, type it into a search box, or say it in a voice chat, the name will not spread. Tone marks help; obscure characters do not.</li>
+  </ul>
+
+  <h2>FAQ：魔道宗门怎么起、两字还是三字、能不能用真实地名</h2>
+  <p class="section-sub">Demonic sects, name length, and real place names</p>
+  <details>
+    <summary>魔道宗门怎么起？（How do I name a demonic sect?）</summary>
+    <p>Work in two steps. First take the epithet from one of three demonic word families: <strong>erosion verbs</strong> (蚀 shí "erode", 断 duàn "sever", 灭 miè "extinguish"), <strong>netherworld nouns</strong> (幽冥 Netherdark, 九幽 the Nine Netherworlds, 黄泉 the Yellow Springs), and <strong>body or negation words</strong> (白骨 White Bone, 万魂 Ten Thousand Souls, 无赦 No Pardon). Then choose the institution word for the kind of evil organization you actually need: <strong>教</strong> for a mass cult, <strong>宗</strong> for a rival establishment that insists it is legitimate, <strong>派</strong> for a clan of killers with a family tree, <strong>宫</strong> or <strong>殿</strong> for a decadent court. The rule of thumb: a righteous sect is named for what it reveres, a demonic sect for what it consumes.</p>
+  </details>
+  <details>
+    <summary>两字还是三字？（Two characters or three?）</summary>
+    <p>The genre default is <strong>three characters in total: a two-character epithet plus a one-character institution word</strong> — 紫霄宗, 血河派, 听雪谷. That is what "two or three" usually means in practice: the epithet is two characters, the finished name is three. Grander or older sects sometimes take four characters with a two-character institution word (紫霄仙宗, 太一道宗), and a handful of mythic names run longer, but past four characters a name starts to sound like a place name or a translated title. A bare two-character name (紫霄) reads as a place or a concept, not an organization — institutions need their institution word.</p>
+  </details>
+  <details>
+    <summary>能不能用真实地名？（Can I use real place names?）</summary>
+    <p>Yes — the genre does it constantly. 昆仑, 峨眉, 终南 and 青城 all appear in real novels as sect seats or sect names, and a real mountain buys instant geography. Two cautions. First, real <em>living</em> religious institutions such as 武当 and 少林 carry their own history and their own readers; borrowing them can read as fan fiction of the actual organization rather than of your world. Second, modern real places — a city, a province, a street — yank readers out of the setting. The safe pattern is a real landscape word with an invented institution: a real peak, a fictional sect on top of it.</p>
+  </details>
   <details>
     <summary>How are xianxia sect names built?</summary>
     <p>Nearly all follow one formula: a two-character epithet (a natural image, a cosmological term, or a moral claim) plus an institution word. The institution word carries the register: 宗 zōng and 派 pài are orthodox mainstream, 教 jiào smells of heterodoxy, 宫 gōng signals wealth and distance, 谷 gǔ means a reclusive valley sect.</p>
@@ -133,6 +224,11 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     <summary>Can I use a generated sect name in my novel or game?</summary>
     <p>Yes — names are not copyrightable and every component is public-domain classical vocabulary. Use freely.</p>
   </details>
+
+  <h2>回到生成器再生成一次</h2>
+  <p class="section-sub">Back to the generator — roll another one</p>
+  <p>The formula is short on purpose: two characters of image, one character of institution, and a register you chose deliberately. Names are cheap; the ear is what you are training. Generate ten, read each one out loud, and keep the one that still sounds like something a character would say with a straight face. Then copy it and build out the rest of the cast — members with the <a href="/cultivator-name-generator/">Cultivator Name Generator</a>, the founder's title with the <a href="/name-generator/">Dao Hao Generator</a>, the sect's blade with the <a href="/sword-name-generator/">Sword Name Generator</a>.</p>
+  <p><a class="back-to-generator" href="#generator">回到生成器再生成一次 · Back to the generator ↑</a></p>
 
   <p class="creature-cta">The greatest sects draw their power from the cardinal guardians. <a href="/creatures/xuanwu/">Xuanwu 玄武</a> — tortoise and snake entwined, hidden power of the north — and <a href="/creatures/qinglong/">Qinglong 青龙 →</a>, the ascending azure dragon of the east.</p>
 
@@ -325,7 +421,7 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     var done = function () {
       var btn = document.getElementById('copy-btn');
       btn.textContent = 'Copied!';
-      setTimeout(function () { btn.textContent = 'Copy result'; }, 1500);
+      setTimeout(function () { btn.innerHTML = 'Copy result <span class="zh">复制</span>'; }, 1500);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
@@ -420,6 +516,33 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
   summary { cursor: pointer; font-weight: bold; font-size: 0.95rem; }
   .creature-cta { background: var(--paper); border: 1px solid #e0d9c8; border-radius: 4px; padding: 0.9rem 1.1rem; font-size: 0.9rem; }
   .creature-cta a { color: var(--vermillion); }
+
+  h2 { margin-top: 2.2rem; }
+  .section-sub { margin: -0.4rem 0 0.9rem; font-size: 0.82rem; color: var(--mist); letter-spacing: 0.02em; }
+  .tool-label { margin: 0 0 0.15rem; font-family: 'Cinzel', Georgia, serif; font-size: 0.95rem; letter-spacing: 0.04em; color: var(--ink); }
+  .tool-label .en { font-size: 0.78rem; color: var(--mist); letter-spacing: 0.03em; }
+  .tool-caption { margin: 0 0 1.1rem; font-size: 0.85rem; color: var(--mist); }
+  .guide-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 1.1rem 0; }
+  .guide-table th {
+    text-align: left; padding: 0.4rem 0.6rem; background: #f5f1e8;
+    border-bottom: 2px solid var(--gold); font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.78rem; letter-spacing: 0.05em;
+  }
+  .guide-table td { padding: 0.45rem 0.6rem; border-bottom: 1px solid #e0d9c8; vertical-align: top; }
+  .guide-table tr:last-child td { border-bottom: none; }
+  .error-list { padding-left: 1.1rem; }
+  .error-list li { margin: 0.6rem 0; font-size: 0.92rem; }
+  .back-to-generator {
+    display: inline-block; font-family: 'Cinzel', Georgia, serif; font-size: 0.92rem;
+    padding: 0.55rem 1.3rem; background: var(--vermillion); color: #faf8f3;
+    border-radius: 3px; text-decoration: none; transition: background 0.15s;
+  }
+  .back-to-generator:hover { background: #a5301f; color: #faf8f3; }
+
+  @media (max-width: 46rem) {
+    .guide-table { font-size: 0.78rem; }
+    .tool-label .en { display: block; }
+  }
   details p { font-size: 0.9rem; margin: 0.6rem 0 0.2rem; }
 
   @media (max-width: 46rem) {

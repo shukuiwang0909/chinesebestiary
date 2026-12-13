@@ -1,5 +1,6 @@
 ---
 id: xuangui
+freeform: true
 name:
   en: Xuangui
   zh_cn: 旋龟
@@ -49,30 +50,86 @@ seo:
   related_entries: ["nuwa", "chiru", "lushu", "yingyu", "huahuai"]
 ---
 
-## Three Species, One Body
+## 旋龟是什么：一句话定位与原典出处
 
-The *Shanhaijing* constructs most of its hybrids from two components: human face on animal body, or one animal's head on another animal's body. The Xuangui escalates this to three: turtle body, bird head, snake tail. No human element — this is a purely animal composite, which puts it in a different category from the deities and demigods whose human faces signal their relationship to humanity.
+旋龟是《山海经·南次一经》杻阳之山上的一只三合一异兽：背是龟，头是鸟，尾是蛇，叫起来像劈开木头，佩带在身上不会聋，还能拿来治脚底的老茧。中文名旋龟，拼音 xuán guī，去掉声调写作 xuan gui；英文条目名 Xuangui，海外读者搜 xuangui shanhaijing 时找的大多就是这一条。
 
-The three components are not arbitrary. The turtle, bird, and snake are the three anatomical types that appear most consistently in Chinese cosmological iconography as representatives of different cosmic zones:
+出处只有一处，但这一处把形貌、声音、功效三层信息一次给全：《南次一经》写到“又东三百七十里，曰杻阳之山”之后，先记山南的赤金、山北的白金，再记这只兽。经文没有给它加“见则大水”“见则天下大旱”这类占验，也没有把它写成长寿祥瑞。它是一条药兽，价值落在身体上，不落在预兆上。
 
-**Turtle** (龟 *guī*): earth, endurance, the ancient deep. In Chinese creation mythology, the giant turtle (鳌 *áo*) was the foundation of the world — Nüwa cut its legs to prop up the four corners of the sky. The Yellow River Turtle brought the River Chart to the sage-emperor Yu. The turtle's shell maps onto the dome of heaven and the flat earth. The Xuangui's body is this foundation.
+## 原文与逐句释义：杻阳之山、鸟首虺尾
 
-**Bird** (鸟): sky, alertness, communication. Birds are the Shanhaijing's consistent sky-beings — they move between earth and heaven, they carry messages, they announce the movements of the divine world. The bird's head at the front of the Xuangui gives it the sky's awareness.
+> 又东三百七十里，曰杻阳之山，其阳多赤金，其阴多白金。有兽焉，其状如龟而鸟首虺尾，其名曰旋龟，其音如判木，佩之不聋，可以为底。
 
-**Snake** (虺, a venomous viper): water, the underworld, vital force. Snakes in the Shanhaijing are consistently water-adjacent and underworld-connected — they appear with water gods, they represent the hidden energy of deep places. The snake tail at the rear of the Xuangui grounds it in the world below.
+- **又东三百七十里，曰杻阳之山**：从上一座山往东三百七十里，到杻阳之山。这是路线里程，却决定了旋龟在整条南山首经里的坐标，下一节会把它放回队列里看。
+- **其阳多赤金，其阴多白金**：山南出铜（赤金），山北出银（白金）。一山两色金属，是《山海经》惯用的开场：先给物产，再给生物。
+- **有兽焉，其状如龟而鸟首虺尾**：形体像龟，头却是鸟头，尾巴是虺尾。虺（huǐ）是小蛇、毒蛇的统称，不是随便一条尾巴。
+- **其名曰旋龟**：名“旋龟”。“旋”有回旋、转动之义，后人常拿来解释它的背甲纹路或行走姿态，但经文本身没有交代命名理由，这一点后面还会提到。
+- **其音如判木**：叫声像劈开木头。“判”是剖分、劈裂，所以这是干脆的爆裂声，不是呜咽，也不是鸟鸣。
+- **佩之不聋**：佩带它，耳朵不聋。“佩”是系在身上，不是吃下去。
+- **可以为底**：可以治“底”。全条最难读的就是这两个字，下一节专门处理。
 
-A creature simultaneously earth, sky, and underworld is cosmologically complete. It inhabits every tier.
+## 三兽一体：龟、鸟、蛇各指什么
 
-## Medical Function
+《山海经》的混合体大多是两件拼一件：人面兽身、鸟首龙身。旋龟是少数三件拼一件的——龟身、鸟首、虺尾。所以它读起来不只是“奇怪”，而是三种物性被压在同一具身体上。
 
-The practical consequences are specific: wearing the Xuangui prevents deafness, and it can treat calluses. Both are common, chronic conditions that significantly affected quality of life in the pre-modern world. Deafness was irreversible once it set in; calluses from walking on bare or rough ground accumulated over years and could become genuinely painful.
+- **龟是底子**：负重、长寿、下沉，背甲像一只可以随身携带的盖。经文的功效全部落在“佩”与“底”上，都贴着身体的下半截与体表，与龟这种贴地的形象相合。
+- **鸟首是前端**：鸟在《山海经》里常与天、与消息、与听觉相连。旋龟的头不是兽头而是鸟头，配上“佩之不聋”，最容易让人想到鸟的听觉。经文没有明说因果，但这层联想不是后人硬加，是文本自己留出的口子。
+- **虺尾是后端**：虺是小毒蛇。蛇在《山海经》里与水、与地下、与蜕换相关。一条龟身上长出毒蛇的尾巴，等于把甲、羽、鳞三种质感硬接在一起——图像上最难画，也最出效果。
 
-The Shanhaijing does not explain the mechanism. It does not say that the bird head's acute hearing transfers to the wearer, or that the snake tail's skin-smoothing properties treat the calluses. It simply notes the benefit, as it notes the speed-giving property of the Lushu and the scabies-preventing property of the Chiru. The creature's body is a pharmacopoeia; the explanatory framework is not required.
+三种物性对应三个方向：地、天、水。经文并没有说它在“贯通三界”，那是后世的引申；但三兽一体的构形本身，确实给了引申的余地。写条目时把“文本说了什么”和“后人读出了什么”分开，比直接把它写成宇宙论符号更稳。
 
-## The Snake Tail
+## 判木之声、佩之不聋、可以为底：三种说法怎么读
 
-The Ming dynasty woodblock illustration of the Xuangui captures something the text only implies: the snake tail is long. Disproportionately long for a turtle's body. It extends and coils beyond the shell's rear edge, a sinuous serpentine length that makes the creature read as more snake-influenced than a simple "turtle with a snake tail" would suggest. In the illustration, the tail is raised at its tip — the head-like end of the viper's tail angled upward as if aware, as if the tail has its own perspective.
+这三句是旋龟条目里最容易翻错、也最容易写油的地方。
 
-The turtle body is heavy, stable, ancient. The bird head is small, alert, quick. The snake tail is long, mobile, alive in a way the shell cannot be. The Xuangui puts these three textures together and makes you feel all three at once.
+**判木**。判是剖开，《说文》一系释为“分”。劈木的声音是短促的爆裂声。旧注没有为这个比喻再作发挥；今人有的读作“木头断裂”，有的读作“斧头劈进木料”，质感略有不同，但都不是鸣叫。若随手译成“声音像敲木头”，那一层脆裂就丢了。
 
-See [Nüwa](/creatures/nuwa/) for the mythological connection between turtles and the foundation of the world; see [Chiru](/creatures/chiru/) for another southern mountain creature whose value is medical.
+**佩之不聋**。佩是佩带、系在身上。《山海经》的“佩之”和“食之”是两套用法：食是吃进去，佩是带在身上，郭璞注也没有把这条解成“吃了治耳疾”。为什么偏偏是耳？最稳妥的写法是：经文只给结论，不给机制。可以补一句“或与鸟首的听觉相配”，但要标明这是解释，不是原文。
+
+**可以为底**。这里分歧最大，至少有三读：
+
+1. **底 = 胝**（zhī），脚底的老茧。郭璞注以下、郝懿行一系多取此说，“可以为底”即“可以治足底之胝”。这是最通行、也最贴合“佩”“底”这类身体部位的读法。
+2. **底 = 砥**，磨石。解作“可以拿它当磨石用”，把旋龟的甲当工具。文献依据较弱，但并非无人主张。
+3. **底 = 底部、垫底之物**，即“可以垫在下面”。这一读更晚，多半是从字面想当然推出来的。
+
+多数现代注译本取第一种。条目里最好三种并列，再说主流取哪一种，而不是只写一种当定论——旋龟值得单列，一半就在这个“底”字上。
+
+## 它在南次一经路线上的位置与前后异兽
+
+《南次一经》是一条自西向东的山列，旋龟出现在第四座山。把前后串起来，能看出它并不孤立：
+
+- 第 1 站 招摇之山：狌狌（状如禺而白耳）、祝余、迷榖，是整条经的开篇之山。
+- 第 2 站 堂庭之山：白猿、水玉、黄金，物产多于异兽。
+- 第 3 站 即翼之山：多怪兽、怪鱼、怪蛇，经文直说“不可以上”。
+- 第 4 站 杻阳之山：**旋龟**在此；怪水出焉，东流注于宪翼之水。
+- 第 5 站 柢山：鯥，状如牛、蛇尾有翼的陵居之鱼，冬死而夏生。
+- 第 6 站 亶爰之山：类，自为牝牡的兽，食者不妒。
+- 第 7 站 基山：多怪兽怪木，猼訑一类多目多耳的异形集中在这一段。
+- 第 8 站 青丘之山：九尾狐、灌灌、赤鱬，是南次一经里名声最大的一站。
+- 第 9 站 箕尾之山：南次一经的收尾之山，水出焉而南流。
+
+旋龟所在的杻阳之山有自己的水：怪水从这里发源，东流注入宪翼之水。经文把兽和水写在同一段，说明它不是一条孤立的“异兽词条”，而是这条山脉物产清单里的一行。前一座即翼之山“不可以上”，后一座柢山记的是水中之鯥——一山不可登，一山多水族，旋龟夹在中间，位置偏“可近而不可犯”。
+
+## 后世图像与常见误读
+
+**图像**。今存最常被引的是明万历二十五年（1597）蒋应镐本《山海经图》：龟身短壮，鸟首小而警觉，蛇尾细长、尾端上举，像有自己的方向。清代汪绂《山海经存》一系的图则把蛇尾画得更缠绕，龟甲纹样更程式化。两套图都晚出，不能当作古本原貌，但画师都抓住了经文最关键的一点：三种质感必须同时在场。
+
+**误读之一：把旋龟当成玄龟、玄武。** 名字相近，字也常通假，但《山海经》里的旋龟是南次一经的一只小兽，不是北方黑帝的玄武，也不是洛书里的神龟。混为一谈，就会把“佩之不聋”这种具体而微的功效，替换成长寿、水德、方位神这类大词。
+
+**误读之二：把它写成祥瑞。** 经文没有给它任何占验，功效只有两条：耳与足底。写成长寿吉兆，是把后世的龟崇拜盖到原文上。
+
+**误读之三：把“可以为底”译成“可以做鞋底”或“可以做盾牌”。** 前者是现代汉语的想当然，后者是把“底”往器物上硬解。主流仍是“治足胝”。
+
+**误读之四：以为三兽一体是画师加戏。** 不是。“鸟首虺尾”四个字就在经文里，形貌是文本给的，图只是把它画出来。
+
+**误读之五：英文拼写。** 常见写法有 xuan gui、xuangui、hsüan kuei（威妥玛）几种，检索时都对得上；但把它和 Xuanwu（玄武）混成一条，是英文资料里最常见的错误。
+
+## 相关条目与异兽检索
+
+- [鹿蜀（Lushu）](/creatures/lushu/)：南山条目里另一种“佩之”异兽，功效落在子孙而非身体，可与旋龟的药用写法对读。
+- [鴸（Chiru）](/creatures/chiru/)：另一条南山异兽，同样以极短的经文换一条具体功效。
+- [婴鱼（Yingyu）](/creatures/yingyu/)：以声音自名的水族条目，可与旋龟的“判木”并看。
+- [女娲（Nuwa）](/creatures/nuwa/)：龟在创世神话里的位置，是理解“龟身”为何有分量的背景。
+- 想按名字继续找，用本页下方的检索框输入中文、拼音或英文；想沿路线往下读，从[神兽总目](/creatures/)按分类进入。
+
+旋龟不是《山海经》里最凶的兽，也不是最有名的兽。它的分量在于：一句话里塞进了三兽合体、一种声音、两条具体功效和一个读不通的字，几乎每一处都能展开。
