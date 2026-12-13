@@ -48,11 +48,13 @@ dnd5e:
   stat_block: "AC 13 (natural armor), HP 52 (8d8+16), Speed 40 ft., Climb 40 ft. STR 16 (+3), DEX 16 (+3), CON 14 (+2), INT 12 (+1), WIS 12 (+1), CHA 10 (+0). Skills: Athletics +5, Perception +3, Stealth +5. Senses: Darkvision 60 ft. Languages: all human languages (understands and speaks). Name Knowledge (Passive): the Xingxing knows the true name of any humanoid within 120 ft. and may speak it aloud — the target must succeed on a DC 13 Wisdom save or become stunned until the end of their next turn (stunned by recognition, not magic; this effect only works once per humanoid per encounter). Bipedal Sprint: on its turn, the Xingxing can use a bonus action to move its full speed and not provoke opportunity attacks during that movement (usable once per turn). Attacks: Multiattack — two claw strikes (+5, 1d6+3 slashing) and one bite (+5, 1d8+3 piercing). If both claws hit the same target, the target is grappled (escape DC 13). Cunning Trapper: when set a food or drink trap, the Xingxing has advantage on Insight checks to detect deception but disadvantage on Wisdom saves against the intoxicated condition."
 seo:
   primary_keyword: "xingxing chinese mythology"
-  secondary_keywords: ["猩猩 shanhaijing", "xingxing name knowing ape", "猩猩 mythology english", "chinese ape mythology shanhaijing", "speaking animal chinese mythology", "xingxing creature", "orange ape chinese myth"]
-  meta_title: "Xingxing (猩猩) — The Ape That Knows Your Name"
-  meta_description: "The Xingxing is the Shanhaijing's speaking ape: it knows every human's name, can run upright, and is caught by the cunning of wine and sandals. Original sources and the philosophy of an animal that talks."
+  secondary_keywords: ["猩猩 shanhaijing", "xingxing name knowing ape", "ape that knows your name", "猩猩 mythology english", "chinese ape mythology shanhaijing", "speaking animal chinese mythology", "xingxing creature", "xingxing vs orangutan", "orange ape chinese myth"]
+  meta_title: "Xingxing (猩猩): The Shanhaijing Ape That Knows Your Name"
+  meta_description: "The Xingxing (猩猩) is the Shanhaijing's white-eared speaking ape that knows your name before you speak — its sources, its wine-trap tale, and today's 猩猩."
   related_entries: ["bai-ze", "nine-tailed-fox", "fuxi", "boyi"]
 ---
+
+The Xingxing (猩猩, xīng xīng) is the *Shanhaijing*'s white-eared, man-shaped ape of the southern mountains — described as shaped like a 禺, walking on all fours but able to run upright like a person, and known in later tradition as the beast that calls out a human's name before they speak.
 
 ## The Animal That Speaks
 
@@ -73,5 +75,23 @@ The creature's knowledge is perfect in one direction. It knows what has been —
 ## The Modern Word
 
 The modern Chinese word 猩猩 (xīng xīng) refers to orangutans and chimpanzees — a category of great apes that arrived in Chinese zoological knowledge through Silk Road trade and later colonial-era natural history. The name transfer is semantically clean: the *Shanhaijing*'s humanoid speaking ape and the actual great apes of Southeast Asia share the property that unsettled the *Book of Rites* — they are close enough to be uncanny, far enough to remain animals.
+
+## FAQ: The Xingxing in the Shanhaijing
+
+### What is the Xingxing?
+
+The Xingxing is a white-eared, ape-like beast in the *Shanhaijing* — the Classic of the Mountains: South, Part III — where it is described as shaped like a 禺, moving on all fours but able to run on two legs like a person, and where eating its flesh is said to make a person run fast. The *Book of Rites* adds that it can speak yet remains a beast, and later folklore gives it knowledge of human names and the wine-and-sandals trap that catches it.
+
+### Why is it called "the ape that knows your name"?
+
+Because the later folk tradition (preserved in Tang–Song miscellany such as the *You Yang Za Zu*) says the Xingxing learns and remembers the personal names of the humans who pass through its territory, and calls those names aloud from the trees before the traveller is even in sight. Its speech is knowledge rather than the parrot's mimicry: it names you because it has already catalogued you. The same tradition says 猩猩知往而不知来 — it knows the past but not the future — which is why, knowing wine and sandals are a trap, it still drinks and is captured.
+
+### Is the Xingxing the same as the modern 猩猩 (orangutan/chimpanzee)?
+
+Not simply. In modern Chinese, 猩猩 (xīng xīng) is the ordinary word for orangutans, chimpanzees and great apes generally. The classical Xingxing is a mythological beast that speaks, knows human names and has blood used to dye crimson. The two were merged in later natural history, most influentially in Li Shizhen's *Bencao Gangmu* (1596), which treated the name as a real zoological category while keeping the folklore. So the modern animal inherited the name rather than being the creature the *Shanhaijing* describes: same word, not the same beast.
+
+### Where does the Shanhaijing place and describe the Xingxing?
+
+The Xingxing appears in the Classic of the Mountains: South (南次三经), for the southern range, in the standard four-line formula of the bestiary: its shape, its white ears, its two ways of moving, its name, and the effect of eating it. The *Shanhaijing* entry itself is brief and pharmacological — the speaking, name-knowing, wine-trapped Xingxing belongs to the commentary and folk-tale tradition that grew around it, as does the crimson-blood note. For the full wine-trap narrative, see [The Ape That Knew Your Name](/stories/xingxing-the-wine-trap/).
 
 See [Bai-Ze](/creatures/bai-ze/) for another creature with supernatural knowledge of names and hidden things; see [Nine-Tailed Fox](/creatures/nine-tailed-fox/) for another southern mountains creature that exploits human psychology.
