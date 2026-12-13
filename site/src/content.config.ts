@@ -43,6 +43,10 @@ const creatures = defineCollection({
       year: z.union([z.string(), z.number()]),
       note: z.string().optional(),
     })).default([]),
+    // === 模板 Layout ===
+    // Opt-in: entries flagged freeform render their markdown body first and skip
+    // the shared 原文/概述/外貌/能力/象征/文化影响 blocks. Unflagged entries are unchanged.
+    freeform: z.boolean().default(false),
     // === 媒体 Media ===
     media: z.object({
       historical_illustration: z.string().optional(),

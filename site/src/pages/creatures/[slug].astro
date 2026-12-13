@@ -58,40 +58,44 @@ const jsonLd = {
       </figure>
     )}
 
-    <h3>Source Text <span class="zh">原文出处</span></h3>
-    <p><strong>{d.source.chapter_zh}</strong> · {d.source.chapter_en}</p>
-    {d.source.passages.map(p => (
-      <blockquote>
-        <p class="zh">{p.text_zh}</p>
-        <p><em>{p.text_en}</em></p>
-        {p.note && <p><small>{p.note}</small></p>}
-      </blockquote>
-    ))}
-    {d.source.modern_location && <p><small>Modern location: {d.source.modern_location}</small></p>}
-
-    <h3>Summary <span class="zh">概述</span></h3>
-    <p>{d.content_summary}</p>
-
-    {d.appearance && (<><h3>Appearance <span class="zh">外貌</span></h3><p>{d.appearance}</p></>)}
-
-    {d.abilities.length > 0 && (
+    {!d.freeform && (
       <>
-        <h3>Abilities <span class="zh">能力</span></h3>
-        <ul>{d.abilities.map(a => <li>{a}</li>)}</ul>
+        <h3>Source Text <span class="zh">原文出处</span></h3>
+        <p><strong>{d.source.chapter_zh}</strong> · {d.source.chapter_en}</p>
+        {d.source.passages.map(p => (
+          <blockquote>
+            <p class="zh">{p.text_zh}</p>
+            <p><em>{p.text_en}</em></p>
+            {p.note && <p><small>{p.note}</small></p>}
+          </blockquote>
+        ))}
+        {d.source.modern_location && <p><small>Modern location: {d.source.modern_location}</small></p>}
+
+        <h3>Summary <span class="zh">概述</span></h3>
+        <p>{d.content_summary}</p>
+
+        {d.appearance && (<><h3>Appearance <span class="zh">外貌</span></h3><p>{d.appearance}</p></>)}
+
+        {d.abilities.length > 0 && (
+          <>
+            <h3>Abilities <span class="zh">能力</span></h3>
+            <ul>{d.abilities.map(a => <li>{a}</li>)}</ul>
+          </>
+        )}
+
+        {d.symbolism && (<><h3>Symbolism <span class="zh">象征</span></h3><p>{d.symbolism}</p></>)}
+
+        <h3>Cultural References <span class="zh">文化影响</span></h3>
+        <table>
+          <thead><tr><th>Work</th><th>Year</th><th>Note</th></tr></thead>
+          <tbody>
+            {d.cultural_references.map(r => (
+              <tr><td>{r.work}</td><td>{r.year}</td><td>{r.note ?? ''}</td></tr>
+            ))}
+          </tbody>
+        </table>
       </>
     )}
-
-    {d.symbolism && (<><h3>Symbolism <span class="zh">象征</span></h3><p>{d.symbolism}</p></>)}
-
-    <h3>Cultural References <span class="zh">文化影响</span></h3>
-    <table>
-      <thead><tr><th>Work</th><th>Year</th><th>Note</th></tr></thead>
-      <tbody>
-        {d.cultural_references.map(r => (
-          <tr><td>{r.work}</td><td>{r.year}</td><td>{r.note ?? ''}</td></tr>
-        ))}
-      </tbody>
-    </table>
 
     <Content />
 
@@ -104,6 +108,14 @@ const jsonLd = {
         </div>
         <pre class="stat-block-body">{d.dnd5e.stat_block}</pre>
       </div>
+    )}
+
+    {d.freeform && (
+      <p class="creature-entry-cta">
+        <strong>山海经异兽条目</strong>：原文、逐句释义与后世影响，一页读完。接着可按
+        <strong>南次一经</strong> 的路线继续检索其它神兽（见下方检索与<a href="/creatures/">神兽总目</a>），
+        也可以直接打开页尾的相关条目跳转。
+      </p>
     )}
 
     <section class="creature-search-block" aria-labelledby="creature-search-heading">
@@ -275,6 +287,16 @@ const jsonLd = {
     font-family: Georgia, serif;
     border-top: 3px solid #c9a96e;
     color: var(--ink);
+  }
+  .creature-entry-cta {
+    margin: 2rem 0 0;
+    padding: 0.9rem 1.1rem;
+    background: var(--paper);
+    border: 1px solid #e0d9c8;
+    border-left: 4px solid var(--vermillion);
+    border-radius: 0 4px 4px 0;
+    font-size: 0.9rem;
+    line-height: 1.7;
   }
   .creature-search-block {
     margin: 2.5rem 0 0;
