@@ -146,6 +146,13 @@ const finderData = JSON.stringify(creatures.map(c => ({
       <li><strong>Not included <span class="zh">未收录</span>:</strong> creatures that appear only in later encyclopedias or local legend without a classical passage, and the many unnamed “strange beasts” formulas that give no usable name.</li>
       <li><strong>How the scope was chosen <span class="zh">取舍</span>:</strong> an entry has to be identifiable, quotable, and visually documentable, so that the {totalEntries} pages here can each carry text, translation, image history, and tabletop notes.</li>
     </ul>
+
+    <aside id="four-perils-path" class="editorial-callout" aria-label="Reading path to the Four Perils comparison and the pixiu story">
+      <p class="callout-eyebrow">Reading Path · 阅读路径</p>
+      <h3>The Four Benevolences &amp; the Four Perils <span class="zh">四灵与四凶</span></h3>
+      <p>Many entries in this catalogue belong to a matched set: the four auspicious guardians <span class="zh">（四灵）</span> on one side, the four exiled troublemakers <span class="zh">（四凶）</span> on the other. The <a href="/four-perils/">Four Perils &amp; Four Divine comparison</a> sets the two rosters side by side, with the classical passages and the later imagery in view.</p>
+      <p>One beast shows how a single name changes register. The pixiu marches in the Yellow Emperor's trained beast army at Banquan, and later sits sealed over a shop door, swallowing wealth and letting nothing out — <a href="/stories/pixiu-at-banquan/">read the pixiu at Banquan</a>, or start from its <a href="/creatures/pixiu/">bestiary entry</a>.</p>
+    </aside>
   </section>
 
   <section id="categories" class="page-section">
@@ -521,6 +528,30 @@ const finderData = JSON.stringify(creatures.map(c => ({
 
   .scope-list { padding-left: 1.2rem; margin: 1rem 0 0; }
   .scope-list li { margin: 0.55rem 0; }
+
+  .editorial-callout {
+    margin: 1.6rem 0 0;
+    padding: 1rem 1.2rem;
+    border: 1px solid #e0d9c8;
+    border-left: 4px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    background: rgba(184,147,61,0.08);
+  }
+  .editorial-callout h3 {
+    margin: 0 0 0.4rem;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 1rem;
+  }
+  .editorial-callout h3 .zh { color: var(--mist); font-size: 0.85rem; font-weight: 400; }
+  .editorial-callout p { margin: 0.35rem 0; max-width: 54rem; font-size: 0.9rem; }
+  .callout-eyebrow {
+    margin: 0 0 0.25rem;
+    color: var(--gold);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
 
   .finder {
     display: grid;
