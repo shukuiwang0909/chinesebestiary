@@ -72,7 +72,7 @@ In 481 BCE, hunters of Lu took a strange beast in the western hunt. Confucius lo
 
 ## From Giraffe to Global Icon
 
-In 1414 a giraffe arrived from Bengal as tribute, and the Ming court joyfully received it as a living qilin. The name traveled to Japan as *kirin* — now a famous trademark and a fixture of video games — while in the West the qilin circulates as the "Chinese unicorn": benevolence and good fortune given hooves and a single gentle horn.
+In 1414 a giraffe arrived from Bengal as tribute, and the Ming court joyfully received it as a living qilin. The name traveled to Japan as *kirin* — now a famous trademark and a fixture of video games — while in the West the qilin circulates as the "Chinese unicorn": benevolence and good fortune given hooves and a single gentle horn. That instinct for carrying old beast-names onto new enterprises is still running: Chinese aerospace storytelling now stocks [the Nantianmen Project and its mythological ship names](/articles/nantianmen-project/) with creatures drawn from exactly this classic.
 
 ---
 

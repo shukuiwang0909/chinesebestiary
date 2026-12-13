@@ -74,7 +74,7 @@ No other creature in the classic commands the functions of the cosmos itself. Da
 
 ## Modern Torchlight
 
-The Torch Dragon has become the default Chinese "time dragon." Xuan-Yuan Sword V (2006) put Zhuyin on screen straight from the bestiary; the open-world game Chimeraland (2021) made him a creation god on Mount Zhangwei, the myth's own mountain; and Shanghai's Aurogon studio — 上海烛龙, literally "Shanghai Torch Dragon" — took his name before building the Gujian series. In Chinese web fiction the formula "his eyes open — it is day; his eyes shut — it is night" (睁眼为昼，闭眼为夜) has become a stock phrase for world-shaking beings, and anime-style games cast him as an ancient dragon of time. Few readers of those scenes may know how much of the trope is verbatim three centuries before the common era.
+The Torch Dragon has become the default Chinese "time dragon." Xuan-Yuan Sword V (2006) put Zhuyin on screen straight from the bestiary; the open-world game Chimeraland (2021) made him a creation god on Mount Zhangwei, the myth's own mountain; and Shanghai's Aurogon studio — 上海烛龙, literally "Shanghai Torch Dragon" — took his name before building the Gujian series. In Chinese web fiction the formula "his eyes open — it is day; his eyes shut — it is night" (睁眼为昼，闭眼为夜) has become a stock phrase for world-shaking beings, and anime-style games cast him as an ancient dragon of time. Few readers of those scenes may know how much of the trope is verbatim three centuries before the common era. The recycling has since reached aerospace: [the Nantianmen Project and its mythological ship names](/articles/nantianmen-project/) staff a science-fiction fleet with figures drawn from precisely this classic.
 
 ---
 
