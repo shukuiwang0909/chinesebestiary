@@ -53,7 +53,7 @@ seo:
 
 ## The Original Warning
 
-The earliest stratum of the *Classic of Mountains and Seas* does not flatter the nine-tailed fox. It is a predator of the eastern mountains, and its infant-like cry is a hunting lure. Eating its flesh, however, grants immunity to gu poison — an early sign that this creature straddles the line between danger and blessing.
+The earliest stratum of the *Classic of Mountains and Seas* does not flatter the nine-tailed fox. It is a predator of the eastern mountains, and its infant-like cry is a hunting lure. Eating its flesh, however, grants immunity to gu poison — an early sign that this creature straddles the line between danger and blessing. Its weapon is the voice: it mimics a human sound in order to draw people in. The bestiary's other famous talker stands at the opposite pole — the white-eared [xingxing, the ape that knows names](/creatures/xingxing/), whose speech is a form of recognition rather than a lure.
 
 ## From Omen to Seductress
 
