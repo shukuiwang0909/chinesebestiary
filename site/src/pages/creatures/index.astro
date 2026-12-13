@@ -37,6 +37,27 @@ const categoryStats = groups.map(g => ({
 }));
 const totalEntries = creatures.length;
 
+const fourPerilsCount = creatures.filter(c => c.data.taxonomy.four_perils).length;
+const categoryFilterAliases: Record<string, string> = {};
+for (const category of CATEGORY_ORDER) {
+  categoryFilterAliases[category] = category;
+  if (CATEGORY_ZH[category]) categoryFilterAliases[CATEGORY_ZH[category]] = category;
+  if (CATEGORY_LABELS[category]) {
+    categoryFilterAliases[CATEGORY_LABELS[category]] = category;
+    categoryFilterAliases[CATEGORY_LABELS[category].toLowerCase()] = category;
+  }
+}
+const categoryFilterLabels = Object.fromEntries(
+  CATEGORY_ORDER.map(category => [category, CATEGORY_ZH[category] ?? CATEGORY_LABELS[category] ?? category]),
+);
+const categoryFilterData = JSON.stringify({
+  aliases: categoryFilterAliases,
+  labels: categoryFilterLabels,
+  fourPerils: 'four_perils',
+  fourPerilsLabel: '四凶',
+  fourPerilsCount,
+});
+
 const starterIds = [
   'nine-tailed-fox',
   'nuwa',
@@ -68,6 +89,8 @@ const pinyinIndex = [...creatures]
     zh: c.data.name.zh_cn,
     pinyin: c.data.name.pinyin,
     pinyinPlain: c.data.name.pinyin_plain,
+    category: c.data.taxonomy.category,
+    fourPerils: c.data.taxonomy.four_perils,
   }))
   .sort((a, b) => a.pinyinPlain.localeCompare(b.pinyinPlain) || a.en.localeCompare(b.en));
 
@@ -129,6 +152,8 @@ const finderData = JSON.stringify(creatures.map(c => ({
     <h2>Browse by Category <span class="zh">按类浏览：神兽、凶兽、祥兽、神、异人各多少条</span></h2>
     <p class="section-intro">Every entry in the bestiary, grouped by kind. Looking for something specific? Search any name in the box above. Read as a chinese mythology creatures list, the catalogue runs from auspicious omens to fierce beasts, deities, strange peoples, and hybrid beings; the colored labels match the catalog cards.</p>
 
+    <p class="category-filter-status" data-category-filter-status hidden></p>
+
     <p class="count-line"><strong>{totalEntries}</strong> entries in total: {categoryStats.map(s => <span class="count-item"><span class="zh">{s.zh}</span> <strong>{s.count}</strong></span>)}</p>
 
     <ul class="category-stats">
@@ -151,10 +176,20 @@ const finderData = JSON.stringify(creatures.map(c => ({
       ))}
     </nav>
     {groups.map(g => (
-      <section id={g.cat}>
+      <section id={g.cat} data-category-group={g.cat}>
         <h3 class="cat-heading" data-category={g.cat}>{g.label}</h3>
         <div class="grid">
-          {g.items.map(c => <CreatureCard creature={c} />)}
+          {g.items.map(c => (
+            <div
+              class="catalogue-item"
+              data-catalogue-item="true"
+              data-creature-id={c.data.id}
+              data-category={c.data.taxonomy.category}
+              data-four-perils={c.data.taxonomy.four_perils ? 'true' : 'false'}
+            >
+              <CreatureCard creature={c} />
+            </div>
+          ))}
         </div>
       </section>
     ))}
@@ -163,7 +198,16 @@ const finderData = JSON.stringify(creatures.map(c => ({
       <h3>Ten Classic Creatures to Start With <span class="zh">十大经典神兽入门</span></h3>
       <p class="section-intro">If you are new to classic of mountains and seas creatures, begin with these ten familiar beings. Their entries show how a short classical passage can grow into a rich life in art, literature, and popular culture.</p>
       <div class="grid starter-grid">
-        {starters.map(c => <CreatureCard creature={c} />)}
+        {starters.map(c => (
+          <div
+            class="catalogue-item"
+            data-creature-id={c.data.id}
+            data-category={c.data.taxonomy.category}
+            data-four-perils={c.data.taxonomy.four_perils ? 'true' : 'false'}
+          >
+            <CreatureCard creature={c} />
+          </div>
+        ))}
       </div>
     </div>
   </section>
@@ -175,7 +219,11 @@ const finderData = JSON.stringify(creatures.map(c => ({
     <div class="pinyin-index">
       <ol class="pinyin-list">
         {pinyinIndex.map(c => (
-          <li>
+          <li
+            data-creature-id={c.id}
+            data-category={c.category}
+            data-four-perils={c.fourPerils ? 'true' : 'false'}
+          >
             <a href={`/creatures/${c.id}/`}>
               <span class="py">{c.pinyin}</span>
               <span class="arrow" aria-hidden="true">→</span>
@@ -280,7 +328,88 @@ const finderData = JSON.stringify(creatures.map(c => ({
     </details>
   </section>
 
+  <script type="application/json" id="creature-category-filter-data" set:html={categoryFilterData}></script>
   <script type="application/json" id="creature-finder-data" set:html={finderData}></script>
+  <script is:inline>
+    (function () {
+      function applyCategoryFilter() {
+        var params = new URLSearchParams(window.location.search);
+        var raw = (params.get('category') || '').trim();
+        if (!raw) return;
+
+        var dataElement = document.getElementById('creature-category-filter-data');
+        if (!dataElement) return;
+
+        var config;
+        try {
+          config = JSON.parse(dataElement.textContent || '{}');
+        } catch (error) {
+          return;
+        }
+
+        var aliases = config.aliases || {};
+        var lower = raw.toLowerCase();
+        var category = aliases[raw] || aliases[lower] || '';
+        var fourPerils =
+          raw === config.fourPerilsLabel ||
+          raw === config.fourPerils ||
+          lower === 'four perils' ||
+          lower === 'four-perils';
+        if (!category && !fourPerils) return;
+
+        var entries = document.querySelectorAll('[data-creature-id]');
+        for (var i = 0; i < entries.length; i++) {
+          var entry = entries[i];
+          var entryCategory = entry.getAttribute('data-category') || '';
+          var entryFourPerils = entry.getAttribute('data-four-perils') === 'true';
+          entry.hidden = category ? entryCategory !== category : !entryFourPerils;
+        }
+
+        var groups = document.querySelectorAll('[data-category-group]');
+        for (var g = 0; g < groups.length; g++) {
+          var group = groups[g];
+          if (category) {
+            group.hidden = group.getAttribute('data-category-group') !== category;
+          } else {
+            group.hidden = !group.querySelector('[data-creature-id]:not([hidden])');
+          }
+        }
+
+        var starterBlock = document.getElementById('classic-starters');
+        if (starterBlock) starterBlock.hidden = true;
+
+        var finderCategory = document.getElementById('finder-category');
+        if (finderCategory && category) finderCategory.value = category;
+
+        var status = document.querySelector('[data-category-filter-status]');
+        if (status) {
+          var shown = document.querySelectorAll(
+            '[data-category-group]:not([hidden]) [data-catalogue-item]:not([hidden])'
+          ).length;
+          var label = category
+            ? (config.labels && config.labels[category]) || category
+            : config.fourPerilsLabel;
+          status.replaceChildren();
+          status.appendChild(
+            document.createTextNode(
+              'Showing ' + label + ' only · ' + shown + (shown === 1 ? ' entry' : ' entries') + '. '
+            )
+          );
+          var clear = document.createElement('a');
+          clear.href = '/creatures/';
+          clear.textContent = 'Clear category filter';
+          status.appendChild(clear);
+          status.hidden = false;
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', applyCategoryFilter);
+      } else {
+        applyCategoryFilter();
+      }
+    })();
+  </script>
   <script is:inline>
     (function () {
       function initCreatureFinder() {
@@ -556,6 +685,18 @@ const finderData = JSON.stringify(creatures.map(c => ({
   .cat-heading[data-category="hybrid"]           { --cat-color: var(--cat-hybrid); }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 1.25rem; margin: 0 0 2.5rem; }
+  .catalogue-item { display: contents; }
+  .catalogue-item[hidden] { display: none; }
+  .category-filter-status {
+    margin: 0.9rem 0 0;
+    padding: 0.55rem 0.9rem;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    background: rgba(184,147,61,0.08);
+    font-size: 0.88rem;
+  }
+  .category-filter-status[hidden] { display: none; }
+  .category-filter-status a { margin-left: 0.35rem; }
   .starter-block { margin-top: 2.5rem; }
   .starter-grid { margin-top: 1.4rem; }
 

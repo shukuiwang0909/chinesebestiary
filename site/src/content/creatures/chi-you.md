@@ -53,21 +53,65 @@ seo:
   related_entries: ["yinglong", "gonggong", "xing-tian"]
 ---
 
-## The Inventor of War
+## 蚩尤是谁：读音与拼写（chi you / chiyou / 蚩尤）
 
-Before Chi You there were no weapons — or so the Chinese tradition records it. Spears, bows, crossbows, swords, halberds: Chi You made them. This places him in an ambivalent position in Chinese cosmology: the inventor of war is always also the reason war is necessary. The Yellow Emperor needed to defeat Chi You; to do so, he needed the weapons Chi You invented. There is something circular and honest in this accounting.
+Chi You (蚩尤) is the war god Chinese mythology remembers on the losing side: the smith who armed the world, summoned storms, and took the field against the Yellow Emperor 黄帝 — and lost. Visitors reach this page under several spellings, and every one of them means the same figure.
 
-## The Battle of Zhuolu
+- **chi you** — the two-word Hanyu Pinyin spelling used on this page and in most reference works. With tone marks it is *chī yóu*.
+- **chiyou** — the same name run together, which is how it appears in search boxes, wikis and game rosters. The hyphenated **Chi-You** is a third variant of the same word.
+- **蚩尤** — the Chinese characters, unchanged since the classical texts.
+- **ch'ih-yu** — the older Wade-Giles romanization, still met in nineteenth- and twentieth-century translations.
 
-The battle between Chi You and the Yellow Emperor is Chinese mythology's founding military conflict. Chi You called storms; the Yellow Emperor released his drought goddess, Nü Ba, to dry them up. Chi You's bronze head turned back ordinary weapons; the Yellow Emperor required the divine dragon Ying Long and the drum made from Kui's hide — a drum whose sound alone could paralyze — to finally break the lines. Three battles. Multiple miraculous interventions. Chi You was captured, dismembered, and his shackles thrown to earth, where they grew into a maple forest.
+So the queries "chi you god of war", "chiyou 蚩尤" and "chi you yellow emperor" all point here: a deity of the forge and the battlefield whose story is inseparable from the sovereign he fought.
 
-## Venerated in Defeat
+## 早期文献里的蚩尤
 
-Soldiers burned offerings to Chi You for centuries after his defeat. The Han dynasty officially recognized him as the God of War in some rites — not despite his loss to the Yellow Emperor but partly because of it. He embodied war itself: the will to fight, the refusal to submit, the forge that makes the weapons. A god of war who only ever won would be half a symbol. Chi You's defeat, against the supreme civilizing power of heaven, made him complete.
+The oldest layer is the *Classic of Mountains and Seas* (山海经), in the Classic of the Great Northern Wilderness (大荒北经):
 
-## Ancestor of the Miao
+> 蚩尤作兵伐黄帝，黄帝乃令应龙攻之冀州之野。应龙畜水，蚩尤请风伯雨师纵大风雨。
+>
+> "Chi You made weapons and attacked the Yellow Emperor. The Yellow Emperor commanded Ying Long to attack him in the wilderness of Ji Province. Ying Long stored up water; Chi You summoned the Wind Lord and Rain Master and unleashed great wind and rain."
 
-Among the Miao people of southern China, Chi You is claimed as a direct ancestor. His memory survived in regions far from the Yellow River civilization that remembered him as an enemy. Miao oral tradition gives him a different character — not a monster with a metal head but a great leader, a culture hero who lost a war of conquest and whose descendants scattered to the margins of empire. Which story you believe depends on which side you are standing on.
+A second strand, preserved in the *Longyu Hetu* (龙鱼河图) and quoted in full in the source box above, supplies his army and his body: eighty-one brothers with the bodies of beasts and human speech, bronze heads and iron brows, who ate iron and stone. Sima Qian's *Records of the Grand Historian* (史记) folds him into the Yellow Emperor's reign in the 五帝本纪, and the 封禅书 adds a detail the war narrative never explains — that armies sacrificed to Chi You before setting out. A defeated enemy honoured at the moment of battle tells you what the soldiers thought he was.
+
+## 涿鹿之战：与黄帝的战争经过
+
+The Battle of Zhuolu (涿鹿之战) is Chinese mythology's founding war, and it is fought in stages. Chi You brings the stronger army: eighty-one brothers with bronze skulls that turn aside ordinary blades, plus weapons of his own invention. He raises a fog thick enough to swallow the Yellow Emperor's columns — later tradition credits the compass chariot (指南车) with getting the army out. Ying Long the dragon stores up water for a deluge; Chi You answers by summoning the Wind Lord 风伯 and the Rain Master 雨师 and loosing a storm the other side cannot match.
+
+The Yellow Emperor escalates with divine help. The drought goddess Nü Ba (女魃) descends and burns the rain away; the drum made from the hide of the thunder beast Kui (夔) breaks the enemy lines with its sound alone; in later tellings the Mysterious Woman of the Nine Heavens (九天玄女) supplies the strategy. The *五帝本纪* counts three engagements before Chi You is taken in the wilderness of Zhuolu, executed, and dismembered. His shackles, thrown down, grew into a red maple forest; his blood, in later local legend, made the salt lake at Xiechi (解池). The victor's precautions — separate burials, pieces scattered — suggest a enemy whose death was not entirely trusted.
+
+## 恶神还是战神：两种评价的来处
+
+The two verdicts on Chi You come from two different communities, not from two different sets of evidence.
+
+- **恶神, the evil god.** This is the judgement of the winning historiographic tradition. The Yellow Emperor stands for order, kin-right and centralized rule; anyone who fights him is by definition 乱 — disorder. Confucian historiography inherited that alignment, so Chi You becomes the archetypal rebel, and later fiction paints him with a monstrous body to match.
+- **战神, the war god.** This is the judgement of the people who actually went to war. Han and later armies honoured Chi You as 兵主, "master of weapons", because he invented the arsenal and because he fought to the last against a power that had to call heaven down to stop him. The *封禅书* record of pre-battle sacrifices is the paper trace of that cult.
+
+A third voice complicates both: among the Miao and other southern peoples, Chi You is claimed as an ancestor and culture hero who lost a war of conquest rather than a monster who deserved to lose. Which reading you adopt depends on whether you are standing with the victor's court, the army, or the descendants.
+
+## 外貌与能力：铜头铁额与风雨
+
+His body is the forge written large. The standard description gives him a bronze head and iron brow (铜头铁额) that no ordinary weapon penetrates, a bull's horns in most depictions, and in some traditions four eyes, six arms, or eight legs. He eats iron and stone, so his army does not need supply lines. The eighty-one brothers share the same beast-body, human-speech form and fight as one unit.
+
+His powers are the ones a war god needs: mastery of every weapon (he is credited with the sword, spear, halberd, bow, crossbow and shield), command of wind and rain through his allies the Wind Lord and Rain Master, and the fog that turned the battlefield into a sealed room. Only divine intervention — drought, thunder-drum, celestial strategy — finally answers them.
+
+## 与四凶、刑天的区别
+
+Chi You is often lumped in with the 四凶, the Four Perils — 浑沌 Hundun, 穷奇 Qiongqi, 梼杌 Taowu and 饕餮 Taotie. The comparison is tempting and wrong. The Four Perils are creatures of disorder punished and exiled by the sage emperor Shun; their offence is a nature — gluttony, perversity, refusal to take part in collective life — not a campaign. Chi You raises an army, invades a named place, and fights three battles against the founder of the cosmic order before heaven itself has to intervene. He is a war, not a bad character. This catalogue files him accordingly, under 神 deity, not 凶兽.
+
+Xing Tian (刑天) is the nearer neighbour and the sharper contrast. Both lose to supreme power, both refuse the outcome. But Xing Tian's story is a single image: beheaded, he uses his nipples as eyes and his navel as mouth and keeps dancing with shield and axe. He has no army, no weapons of his own making and no cult — only a body that will not stop. Chi You has all three, which is why he became a god soldiers prayed to and Xing Tian became a line poets quoted.
+
+## 接着看：对决与相关条目
+
+Put Chi You into the site's own comparison tool and see how the case is argued from the original passages:
+
+- [神兽对决 — the full battle index](/versus/) — every matchup on the site, judged strictly on textual evidence.
+- [Chi You vs Xing Tian](/versus/chi-you-vs-xing-tian/) — the two rebels against heaven, weighed against each other.
+
+To see where he sits against the beings he is so often confused with, open the catalogue already filtered:
+
+- [凶兽 Fierce Beasts](/creatures/?category=凶兽) — the category he is usually (mis)placed in.
+- [四凶 The Four Perils](/creatures/?category=四凶) — Hundun, Qiongqi, Taowu and Taotie, the beings he is not.
 
 ---
 
