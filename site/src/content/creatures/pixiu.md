@@ -52,21 +52,48 @@ seo:
   related_entries: ["qilin", "bai-ze", "taotie"]
 ---
 
-## The Beast Without an Exit
+## 读音与拼写：pixiu / pi xiu / 貔貅
 
-The anatomical legend that powers a global amulet industry is simple: the pixiu eats gold, silver, and gems — but has no anus. Once wealth enters, nothing leaves. The Song dynasty feng shui manuals that codified this rule were building on what Han dynasty carvers already felt: something about this winged tiger was fundamentally about accumulation, about a power that takes and does not give back.
+However you type it — **pixiu**, **pi xiu**, or 貔貅 — it is the same two-syllable name: *pí xiū*, Wade-Giles *p'i-hsiu*. The split spelling is only a spacing convention: English-language feng shui shops tend to write **pixiu** as one word, while search boxes, forum posts and older transliterations often keep the space as **pi xiu**. Both are correct renderings of 貔 (pí) + 貅 (xiū), and neither is the "real" one. Older English texts and amulet packaging also use *Pi Yao* and *P'i Hsiu*, and the beast's two sexed forms are sold under their own names, *Tian Lu* (天禄) and *Bi Xie* (辟邪).
 
-## From War to Wealth
+One more variant explains most of the confusion in search results: **pi xiu dragon**, a phrase that treats the creature as a kind of dragon. It is a modern label from jewellery and feng shui marketing rather than a classical category — see the misreading section below.
 
-In the Han, pixiu were fierce. Yang Xiong compared elite soldiers to 貔貅 — animals of ferocity beyond argument. The Yellow Emperor was said to have trained them as military creatures. Stone pixiu flanked Han tomb gates facing outward, ready to consume any malign spirit that approached the burial. The transition from devourer of demons to devourer of poverty is psychologically clean: the same appetite, redirected inward.
+## 貔貅是什么：辟邪与招财两种来历
 
-## Two Creatures, One Name
+So **what is a pixiu**? The short answer is that the name covers two creatures stacked on top of each other, and the two have different jobs.
 
-Classical texts distinguish the 貔 (male, Tian Lu 天禄, one antler) from the 貅 (female, Bi Xie 辟邪, two antlers). The male draws wealth from all eight directions; the female repels the five misfortunes. Most modern figurines represent the male alone. The paired form — male left, female right — appears in traditional placement guides and is thought to balance attraction and protection.
+The first is the older one, a beast of the *Classic of the Mountains and Seas* (山海经 · 西次三经): a winged tiger of good omen whose appearance signals fortune for the realm, and by the Han dynasty a byword for ferocity — Yang Xiong compared elite troops to 貔貅, and stone beasts flanked tomb gates facing outward to devour any malign spirit that approached. This is the **辟邪** side of the tradition: a guardian that repels evil. The paired name *Bi Xie* (辟邪, "ward off evil") survives on amulets today.
 
-## Rules of the Figurine
+The second is later and far more famous: the **招财** beast of Song-dynasty feng shui manuals and, later, of shop counters from Hong Kong to Macau. It eats gold, silver and gems and — in the legend's central anatomical joke — has no anus, so wealth goes in and never comes out (只进不出, "in, not out"). The same appetite that once ate demons was redirected inward and turned into a savings account. The pixiu bracelet, the obsidian pendant, the gold-ingot figurine on a trader's desk all descend from this second, earthier legend, not from the Shanhaijing text.
 
-The modern feng shui ruleset is elaborate: face the pixiu outward toward a window or door; never let it face the bed, mirror, or toilet; activate it by rubbing both eyes while concentrating intention; never let strangers touch a personal pixiu bracelet. The rules' specificity is part of the appeal — a detailed protective ritual is more satisfying than a vague one.
+## 公母与独角：文献里怎么说
+
+The classical sources are thinner than modern amulet manuals suggest, and it is worth being precise about what they actually say.
+
+The *Shanhaijing* passage describes a winged, tiger-like beast and, in one widely quoted annotation, a **one-footed** creature (一足) that eats tigers and leopards — a foot, not a horn. The familiar **公母** (male/female) split belongs to much later compendia and to the feng shui trade: the male 貔 is **Tian Lu** (天禄, "heavenly emolument"), shown with **one antler**, and draws wealth from all eight directions; the female 貅 is **Bi Xie** (辟邪), shown with **two antlers**, and repels the five misfortunes. The pairing rule of male on the left and female on the right is a placement convention of the Ming and Qing manuals, not an ancient doctrine. The single-horn versus double-antler distinction is likewise iconographic custom, and you will find figurines that ignore it entirely.
+
+If you are looking for a hard rule: there is none in the early texts. Treat the male/female split as a later systematisation that the marketplace made standard, and treat any footnote claiming a Han origin for the antler count as aspirational.
+
+## 与四灵、四凶的区别
+
+The pixiu is neither one of the **四灵** (Four Benevolences / Four Divine — qilin, fenghuang, tortoise, dragon) nor one of the **四凶** (Four Perils — Taotie, Hundun, Qiongqi, Taowu). The confusion is understandable: all three rosters are short lists of famous beasts, and the pixiu is ferocious enough to sound like a peril and auspicious enough to sound divine.
+
+It is in neither canon. The Four Benevolences are omens of good government, appearing when a sage ruler holds the throne; the Four Perils are exiled villains turned man-eating beasts, each one a vice in animal form. The pixiu is a lone auspicious beast with a military past and a wealth cult attached to it — no fixed seat in either quartet, no vice to embody, no omen-duty tied to a ruler's virtue. For the full comparison rosters, see the [Four Benevolences (四灵) page](/four-divine/) and the [Four Perils (四凶) page](/four-perils/). The [Four Symbols (四象)](/four-symbols/) — Azure Dragon, Vermilion Bird, White Tiger, Black Warrior — are a separate directional system again, and the pixiu belongs to none of these lists.
+
+## 常见误读：它是龙吗
+
+**它是龙吗？** In the classical record, no. The Shanhaijing's pixiu is a winged tiger; the Han tomb beasts are feline guardians; the war-beast of the *Book of Han* is a predator invoked for ferocity. Nothing in the early texts makes it a dragon.
+
+The dragon association is late and mostly visual. Ming and Qing carvers gave the wealth beast a dragon-ish head, and folk etymology eventually promoted it to **one of the nine sons of the dragon** — a tidy story that explains the dragon head but appears in no classical source. The "pi xiu dragon" phrasing in modern jewellery listings comes from that folk promotion, not from the bestiary. A useful test: if a description calls the pixiu a dragon's son, it is drawing on late folklore and marketplace tradition; if it describes a winged tiger that eats demons, it is drawing on the Shanhaijing. Both registers are genuine, but they are not the same claim, and the dragon-kin version is the younger one.
+
+## 接着看：相关神兽与故事
+
+The pixiu's two registers — the Banquan war beast and the sealed-rear vault — are followed in more detail elsewhere on the site:
+
+- [The Pixiu at Banquan](/stories/pixiu-at-banquan/) — Sima Qian's beast army, and the folk tale of the slap that sealed its rear.
+- [Pixiu vs Qiongqi](/versus/pixiu-vs-qiongqi/) — the fortune beast against one of the Four Perils, judged on the source texts.
+- [The Four Perils (四凶)](/four-perils/) and [the Four Benevolences (四灵)](/four-divine/) — the two canonical rosters the pixiu is often wrongly sorted into.
+- Related creatures: [Qilin](/creatures/qilin/), [Taotie](/creatures/taotie/), and [Bai Ze](/creatures/bai-ze/) — auspicious beasts and voracious ones that share its territory in the bestiary.
 
 ---
 
