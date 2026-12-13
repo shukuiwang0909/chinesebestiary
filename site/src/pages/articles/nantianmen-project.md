@@ -1,12 +1,14 @@
 ---
 layout: ../../layouts/Article.astro
-title: "The Nantianmen Project, Explained: China's Sci-Fi Space Fleet and Its Mythological Names"
-description: "The Nantianmen Project (南天门计划) is AVIC's aerospace science-fiction universe: the Luanniao carrier, Xuannü and Baidi fighters, Chengying mech. What it is, what the names mean, and why Western media can't classify it."
+title: "Nantianmen Project (南天门计划): What AVIC's Sci-Fi Space Fleet Really Is"
+description: "The Nantianmen Project (南天门计划) is AVIC's aerospace science-fiction universe: Luanniao carrier, Xuannü and Baidi fighters. Is it real, and who runs it?"
 image: /images/creatures/jiutian-xuannu.jpg
 pubDate: 2026-10-14
-updated: 2026-10-14
+updated: 2026-12-13
 wide: true
 ---
+
+The **Nantianmen Project** (南天门计划, "South Gate of Heaven Project") is a science-fiction aerospace franchise — concept art, models, an artbook, animated shorts and exhibitions — run by the cultural arm of AVIC, China's state aircraft manufacturer, and not a real spacecraft program.
 
 *What it is, what the names mean, and why nobody can decide whether it is real*
 
@@ -53,6 +55,35 @@ The honest classification is that the Nantianmen Project is all three at once, i
 Strip the controversy away and the project is a remarkable cultural artifact: a state aerospace corporation writing mythology forward instead of backward. For two thousand years the tradition assigned gods to heaven; the Nantianmen Project assigns hardware to the gods' old offices and hangs the fleet on heaven's own gate. The [Luan Bird](/creatures/luan-bird/) spent two millennia certifying peace with its plumage; in the fiction it keeps the peace with an air wing of eighty-eight fighters named for the [goddess of strategy](/creatures/jiutian-xuannu/) herself.
 
 Whatever the project is, its names are real — and they are older than the nation that launched them.
+
+## FAQ
+
+### Is the Nantianmen Project real, or is it from a film?
+
+It is real as a franchise and fiction as a weapons program. The Nantianmen Project exists: an official artbook, concept art, scale models shown at the Zhuhai Airshow, animated shorts, ticketed exhibitions. The ships exist as models and mockups, not as flying hardware. There is no publicly documented 120,000-ton orbital carrier, and no Chinese defense budget line funds one under this name. When a broadcast or a headline treats the Luanniao as a deployed weapons system, it is describing the fiction's premise rather than a program — but the franchise itself is a genuine, funded, state-linked production.
+
+### Who runs the Nantianmen Project?
+
+**AVIC** — the Aviation Industry Corporation of China (中国航空工业集团), the state-owned conglomerate that builds China's actual military aircraft — through its cultural subsidiary **AVIC Global Culture** (中航环球文化), which launched the project around 2017. The corporate framing matters: the IP sits inside a research-and-industry ecosystem rather than a film studio, which is why it is often described as an AVIC "research institute" project. Its public-facing output is cultural (artbooks, exhibitions, animation), and its backers are aerospace institutions. 中航工业 is the short Chinese form of the parent company's name, which is how the project is usually attributed in Chinese coverage.
+
+### What is the Luanniao?
+
+The **Luanniao** (鸾鸟) is the flagship of the fictional fleet: a 100,000-ton-class aerospace carrier, published with a 242 m length, a 684 m wingspan and a maximum takeoff weight near 122,900 t, carrying up to 88 fighters. Its name comes from the [Luan Bird](/creatures/luan-bird/) of the *Classic of Mountains and Seas*, a five-colored omen-bird whose appearance guarantees peace under heaven — a peace-bringing omen chosen for a carrier whose job in the fiction is to keep that peace.
+
+### What do the fleet names Luanniao, Xuannu, Baidi and Chengying mean?
+
+Each name is an office borrowed from the celestial bureaucracy, matched to the machine's role.
+
+- **Luanniao (鸾鸟)** — the Luan Bird, omen of peace under heaven; the carrier that keeps the peace.
+- **Xuannü (玄女)** — [Jiutian Xuannü](/creatures/jiutian-xuannu/), the Mysterious Lady of the Nine Heavens, goddess of military strategy who armed the Yellow Emperor; the unmanned superiority fighter.
+- **Baidi (白帝)** — the White Emperor, sovereign of the west and autumn in five-phase cosmology, lord of the metal phase and its blades; the crewed stealth space-air fighter.
+- **Chengying (承影)** — "Bearing-a-Shadow", one of the legendary swords of the *Liezi*, a blade so fine its shadow could barely be seen; the tactical mech.
+
+The pattern is staffing, not branding: omen for the carrier, strategist for the fighter, sword for the mech.
+
+### Is this the same Nantianmen as in Genshin Impact?
+
+No. "Nantianmen" is a shared mythological place-name — the South Gate of Heaven, the celestial palace gate in Chinese cosmology — and *Genshin Impact* uses it for a location in its Liyue region. The game's Nantianmen is a fictional in-world site; the aerospace franchise is the full "Nantianmen Project" or "Nantianmen Plan" (南天门计划) run by AVIC. Same ancient gate, two unrelated modern referents.
 
 ---
 
