@@ -26,9 +26,9 @@ const articles = [
 ];
 ---
 
-<Base title="Articles — The Chinese Bestiary" description="Long-form guides from The Chinese Bestiary: Chinese mythology in the modern world, from spacecraft names to festival traditions, each traced to its source texts." image="/images/creatures/zhurong.jpg">
-  <h1 class="page-h1">Articles <span class="zh">专题文章</span></h1>
-  <p>Long-form guides that follow Chinese mythology out of the bestiary and into the modern world — every claim traced back to a source text.</p>
+<Base title="Shanhaijing Articles: Mythology Guides — The Chinese Bestiary" description="Shanhaijing articles on the Nantianmen Project, Sanxingdui, and Chinese spacecraft names, with source-text context and routes into the bestiary, star map, and name generator." image="/images/creatures/zhurong.jpg">
+  <h1 class="page-h1">Shanhaijing Articles <span class="zh">专题文章</span></h1>
+  <p>These long-form articles follow Chinese mythology out of the bestiary and into archaeology, aerospace, and modern fiction. For readers looking for shanhaijing articles with their evidence intact, each guide distinguishes a surviving text or object from a later interpretation, then leads back to the relevant creatures, stars, and names.</p>
 
   <ul class="article-list">
     {articles.length === 0 && <p style="color: var(--mist); font-size: 0.9rem;">Articles coming soon.</p>}
@@ -41,6 +41,58 @@ const articles = [
       </li>
     ))}
   </ul>
+
+  <section class="guide-section" aria-labelledby="article-overview">
+    <h2 id="article-overview">三篇文章各讲什么、读完能拿到什么</h2>
+    <p>The three guides answer different questions, so there is no required reading order. Choose the Nantianmen guide when a spectacular aerospace claim needs a reality check; choose Sanxingdui when an artifact is said to prove a myth; and choose the spacecraft guide when a mission name sends you looking for its older story.</p>
+    <ol class="reading-path">
+      <li><strong>Nantianmen:</strong> separate a documented science-fiction franchise from undocumented flying hardware, and learn what the fleet's mythological names actually mean.</li>
+      <li><strong>Sanxingdui:</strong> compare bronze objects with much later written accounts, gaining a careful framework for evaluating proposed identifications rather than accepting a dramatic headline.</li>
+      <li><strong>Spacecraft names:</strong> trace missions to poems, deities, asterisms, and philosophical texts, gaining a reference map from modern machines to their classical sources.</li>
+    </ol>
+    <p>Together they also demonstrate a repeatable reading habit: establish what survives, identify its date and genre, and only then assess the connection being claimed. That habit matters whether the evidence is a classical passage, a ritual pit, or an exhibition model.</p>
+  </section>
+
+  <section class="guide-section" aria-labelledby="nantianmen-guide">
+    <h2 id="nantianmen-guide">南天门计划与山海经神话：导读</h2>
+    <p><a class="article-guide-link" href="/articles/nantianmen-project/">Read the Nantianmen Project guide</a> to understand why the South Gate of Heaven Project is simultaneously a real cultural production and a fictional defense fleet. It follows the project from AVIC Global Culture's concept art, models, animation, and exhibitions to the news reports that sometimes present its concept specifications as deployed technology.</p>
+    <p>The article then reads the fleet as a system of names. The Luanniao carrier recalls the Shanhaijing's Luan Bird, an omen of peace; Xuannü invokes the goddess of military strategy; Baidi draws on the White Emperor and the metal phase; and Chengying borrows the name of a legendary sword. A separate explanation of Kun-Peng, Nantianmen, and <em>xingguan</em> keeps Zhuangzi imagery, celestial geography, and Chinese astronomy from collapsing into one vague category.</p>
+    <p><strong>What you take away:</strong> a clear boundary between franchise evidence and hardware evidence, a platform-by-platform glossary, and a better way to judge future “confirmed” carrier stories. You also see why naming is closer to assigning mythological offices than applying decorative labels.</p>
+  </section>
+
+  <section class="guide-section" aria-labelledby="sanxingdui-guide">
+    <h2 id="sanxingdui-guide">三星堆与神话形象对照：导读</h2>
+    <p><a class="article-guide-link" href="/articles/sanxingdui-chinese-mythology/">Read the Sanxingdui and Chinese mythology guide</a> for an object-first account of the discoveries near Guanghan, Sichuan. Protruding-eye masks, monumental bronze trees, a standing figure, gold foil, and stacked elephant tusks reveal a sophisticated Shu tradition that does not fit neatly inside a Shang-centered story of the Bronze Age.</p>
+    <p>The guide places the most tempting comparisons under scrutiny. Cancong's “vertical eyes” resemble the masks' most famous feature, but the written notice comes roughly a millennium later. The sacred trees invite comparison with cosmic axes and Kunlun's guarded landscape, while the three-dimensional Sanxingdui faces differ substantially from the abstract taotie convention on Central Plains vessels. The site's lack of writing remains evidence too: the objects survive without the stories that once explained them.</p>
+    <p><strong>What you take away:</strong> a visual and textual vocabulary for discussing Sanxingdui responsibly. You will be able to describe what is archaeologically documented, identify which links are plausible but unconfirmed, and explain why the discoveries expand Chinese mythology's western dimension without supplying a simple illustrated key to the Shanhaijing.</p>
+  </section>
+
+  <section class="guide-section" aria-labelledby="spacecraft-guide">
+    <h2 id="spacecraft-guide">中国航天命名的神话来源：导读</h2>
+    <p><a class="article-guide-link" href="/articles/why-china-names-spacecraft-after-mythology/">Read why China names spacecraft after mythology</a> for a field guide to the naming system behind lunar missions, solar observatories, Mars exploration, navigation satellites, and the space station. Its reference table pairs each program with a namesake, a source tradition, and the machine's actual work.</p>
+    <p>The article groups the names by function. Chang'e, Yutu, and Queqiao form a lunar network of goddess, companion, and relay bridge. Zhurong sends the fire god to Mars; Xihe and Kuafu give solar observation two contrasting Shanhaijing sources; Goumang extends the wood god's jurisdiction to forest monitoring. Beidou, Tiangong, and Shenzhou add astronomy and state vocabulary, while Wukong and Mozi connect fundamental-science satellites with seeing through illusion and early optics.</p>
+    <p><strong>What you take away:</strong> more than a list of translations. Each name becomes a compact job description and a route to a readable source, making it easier to remember missions and to distinguish Shanhaijing figures from folk tradition, Daoist cosmology, later literature, and modern fiction.</p>
+  </section>
+
+  <section class="guide-section" aria-labelledby="continue-by-topic">
+    <h2 id="continue-by-topic">按主题继续：异兽、星图、命名工具</h2>
+    <p>The articles are starting points rather than closed arguments. Follow a deity or omen beast into its original passage, place an asterism within the Three Enclosures and Twenty-Eight Mansions, or turn the same classical vocabulary into a fictional identity. Each tool below opens a different way of working with the material.</p>
+    <div class="tool-links">
+      <a class="tool-card" href="/creatures/">
+        <strong>Search the creature bestiary <span class="zh">异兽检索</span></strong>
+        <span>Find beings by English name, pinyin, Chinese characters, or category, then read source text and translation.</span>
+      </a>
+      <a class="tool-card" href="/constellation/">
+        <strong>Open the star map <span class="zh">星图</span></strong>
+        <span>Explore creature relationships and learn how enclosures, lunar mansions, and the Four Symbols organize the sky.</span>
+      </a>
+      <a class="tool-card" href="/name-generator/">
+        <strong>Use the naming tool <span class="zh">道号生成器</span></strong>
+        <span>Build a xianxia-style dao name from classical vocabulary and meet a guardian beast from the bestiary.</span>
+      </a>
+    </div>
+    <p>A useful sequence is to read one guide, verify its most interesting name in the bestiary or star map, and then use that vocabulary in your own research, teaching, or storytelling.</p>
+  </section>
 </Base>
 
 <style>
@@ -58,4 +110,21 @@ const articles = [
   .article-subtitle { display: block; font-size: 0.85rem; color: var(--mist); font-style: italic; margin-top: 0.15rem; }
   .article-desc { font-size: 0.9rem; margin: 0.5rem 0 0.4rem; }
   .article-date { font-size: 0.78rem; color: var(--mist); }
+
+  .guide-section { margin: 2.6rem 0 0; padding-top: 1.5rem; border-top: 1px solid #e0d9c8; }
+  .guide-section h2 { font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif; font-size: 1.3rem; line-height: 1.4; margin: 0 0 0.8rem; }
+  .guide-section p { max-width: 58rem; line-height: 1.75; }
+  .reading-path { max-width: 58rem; padding-left: 1.35rem; }
+  .reading-path li { margin: 0.65rem 0; padding-left: 0.25rem; line-height: 1.65; }
+  .article-guide-link { color: var(--vermillion); font-weight: 700; }
+  .tool-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 1.2rem 0; }
+  .tool-card {
+    display: flex; flex-direction: column; gap: 0.45rem;
+    border: 1px solid #e0d9c8; border-top: 3px solid var(--gold);
+    border-radius: 4px; background: #fff; padding: 1rem 1.1rem;
+    color: var(--ink); text-decoration: none;
+  }
+  .tool-card:hover { border-color: var(--gold); color: var(--ink); }
+  .tool-card strong { color: var(--vermillion); font-family: 'Cinzel', 'Noto Serif SC', Georgia, serif; }
+  .tool-card > span { color: #555; font-size: 0.86rem; line-height: 1.55; }
 </style>
