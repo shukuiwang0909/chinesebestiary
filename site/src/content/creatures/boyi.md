@@ -52,132 +52,111 @@ dnd5e:
   cr: 9
   stat_block: "AC 14 (natural armor, animals defer to him), HP 117 (18d8+36), Speed 30 ft. STR 12 (+1), DEX 14 (+2), CON 14 (+2), INT 20 (+5), WIS 18 (+4), CHA 16 (+3). Saving throws: Int +9, Wis +8. Skills: Animal Handling +12, History +9, Nature +13, Perception +8, Survival +8. Senses: Darkvision 60 ft. (gift of the animals). Languages: all human languages; also speaks with beasts (as Speak with Animals). Encyclopedic Knowledge: Boyi has advantage on all History and Nature checks. On a successful DC 14 Wis (History) check, he can name any creature and recall its properties, abilities, and weakness. Beast Mastery: Any Beast within 60 ft. of Boyi must succeed on a DC 17 Wisdom save or become charmed by him for 1 hour (this does not apply to magical beasts or creatures with Intelligence above 5). Animal Call (3/Day): Boyi calls a specific type of beast — 2d4 Wolves, 1d4 Bears, or one Giant Eagle arrive in 1d4 rounds and act as allies. Multiattack: two unarmed strikes or one weapon attack plus cast a spell. Spellcasting (Wis, DC 16): At will — Speak with Animals, Animal Friendship; 3/day — Conjure Animals (up to CR 2); 1/day — Awaken."
 seo:
-  primary_keyword: "boyi chinese mythology"
-  secondary_keywords: ["伯益 english", "boyi shanhaijing author", "boyi yu the great mythology", "shanhaijing who wrote it", "who wrote the shanhaijing", "boyi animal tamer", "ying surname origin"]
-  meta_title: "Boyi (伯益) — The Man Who Tamed All Animals and Wrote the Shanhaijing"
-  meta_description: "Boyi served under Shun as master of all birds and beasts — and tradition says he co-wrote the Shanhaijing with Yu the Great. The culture hero who named the world's creatures."
+  primary_keyword: "boyi"
+  secondary_keywords: ["bo yi", "伯益 english", "boyi shanhaijing author", "boyi yu the great mythology", "shanhaijing who wrote it", "who wrote the shanhaijing", "boyi animal tamer", "ying surname origin"]
+  meta_title: "Boyi 伯益 (Bo Yi) — The Animal Master and Traditional Compiler of the Shanhaijing"
+  meta_description: "Boyi 伯益, also written Bo Yi, is the Shanhaijing's traditional animal master and co-compiler. Compare each source passage with an English translation, plus Hou Yi, Yu the Great, names, and FAQ."
   related_entries: ["fuxi", "xingxing", "bai-ze", "jiutian-xuannu", "kun-peng"]
 ---
 
-## Bo Yi 是谁：一句定位
+**Boyi** (伯益, *bó yì*), also written **Bo Yi**, is the early Chinese culture hero appointed by the sage-king Shun as master of forests and animals. Later tradition joins his knowledge of birds and beasts to the compilation of the *Shanhaijing*. He is a minister, surveyor, and semi-divine ancestor rather than a creature with a monstrous form.
 
-Bo Yi (伯益, *bó yì*) is the culture hero of early Chinese myth whom the sage-emperor Shun appointed as master of forests and animals — the man who knew, named and tamed the living world, and whom ancient tradition credits, together with Yu the Great, with compiling the *Shanhaijing*. In one line: **Bo Yi is the animal-master, the first field naturalist of Chinese tradition, and the traditional co-author of the bestiary you are reading.**
+English searches use **boyi**, **bo yi**, and the Chinese characters **伯益** for the same figure. The important distinctions are between the brief classical notices about his office, the later expansion of his travels and animal lore, and Liu Xin's much later attribution of the bestiary to him and Yu the Great.
 
-He is a minister and a culture hero rather than a monster: the sources give him an office, a surname and a body of work, not a monstrous shape.
+## 伯益出现在哪几处经文（分开列，不合并）
 
-In the *Book of Documents*, the sage-emperor Shun appoints his ministers one by one. Each receives a specific domain. When it is Boyi's turn, Shun gives him a commission in three characters: 益作朕虞 — "Yi shall be my master of forests and animals." The word 虞 (*yú*) is an office: superintendent of mountains, forests, and wildlife. Boyi is appointed to administer the living world.
+The surviving notices are short, and each supports a different part of Boyi's reputation. They are listed separately because no single passage contains the whole legend.
 
-The *Records of the Grand Historian* expands on what this meant in practice. Boyi traveled with Shun through the known world, subduing birds and beasts by understanding them — not through force but through a form of communication that the sources consistently treat as his innate gift. Many species were tamed. For this, Shun granted him the surname Ying (嬴) and a status that placed him among the founding ministers of Chinese civilization alongside Yi of the irrigation works, Hou Ji of agriculture, and Yu of the flood.
+**1. Shun's appointment — *Book of Documents*, Canon of Shun (尚书·舜典).** Shun says, “益作朕虞”: “Yi shall be my master of forests and animals.” This is the foundational notice of Boyi's office. The line is addressed to Yi without the prefix 伯; it does not describe a flood journey or name him as the author of a book. The received *Book of Documents* prints the Canon of Shun after the Canon of Yao, which helps explain why older citations sometimes refer to the two chapters together.
 
-## 名字与写法：Bo Yi / Boyi / 伯益 / 伯翳
+**2. Animal taming and the Ying surname — *Records of the Grand Historian*, Basic Annals of the Five Emperors (史记·五帝本纪).** Sima Qian says that Boyi helped Shun tame birds and beasts, that many were subdued, and that Shun granted him the surname Ying (嬴). This passage supplies the practical content of the appointment and connects Boyi to the genealogy later claimed by the Qin royal house.
 
-English pages spell this name several ways, and the different spellings lead to different searches. All of them point here.
+**3. The land survey with Yu — *Records of the Grand Historian*, Basic Annals of the Xia (史记·夏本纪).** Yu, Yi, and Hou Ji receive the ruler's command to organize the work of managing the land. The account mentions crossing mountains, marking trees, and determining mountains and rivers. It places Boyi within a large expedition and gives later readers a reason to associate his knowledge of terrain and wildlife with Yu's flood-era surveys.
 
-- **伯益** (*bó yì*) — the classical form. 伯 is an honorific prefix for a senior kinsman ("elder"); 益 is the personal name. This is how the *Book of Documents*, the *Records of the Grand Historian* and the *Shanhaijing* commentary tradition write him.
-- **Bo Yi** — pinyin with the syllable break kept, matching the older Wade-Giles **Po Yi** still used in nineteenth- and twentieth-century sinology.
-- **Boyi** — the same name run together, the spelling most common in English summaries of the *Shanhaijing*. A query for **boyi shanhaijing** is almost always a question about authorship, not about a creature.
-- **伯翳** / **柏翳** (*bó yì*) — the variant graph pair recorded in the *Records of the Grand Historian*, in the very sentence where Shun grants him the surname Ying (嬴). The graph wavers between 伯 and 柏 in the textual tradition; 翳 means "screen" or "shade".
-- **益** alone — the sources often call him simply Yi, without the honorific prefix.
+**4. The *Shanhaijing* attribution — Liu Xin's preface to the *Shanhaijing* (刘歆·山海经叙).** Liu Xin says that Boyi knew birds and beasts and connects the first compilation of the *Shanhaijing* with Boyi and Yu. This is a bibliographical tradition from the Han dynasty, not a contemporary account of how the book was written. It explains Boyi's place in the history of reading the *Shanhaijing*, but it does not turn the attribution into a modern authorship record.
 
-Two homophones are worth separating at the door. **伯夷** (*bó yí*) is a different man entirely: the loyalist elder of Guzhu who refused to eat Zhou grain and starved on Mount Shouyang. And **Hou Yi** 后羿 (*hòu yì*) is the archer, treated in the next section but one. Searches for **bo yi chinese mythology** and for **伯益** almost always mean the minister of animals described on this page — not the archer, and not the hermit.
+## 原文与英译对照
 
-## 他与《山海经》成书的关系
-
-The claim that Bo Yi co-wrote the *Shanhaijing* is the most repeated thing about him, and the one most often stated without qualification.
-
-When the flood-taming campaign began, Boyi went with Yu the Great. The campaign lasted, by traditional reckoning, thirteen years — years of travel through every mountain range and river basin in the known world. Yu's work was hydrological: channeling water, dredging rivers, establishing drainage. Boyi's work ran alongside: he marked the trees, catalogued the mountains, identified the creatures of each region.
-
-This is the structural basis for the traditional authorship attribution. Liu Xin, writing in the first century BCE, states that Boyi and Yu the Great "first compiled the *Shanhaijing* together." The attribution is almost certainly legendary — modern scholars date the Shanhaijing's composition to the 4th–1st centuries BCE, long after the mythological Boyi. But the logic is sound: a person who spent over a decade traveling with the flood expedition would know exactly what the world contained.
-
-The *Shanhaijing*'s traditional authors are Yu the Great and Boyi. Yu handled the geographical and hydrological data; Boyi handled the creatures. When you read an entry in this bestiary — the appearance of a creature, the properties of its meat, the omen it portends — you are, by tradition, reading Boyi's notes.
-
-That tradition makes Boyi the first field naturalist in Chinese history: a person who traveled the world systematically, observed its fauna, and wrote it down. The book attributes no motives to him beyond the observation itself. He saw these things. He recorded them. The encyclopedia is the record of the commission Shun gave him: master the animals by knowing them, and write down what you know.
-
-## 与 Hou Yi 的区别：两条神话线
-
-Bo Yi 伯益 (*bó yì*) and Hou Yi 后羿 (*hòu yì*) are separate figures from separate stories; only the romanization makes them look like one name.
-
-| | Bo Yi 伯益 | Hou Yi 后羿 |
-| --- | --- | --- |
-| Role | Minister of forests and animals under Shun | Divine archer sent down by Di Jun |
-| Signature act | Knowing, naming and taming the world's birds and beasts | Shooting nine of the ten suns; slaying six monsters |
-| Main sources | *Book of Documents*; *Records of the Grand Historian*; Liu Xin's *Shanhaijing* preface | *Huainanzi*; *Questions to Heaven*; *Shanhaijing · Great Southern Wilderness* |
-| Fate | Honoured, granted the surname Ying 嬴 | Made mortal; loses the elixir and Chang'e to the moon |
-| *Shanhaijing* authorship | Attributed, with Yu the Great | None |
-
-Bo Yi carries no bow and shoots nothing; Hou Yi tames nothing and compiles nothing. Their ages overlap — both belong to the generation of Shun and Yao — but the narratives never meet, and no classical text runs them together. The merge happens in English, where tone marks usually fall away and both names reduce to a single string. If it is the archer, the ten suns and the moon you want, that page is [Hou Yi](/creatures/hou-yi/).
-
-## 原文出处与英译
-
-The sources say less about Bo Yi than the tradition built on them, and what they say fits into four short passages. Each is given in the original first, then in this site's own English translation, marked as a translation; the notes say what each passage can and cannot support.
+Each source below is quoted first in Chinese and then in this site's English translation. The comparison makes clear how little wording supports each later layer of the legend.
 
 **1. The appointment — *Book of Documents*, Canon of Shun (尚书·舜典)**
 
 > 益作朕虞。
 >
-> *"Yi shall be my master of forests and animals."* (translation)
+> *“Yi shall be my master of forests and animals.”* (translation)
 
-Shun is assigning offices one by one, and this is Bo Yi's. The received text places the line in 舜典, the chapter printed after 尧典; older citations routinely fold the two together, which is why this entry's source line names the Canon of Yao. 虞 (*yú*) is an office, not a species: superintendent of mountains, forests and wildlife.
+虞 (*yú*) names an office concerned with mountains, forests, and wildlife. The appointment is therefore administrative before it is wondrous: Shun gives Yi responsibility for a domain.
 
-**2. The taming and the surname — *Records of the Grand Historian*, Basic Annals of the Five Emperors (史记·五帝本纪)**
+**2. The taming and surname — *Records of the Grand Historian*, Basic Annals of the Five Emperors (史记·五帝本纪)**
 
 > 伯益佐舜调驯鸟兽，鸟兽多驯服，是为柏翳。舜赐姓嬴氏。
 >
-> *"Bo Yi assisted Shun in taming birds and beasts; many birds and beasts were successfully tamed, and he was called Bo Yi [柏翳]. Shun granted him the surname Ying."* (translation)
+> *“Boyi assisted Shun in taming birds and beasts; many birds and beasts were successfully tamed, so he was called Bai Yi. Shun granted him the surname Ying (嬴).”* (translation)
 
-This is the passage that gives Bo Yi a genealogy. The Ying 嬴 surname is the line the Qin royal house later claimed, so by tradition the first emperor's ancestry runs back to the man who tamed animals for Shun.
+Here the name appears in the graph variant 柏翳, while the broader passage calls him 伯益. The same passage ties his service to Shun and his surname to the ancestry later used by the Qin.
 
 **3. The survey — *Records of the Grand Historian*, Basic Annals of the Xia (史记·夏本纪)**
 
 > 禹与益，后稷奉帝命，命诸侯百姓兴人徒以傅土，行山表木，定高山大川。
 >
-> *"Yu, together with Yi and Hou Ji, received the emperor's command and ordered the lords and the common people to raise labourers to work the earth — traversing the mountains, marking the trees, and determining the high mountains and great rivers."* (translation)
+> *“Yu together with Yi and Hou Ji, under imperial command, directed the lords and people to serve as laborers for managing the land — traversing mountains, marking trees, determining high mountains and great rivers.”* (translation)
 
-The "marking the trees" (表木) is the detail later tradition leans on: a survey party that walked the world, noted the mountains, and named what lived on them.
+This passage supports Boyi's participation in a collective expedition. It does not, by itself, assign him a separate department of creatures or mention writing a bestiary.
 
 **4. The authorship tradition — Liu Xin's preface to the *Shanhaijing* (刘歆·山海经叙)**
 
-> 伯益知禽兽。
+> 伯益知禽兽，初与益同作《山海经》。
 >
-> *"Bo Yi knew the birds and beasts."* (translation)
+> *“Boyi knew animals. He and Yu the Great first compiled the Shanhaijing together.”* (translation)
 
-Liu Xin, the Han bibliographer who first presented the *Shanhaijing* as a single coherent work, states the attribution plainly: the compilation is credited to Bo Yi together with Yu the Great. Nothing in the classical corpus says how, when, or in what language that supposed collaboration happened — which is why the attribution should be quoted as a tradition with a date, not as a record of composition.
+The wording joins two claims: Boyi's special knowledge of animals and the traditional compilation credited to him with Yu. Both belong to the preface's presentation of the book's origins.
 
-## 5E 数据块怎么用
+## 他为什么既是记载者又是被记的神
 
-The stat block at the end of this page — "Boyi (伯益), Master of Beasts", CR 9 — is rendered by the page template in the box below the article, with a copy button that puts the plain text on your clipboard. It is homebrew built from the passages above, not a published stat block, and it is written to be used:
+Boyi occupies two positions at once because later readers used the same qualities to explain both his actions and his supposed book. As **记载者**, or recorder, he is the traveler who can identify a mountain, a river, a plant, or an animal and preserve that knowledge. As **被记的神**, a figure remembered and revered within the tradition, he is himself the subject of notices about an office, a surname, and an expedition.
 
-- **He is a patron, not a random encounter.** Bo Yi works best as the sage who sends a party to name, capture or negotiate with something — the commission in the *Book of Documents* turned into a quest.
-- **Beast Mastery** (DC 17 Wisdom, 60 ft.) is the signature: the charmed animals are calm, not hostile, which is exactly what the sources describe.
-- **Animal Call** (3/day) is the set piece — 2d4 wolves, 1d4 bears, or one giant eagle arriving in 1d4 rounds.
-- **Encyclopedic Knowledge** (advantage on History and Nature; DC 14 to name a creature and recall its properties) is the mechanical form of the authorship tradition: the man who wrote the catalogue knows the catalogue.
+The connection between the two roles is naming. Shun's commission asks Boyi to master animals by understanding them; the bestiary tradition imagines him classifying the living world through observed features, habits, and effects. Recording becomes another form of custodianship rather than a separate career invented after his travels.
 
-For a low-level table, keep him as an NPC who simply knows things and hold the charm and the summons for a single decisive scene; the numbers are a sketch, not canon.
+That idea should not be confused with modern zoology or with factual authorship. Modern scholarship dates the compilation of the received *Shanhaijing* across a long period, roughly the fourth to first centuries BCE, and treats it as layered rather than the work of one ancient minister. Boyi belongs to the tradition of the book's origins: the compiler is imagined as the ideal observer, and the ideal observer is also a worthy ancestral figure. This site's classification of him under deities follows that semi-divine status, not the presence of a beastly shape.
 
-## 常见误解问答
+## 与后羿、大禹的关系（各自独立叙述，不复用后羿页段落）
 
-**Did Bo Yi write the *Shanhaijing*?**
-By tradition, yes: Liu Xin's preface credits the book to Bo Yi and Yu the Great, and that attribution is why a bestiary entry exists for him at all. Historically, no: the text is a compilation of layers dated by modern scholarship to roughly the 4th–1st centuries BCE, assembled long after any minister of Shun. The tradition is worth reporting because it shaped how the book was read for two thousand years; it is not evidence of authorship.
+**Boyi and Hou Yi are different people whose names converge in romanization.** Boyi is 伯益, read *bó yì*; Hou Yi is 后羿, read *hòu yì*. Without tone marks, the second syllable in both names becomes “yi,” and careless English summaries sometimes treat them as one hero. Their source traditions do not.
 
-**Is Bo Yi the same person as Hou Yi?**
-No. One is a minister of animals and a compiler; the other is an archer who shoots suns. The names are near-homophones in Mandarin and identical once tone marks drop.
+Boyi serves Shun in an office connected with forests and animals, assists a land-surveying expedition, and receives the Ying surname. Hou Yi belongs to a martial and cosmic myth cycle: he is remembered for extraordinary archery, interventions involving the suns and dangerous creatures, and a fate bound up with immortality. One tradition is organized around administration, observation, and lineage; the other around archery, catastrophe, and loss. Similar sound is therefore a reading aid for distinguishing the sources, not evidence of a shared biography.
 
-**Is Bo Yi a monster or a beast?**
-Neither. The classical passages make him a minister and culture hero; later tradition treats him as a semi-divine ancestral figure, which is why the site files him as a deity. There is no monstrous form to describe.
+**Boyi and Yu are companions in the expedition tradition.** Yu's task concerns water and land on a political scale: organizing people, establishing the course of rivers, and making settlement possible. Boyi's traditional contribution is knowledge of the country through which the expedition moves, especially its animals. The partnership divides a vast undertaking into complementary kinds of expertise rather than making one hero subordinate to the other.
 
-**Did he invent fire, or the well?**
-The passages quoted above say nothing of the kind. Later compendia heap inventions onto culture heroes as a matter of habit, and Bo Yi picks up fire-making in some of them and the well in others. The ability list on this page follows those later accretions and labels them as such; they should not be cited as ancient.
+That partnership also explains why the two names remain joined in the *Shanhaijing* authorship tradition. Yu supplies the memory of the ruler who surveyed and ordered the world; Boyi supplies the specialist who recognized its creatures. Neither the Xia Annals passage nor Liu Xin's preface offers a detailed account of two men writing side by side. The unity of the book is a later imaginative reconstruction built from their older association.
 
-**Why is the supposed author a character inside the book?**
-Because that is how attribution traditions work. The compiler is remembered as the first field naturalist, and a naturalist is exactly the sort of person a bestiary catalogues. The recursion is the point, not a mistake.
+## 名字与后世称谓的用法
 
-**Was he a real person?**
-Unknowable, and the question is badly formed for this material. What is documented is a tradition: a role at Shun's court, a surname granted, and a genealogy the Qin house later used. Whether a historical individual stands behind it is not something the sources let us settle.
+**Boyi** is the joined romanization most often used in English bestiary summaries, including the spelling **boyi** in search queries. **Bo Yi** preserves the syllable break and is easier to read alongside tone marks. The older Wade-Giles form **Po Yi** appears in earlier sinological writing. All three can refer to 伯益, so the Chinese graphs are the safest check when a source gives only “Yi.”
 
-## 继续检索其他神兽
+In Chinese, **伯益** combines the honorific 伯 with the personal name 益. Classical passages may shorten him to **益**, or Yi, once the context is established. **伯翳** and **柏翳** are graph variants associated with the tradition recorded in the *Records of the Grand Historian*; they should not be treated as evidence for additional unrelated people.
 
-Bo Yi's commission was to know every creature in the world, so the rest of the bestiary is the natural next step.
+The surname **Ying (嬴)** has a later political afterlife because the Qin royal genealogy claimed descent from Boyi's line. That connection turns the animal master into an ancestor within imperial legitimacy, even though the earliest notices are much more restrained. References to Feilian and other later identifications belong to yet another layer and should be attributed explicitly rather than merged into the core account.
 
-See [Fuxi](/creatures/fuxi/) for the earlier sovereign who tamed animals through the Eight Trigrams; see [Xingxing](/creatures/xingxing/) for the ape that the *Book of Rites* cites as the example of an animal that speaks but cannot be tamed into humanity.
+One homophonic trap remains: **伯夷** (*bó yí*) is the Guzhu loyalist associated with Mount Shouyang, not the minister of animals. Checking the final character—益 rather than 夷—avoids that confusion.
 
-For the rest of the book, the site-wide creature search is the way in: the reading panel that this page's template renders below the article searches every creature entry, and the complete list sits at the [creature index](/creatures/). Names, pinyin and Chinese graphs all work as queries — try 伯益 for this page, then a neighbour such as *kun peng* or [Hou Yi](/creatures/hou-yi/).
+## 关于伯益的常见疑问
+
+**Did Boyi write the *Shanhaijing*?**  
+The traditional answer comes from Liu Xin's preface, which credits the compilation to Boyi and Yu. The historical answer is more cautious: the received book developed through layers over centuries, and no classical passage describes its actual composition process. Boyi is best called the traditional co-compiler.
+
+**Is Boyi a monster or an animal?**  
+No. The sources present him as a minister and culture hero. Later reverence and his supposed knowledge of every creature explain his divine and ancestral status, but there is no monstrous body to catalogue.
+
+**Why is Boyi discussed on a site about *Shanhaijing* creatures?**  
+Because the attribution made him part of the book's history. He represents the observer who could travel through the world, recognize its beings, and preserve their names, while also standing at the boundary between human custodian and semi-divine ancestor.
+
+**Did Boyi invent fire or the well?**  
+The passages compared above do not make either claim. Later compendia attached additional inventions to culture heroes, and Boyi acquired some of these attributions. They should be cited as later additions, not read back into Shun's appointment.
+
+**Was Boyi a historical person?**  
+The sources preserve a durable office, genealogy, and expedition tradition, but they cannot settle whether an identifiable historical individual lies behind all of it. The verifiable object of study is the development of the tradition itself.
+
+**How should the D&D 5E block be used?**  
+The CR 9 block rendered by the page template is homebrew inspired by the animal-master motif, not a classical statistic or published official content. Boyi works best as a patron or knowledgeable NPC. Beast Mastery expresses animals' calm response to him, Animal Call supplies a dramatic summons, and Encyclopedic Knowledge turns the compiler tradition into a useful recognition skill. Adjust those abilities for the party rather than treating the numbers as canon.
+
+To look up another figure by English name, pinyin, or Chinese characters, use the site's [Shanhaijing creature search](/creatures/).
