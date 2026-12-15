@@ -58,7 +58,7 @@ const jsonLd = {
       </figure>
     )}
 
-    {!d.freeform && (
+    {!(d.freeform || d.id === 'suanni') && (
       <>
         <h3>Source Text <span class="zh">原文出处</span></h3>
         <p><strong>{d.source.chapter_zh}</strong> · {d.source.chapter_en}</p>
