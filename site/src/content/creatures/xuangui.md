@@ -52,7 +52,7 @@ seo:
 
 ## 首屏一句话答案：turtle with snake head 指的是哪种龟，并照原文写清形状
 
-**“turtle with snake head”指的是《山海经》里的旋龟（xuangui）：原文说它“其状如龟而鸟首虺尾”，也就是龟身、鸟首、毒蛇之尾——严格按原文，它的头不是蛇头，而是鸟头。**
+**“Turtle with snake head” refers to the Xuangui (旋龟) of the *Shanhaijing*: the original says “其状如龟而鸟首虺尾,” describing a turtle-shaped body with a bird’s head and a viper’s tail — strictly speaking, its head is a bird’s, not a snake’s.**
 
 旋龟是《山海经·南次一经》杻阳之山上的一只三合一异兽：背是龟，头是鸟，尾是蛇，叫起来像劈开木头，佩带在身上不会聋，还能拿来治脚底的老茧。中文名旋龟，拼音 xuán guī，去掉声调写作 xuan gui；英文条目名 Xuangui，海外读者搜 xuangui shanhaijing 时找的大多就是这一条。
 
@@ -72,7 +72,7 @@ seo:
 - **佩之不聋**：佩带它，耳朵不聋。“佩”是系在身上，不是吃下去。
 - **可以为底**：可以治“底”。全条最难读的就是这两个字，下一节专门处理。
 
-## 在典籍里的记载与用途
+## 典籍记载与用途
 
 ### 三兽一体：龟、鸟、蛇各指什么
 
