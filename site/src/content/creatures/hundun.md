@@ -36,6 +36,7 @@ cultural_references:
   - { work: "Zuo Zhuan (左传), Duke Wen 18", year: "Spring and Autumn chronicle", note: "First to list the Four Perils: Hundun, Qiongqi, Taowu, Taotie" }
   - { work: "Sanwu Liji (三五历纪)", year: "3rd-century CE text", note: "Xu Zheng's Pangu myth — the primal Hundun split open at creation" }
   - { work: "Smite", year: 2023, note: "Hun Dun, the Faceless — playable Chinese god of chaos" }
+freeform: true
 media:
   historical_illustration: "Ming dynasty, Hu Wenhuan's Illustrations of the Classic of Mountains and Seas (山海经图, 16th century), public domain — the original Dijiang 帝江"
   ai_art_prompt: "A faceless, sack-bodied creature flushed crimson as cinnabar fire over golden yellow, six clawed legs, four small wings, no eyes or mouth, dancing on a mountain of gold and jade, dark fantasy illustration, traditional Chinese ink wash texture, muted gold and vermillion palette, bestiary plate style, white background, ultra-detailed"
@@ -51,19 +52,27 @@ seo:
   related_entries: ["taotie", "qiongqi", "taowu", "kun-peng", "dijiang", "xiangliu"]
 ---
 
-**Hundun (混沌, also written 浑敦), pronounced hùn dùn and also spelled hun dun, is the faceless chaos beast identified in classical texts with Dijiang; folk etymology links the name to hundun wontons (馄饨), sealed dough parcels imagined as little packages of chaos.**
+**Hundun (混沌, also written 浑沌 and, in the older Shanhaijing form, 浑敦), spelled hundun or hun dun in English, is the faceless chaos beast of Chinese myth identified with Dijiang (帝江), and folk etymology links its name to the wonton (馄饨), a sealed dough parcel imagined as a little package of chaos.**
 
-## 首屏一句话答案：Hundun 是什么、两个拼写与 wonton 词源
-
-In modern Mandarin the name is pronounced hùn dùn and written in pinyin as hundun; English-language sources also set it without tone marks as hun dun, and older sinological books and museum labels may use the Wade-Giles spelling Hun-t'un. The two Chinese character forms are 浑敦, used in the older *Classic of Mountains and Seas* passage as an adjective meaning muddled or unformed, and 混沌, the standard philosophical word for primal chaos. Both are read hùn dùn and both point to the same faceless being. English writers also use Hun Dun as a two-word proper name, while plural forms such as hunduns appear when games or fantasy fiction treat chaos-beings as a species.
-
-The double life of the word is a matter of sound and shape. 混沌 names the undifferentiated mass before creation; 馄饨 is the stuffed wonton, a parcel of dough sealed so completely that it has no opening. They are homophones in modern Mandarin, so the wonton's sealed, faceless form makes the association almost irresistible: chaos wrapped in dough. It is a pleasing and widely repeated folk etymology, not a settled lexical fact.
+In modern Mandarin the name is pronounced hùn dùn and written in pinyin as hundun; English-language sources also set it without tone marks as hun dun or Hun Dun, and older sinological books and museum labels may use the Wade-Giles spelling Hun-t'un. Games and fantasy fiction sometimes treat chaos-beings as a species and use the plural hunduns. The two standard Chinese character forms are 浑沌, used for the central emperor in the *Zhuangzi*, and 混沌, the standard philosophical word for primal chaos; the older *Classic of Mountains and Seas* writes 浑敦 as an adjective meaning muddled or unformed. All three are read hùn dùn and point to the same faceless being. The word's double life is a matter of sound and shape: 混沌 names the undifferentiated mass before creation, while 馄饨 is the stuffed wonton, sealed so completely that it has no opening. Because they are homophones in modern Mandarin, the wonton's sealed, faceless form makes the association irresistible — chaos wrapped in dough — though it is a pleasing, widely repeated folk etymology rather than a settled lexical fact.
 
 ## 原文与英译：山海经·西次三经（帝江）与庄子·应帝王（浑沌）
 
-The original passages and English translations appear in the source block above. The *Classic of Mountains and Seas*, assembled between roughly the 4th century BCE and the 1st century CE, places the being on Mount Tian in the far west, a mythic location later commentators have associated with the Tian Shan range in present-day Xinjiang. There, amid gold, jade, and green realgar, dwells Dijiang (帝江). The text calls it *hundun* (浑敦): faceless, unformed, yet possessed of song and dance. For readers arriving through the English label fabulous beasts hundun, this is the foundational description: a yellow sack, crimson as cinnabar fire, with six legs and four wings.
+The *Classic of Mountains and Seas*, assembled between roughly the 4th century BCE and the 1st century CE, places the being on Mount Tian in the far west, a mythic location later commentators have identified with the Tian Shan range in present-day Xinjiang. Amid gold, jade, and green realgar dwells Dijiang (帝江), whom the text calls *hundun* (浑敦): faceless and unformed, yet possessed of song and dance. For readers arriving through the English label fabulous beasts hundun, this is the foundational description.
 
-The *Zhuangzi*, Chapter 7, “Responding to Emperors and Kings,” instead names the central emperor 浑沌. The southern emperor Shu (儵, “Swift”) and the northern emperor Hu (忽, “Sudden”), names evoking the blink of an eye, often met on Hundun's generous central land. Their attempt to repay that kindness turns the being into the subject of one of Chinese philosophy's most enduring parables, while the text's English translation makes the faceless being's death immediately intelligible to modern readers.
+**山海经 · 西次三经（帝江）** — *Classic of the Mountains: West, Part III*
+
+> 又西三百五十里，曰天山，多金玉，有青雄黄。有神焉，其状如黄囊，赤如丹火，六足四翼，浑敦无面目，是识歌舞，实为帝江也。
+>
+> “Three hundred and fifty li further west stands Mount Tian, rich in gold and jade, where green realgar is found. There is a god there shaped like a yellow sack, crimson as cinnabar fire, with six legs and four wings — faceless and unformed, yet it knows song and dance. This is indeed Dijiang.”
+
+The *Zhuangzi*, Chapter 7, “Responding to Emperors and Kings,” instead names the central emperor 浑沌. The southern emperor Shu (儵, “Swift”) and the northern emperor Hu (忽, “Sudden”), names evoking the blink of an eye, often met on Hundun's generous central land. Their attempt to repay that kindness turns the being into the subject of one of Chinese philosophy's most enduring parables.
+
+**庄子 · 应帝王（浑沌）** — *Zhuangzi*, Chapter 7, “Responding to Emperors and Kings”
+
+> 南海之帝为儵，北海之帝为忽，中央之帝为浑沌。儵与忽时相与遇于浑沌之地，浑沌待之甚善。儵与忽谋报浑沌之德，曰：人皆有七窍，以视听食息，此独无有，尝试凿之。日凿一窍，七日而浑沌死。
+>
+> “The ruler of the southern sea was Shu (儵, 'Swift'), the ruler of the northern sea was Hu (忽, 'Sudden'), and the ruler of the central realm was Hundun (Chaos). Shu and Hu often met on the land of Hundun, and Hundun treated them with great generosity. The two plotted to repay that kindness, saying: 'Every person has seven openings — for sight, hearing, eating, and breath. This one alone has none. Let us try boring some.' Each day they bored one opening; on the seventh day, Hundun died.”
 
 ## 形象与能力：黄囊、六足四翼、识歌舞
 
@@ -86,13 +95,13 @@ The classical answer is one being with two names, while modern fiction often spl
 
 Modern fantasy went in the opposite direction. Post-2006 xianxia webnovels of the *honghuang* or “primordial wilderness” school separated Dijiang from Hundun and promoted him to leader of the Twelve Ancestral Witches, with dominion over space and time. That system is vivid and influential, but it is a modern invention with no basis in any pre-modern text. For the full comparison and source discussion, see [Dijiang and Hundun: one being or two?](/creatures/dijiang/).
 
-## 七窍寓言与四凶谱系（与饕餮、穷奇、梼杌的关系）
+## 七窍寓言与四凶谱系
 
 Shu and Hu resolved to repay Hundun's generosity by giving him the seven openings humans possess, boring one each day. On the seventh day, Hundun died. The parable is a trap for the well-intentioned reader: what kills chaos is not malice but help — the assumption that every being is merely an unfinished person. The complete passage and analysis are in [The Death of Hundun — how kindness unmade chaos](/stories/hundun-the-formless/).
 
 The Four Perils are a roster before they are a team. The *Zuo Zhuan*, completed by the 4th century BCE, names Hundun first among four incorrigible clans — Hundun, Qiongqi, Taowu, and Taotie — and the sage-king Shun exiles them to the four wildernesses to ward off evil spirits. Each embodies a different failure: Hundun is chaos and wilful ignorance, [Taotie](/creatures/taotie/) is insatiable greed, [Qiongqi](/creatures/qiongqi/) is trust destroyed and the loyal slandered, and [Taowu](/creatures/taowu/) is stubbornness that cannot be taught. Hundun's place first in that sentence gives it seniority in the lineage. The quartet is laid out side by side on the site's [Four Perils page](/four-perils/).
 
-By Han times, hundun had also outgrown its body and become a name for primordial chaos itself. In the Pangu myth recorded by Xu Zheng in the 3rd century CE, the first being gestates inside a chaos egg like a chick in its shell, then splits it: the light portion rises as heaven and the heavy portion sinks as earth. Readers who arrive through the *Zhuangzi* may also enjoy Kun-Peng, the giant fish-bird from the same book's opening chapter.
+By Han times, hundun had also outgrown its body and become a name for primordial chaos itself. In the Pangu myth recorded by Xu Zheng in the 3rd century CE, the first being gestates inside a chaos egg like a chick in its shell, then splits it: the light portion rises as heaven and the heavy portion sinks as earth. Readers who arrive through the *Zhuangzi* may also enjoy [Kun-Peng](/creatures/kun-peng/), the giant fish-bird from the same book's opening chapter.
 
 ## 常见问题：九头蛇？kaiju？为什么叫 hun dun
 
@@ -104,9 +113,9 @@ Later tradition identified them: the *Classic of Mountains and Seas* describes D
 
 No. Hundun's defining form is a yellow, sack-like body with six legs, four wings, and no face or openings. The nine-headed, human-faced serpent is [Xiangliu (相柳), the monster slain by Yu the Great](/creatures/xiangliu/), whose poisonous blood leaves the land barren.
 
-**What does “hun dun” mean?**
+**Why is the name written “hun dun,” and what does it mean?**
 
-“Hun dun” is the pinyin-plain spelling of hùn dùn, the Mandarin name written 混沌 or, in the older *Shanhaijing* passage, 浑敦. It means chaos, muddle, or the unformed state before differentiation; as a proper name it belongs to the faceless being also called Dijiang.
+“Hun dun” is the pinyin-plain spelling of hùn dùn, the Mandarin name written 混沌 or 浑沌, and 浑敦 in the older *Shanhaijing* passage; English writers also join it as hundun or Hun Dun. It means chaos, muddle, or the unformed state before differentiation; as a proper name it belongs to the faceless being also called Dijiang.
 
 **Are there many hunduns, or just one?**
 
@@ -122,6 +131,6 @@ The phrase combines the old English label for Chinese marvels with the creature'
 
 ## 回到图鉴与取名工具：把它当作守护神兽
 
-For the wider roster, start with the site's [神兽图鉴](/creatures/), grouped by Four Perils, Four Divine, and pinyin, and move from Hundun to [Taotie](/creatures/taotie/), [Qiongqi](/creatures/qiongqi/), [Taowu](/creatures/taowu/), and [Dijiang](/creatures/dijiang/) without losing the thread. The [beast-versus comparison](/versus/) sets Hundun against other creatures, including [Yanwei vs Hundun](/versus/yanwei-vs-hundun/), where two heads meet no face.
+For the wider roster, start with the site's [神兽图鉴](/creatures/), grouped by Four Perils, Four Divine, and pinyin, and move from Hundun to [Taotie](/creatures/taotie/), [Qiongqi](/creatures/qiongqi/), [Taowu](/creatures/taowu/), and [Dijiang](/creatures/dijiang/) without losing the thread. In the site's beast-versus comparisons, Hundun also meets [Yanwei vs Hundun](/versus/yanwei-vs-hundun/), where two heads meet no face.
 
 If Hundun's faceless form, dance, or chaotic symbolism fits the world you are building, use its traits as a guardian-beast motif rather than a generic kaiju label, then open the site's [取名工具](/name-generator/) to create a name grounded in the same mythic setting.
