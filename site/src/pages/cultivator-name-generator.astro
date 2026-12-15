@@ -24,8 +24,8 @@ const beasts = (await getCollection('creatures')).map(c => ({
   image: getCreatureImage(c.data.id),
 }));
 
-const title = 'Cultivator Name Generator — Xianxia Character Names with Real Chinese Meanings';
-const description = 'Generate xianxia cultivator names that actually mean something: real classical Chinese surnames and given names with pinyin, per-character meanings, and a guardian beast from the Classic of Mountains and Seas.';
+const title = 'Cultivator Name Generator — Xianxia Names with Real Meanings';
+const description = 'Generate xianxia cultivator names from real classical surnames and given names, with pinyin, per-character meanings and a Shanhaijing guardian beast.';
 ---
 
 <Base title={title} description={description} image="/images/creatures/qinglong.jpg">
