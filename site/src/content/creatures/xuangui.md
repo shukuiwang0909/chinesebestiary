@@ -44,21 +44,25 @@ dnd5e:
   stat_block: "AC 16 (shell + natural armor), HP 52 (7d8+21), Speed 20 ft., Swim 40 ft. STR 14 (+2), DEX 8 (−1), CON 16 (+3), INT 5 (−3), WIS 14 (+2), CHA 10 (+0). Skills: Perception +4 (acute bird-head hearing). Senses: Darkvision 60 ft. Damage Resistances: piercing, bludgeoning (shell). Three Natures (Passive): the Xuangui breathes both air and water; it cannot be surprised while alert; on a rocky or underwater surface, it has advantage on Stealth. Shell Retreat: as a bonus action, the Xuangui withdraws into its shell — gaining +4 AC but losing its Speed until it emerges (another bonus action). Healing Presence: a creature that carries a Xuangui fragment (a piece of shell, a feather from the bird head, a scale from the snake tail) for 7+ days is immune to deafness and has advantage on Constitution checks against foot injuries and exhaustion from walking. Wood-Strike Call (1/Day): as an action, the Xuangui calls — all creatures within 30 ft. make DC 13 Con save or be deafened for 1 minute. Snake Tail Strike: bonus action — the snake tail lashes one adjacent target (+4, 1d6+2 piercing, DC 13 Con or poisoned until end of next turn)."
 seo:
   primary_keyword: "xuangui chinese mythology"
-  secondary_keywords: ["旋龟 english", "xuangui shanhaijing", "turtle bird head snake tail shanhaijing", "玄龟 mythology", "three species hybrid shanhaijing", "south mountain creature shanhaijing", "xuangui prevents deafness"]
+  secondary_keywords: ["旋龟 english", "xuangui shanhaijing", "turtle with snake head", "turtle bird head snake tail shanhaijing", "玄龟 mythology", "three species hybrid shanhaijing", "south mountain creature shanhaijing", "xuangui prevents deafness"]
   meta_title: "Xuangui (旋龟) — The Turtle With a Bird's Head and a Snake's Tail"
   meta_description: "The Xuangui has a turtle's body, a bird's head, and a viper's tail. Its sound is like splitting wood. Wearing it prevents deafness. From Mount Niuyang in the Shanhaijing — original text and analysis."
   related_entries: ["nuwa", "chiru", "lushu", "yingyu", "huahuai"]
 ---
 
-## 旋龟是什么：一句话定位与原典出处
+## 首屏一句话答案：turtle with snake head 指的是哪种龟，并照原文写清形状
+
+**“turtle with snake head”指的是《山海经》里的旋龟（xuangui）：原文说它“其状如龟而鸟首虺尾”，也就是龟身、鸟首、毒蛇之尾——严格按原文，它的头不是蛇头，而是鸟头。**
 
 旋龟是《山海经·南次一经》杻阳之山上的一只三合一异兽：背是龟，头是鸟，尾是蛇，叫起来像劈开木头，佩带在身上不会聋，还能拿来治脚底的老茧。中文名旋龟，拼音 xuán guī，去掉声调写作 xuan gui；英文条目名 Xuangui，海外读者搜 xuangui shanhaijing 时找的大多就是这一条。
 
 出处只有一处，但这一处把形貌、声音、功效三层信息一次给全：《南次一经》写到“又东三百七十里，曰杻阳之山”之后，先记山南的赤金、山北的白金，再记这只兽。经文没有给它加“见则大水”“见则天下大旱”这类占验，也没有把它写成长寿祥瑞。它是一条药兽，价值落在身体上，不落在预兆上。
 
-## 原文与逐句释义：杻阳之山、鸟首虺尾
+## 原文出处与英译
 
 > 又东三百七十里，曰杻阳之山，其阳多赤金，其阴多白金。有兽焉，其状如龟而鸟首虺尾，其名曰旋龟，其音如判木，佩之不聋，可以为底。
+>
+> *Three hundred and seventy li further east is Mount Niuyang; its sunny side has much red gold, its shaded side much white gold (silver). There is a beast shaped like a turtle but with a bird's head and a viper's tail; its name is Xuangui. Its sound is like splitting wood. Wearing it prevents deafness; it can be used to treat calluses (底).*
 
 - **又东三百七十里，曰杻阳之山**：从上一座山往东三百七十里，到杻阳之山。这是路线里程，却决定了旋龟在整条南山首经里的坐标，下一节会把它放回队列里看。
 - **其阳多赤金，其阴多白金**：山南出铜（赤金），山北出银（白金）。一山两色金属，是《山海经》惯用的开场：先给物产，再给生物。
@@ -68,7 +72,9 @@ seo:
 - **佩之不聋**：佩带它，耳朵不聋。“佩”是系在身上，不是吃下去。
 - **可以为底**：可以治“底”。全条最难读的就是这两个字，下一节专门处理。
 
-## 三兽一体：龟、鸟、蛇各指什么
+## 在典籍里的记载与用途
+
+### 三兽一体：龟、鸟、蛇各指什么
 
 《山海经》的混合体大多是两件拼一件：人面兽身、鸟首龙身。旋龟是少数三件拼一件的——龟身、鸟首、虺尾。所以它读起来不只是“奇怪”，而是三种物性被压在同一具身体上。
 
@@ -78,7 +84,7 @@ seo:
 
 三种物性对应三个方向：地、天、水。经文并没有说它在“贯通三界”，那是后世的引申；但三兽一体的构形本身，确实给了引申的余地。写条目时把“文本说了什么”和“后人读出了什么”分开，比直接把它写成宇宙论符号更稳。
 
-## 判木之声、佩之不聋、可以为底：三种说法怎么读
+### 判木之声、佩之不聋、可以为底：三种说法怎么读
 
 这三句是旋龟条目里最容易翻错、也最容易写油的地方。
 
@@ -94,7 +100,7 @@ seo:
 
 多数现代注译本取第一种。条目里最好三种并列，再说主流取哪一种，而不是只写一种当定论——旋龟值得单列，一半就在这个“底”字上。
 
-## 它在南次一经路线上的位置与前后异兽
+### 它在南次一经路线上的位置与前后异兽
 
 《南次一经》是一条自西向东的山列，旋龟出现在第四座山。把前后串起来，能看出它并不孤立：
 
@@ -110,7 +116,11 @@ seo:
 
 旋龟所在的杻阳之山有自己的水：怪水从这里发源，东流注入宪翼之水。经文把兽和水写在同一段，说明它不是一条孤立的“异兽词条”，而是这条山脉物产清单里的一行。前一座即翼之山“不可以上”，后一座柢山记的是水中之鯥——一山不可登，一山多水族，旋龟夹在中间，位置偏“可近而不可犯”。
 
-## 后世图像与常见误读
+## 与龟形神兽的区别
+
+若把旋龟只叫作 turtle with snake head，最容易和玄龟、玄武及《山海经》里其他龟形异兽混为一谈。旋龟以龟身配鸟首、虺尾，功效仅见“佩之不聋”“可以为底”；它不是北方玄武，也不以方位、祥瑞或治水占验为特色。判断时先抓三个原文要素：鸟首、虺尾、判木之声。
+
+### 后世图像与常见误读
 
 **图像**。今存最常被引的是明万历二十五年（1597）蒋应镐本《山海经图》：龟身短壮，鸟首小而警觉，蛇尾细长、尾端上举，像有自己的方向。清代汪绂《山海经存》一系的图则把蛇尾画得更缠绕，龟甲纹样更程式化。两套图都晚出，不能当作古本原貌，但画师都抓住了经文最关键的一点：三种质感必须同时在场。
 
@@ -124,7 +134,9 @@ seo:
 
 **误读之五：英文拼写。** 常见写法有 xuan gui、xuangui、hsüan kuei（威妥玛）几种，检索时都对得上；但把它和 Xuanwu（玄武）混成一条，是英文资料里最常见的错误。
 
-## 相关条目与异兽检索
+## 回到图鉴与取名工具
+
+### 相关条目与异兽检索
 
 - [鹿蜀（Lushu）](/creatures/lushu/)：南山条目里另一种“佩之”异兽，功效落在子孙而非身体，可与旋龟的药用写法对读。
 - [鴸（Chiru）](/creatures/chiru/)：另一条南山异兽，同样以极短的经文换一条具体功效。
@@ -133,3 +145,5 @@ seo:
 - 想按名字继续找，用本页下方的检索框输入中文、拼音或英文；想沿路线往下读，从[神兽总目](/creatures/)按分类进入。
 
 旋龟不是《山海经》里最凶的兽，也不是最有名的兽。它的分量在于：一句话里塞进了三兽合体、一种声音、两条具体功效和一个读不通的字，几乎每一处都能展开。
+
+想把旋龟放回完整的异兽序列里，可回到[神兽图鉴与检索](/creatures/)，按中文、拼音或英文继续查找；如果要把它放进自己的名字设定或故事角色里，可以打开[取名工具](/name-generator/)，用同一套名字与读音继续联想。
