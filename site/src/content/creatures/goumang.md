@@ -52,23 +52,62 @@ seo:
   related_entries: ["zhurong", "rushou", "gonggong", "houtu"]
 ---
 
-## One Line, One God
+Goumang is the god of wood and spring: 句芒 (also written **gou mang**) is the bird-bodied, human-faced deity who rides two dragons, governs the east, and appears as life-span's divine messenger in the *Zuo Zhuan*.
 
-The *Classic of Regions Beyond the Seas: East* spends exactly seven characters on Goumang (东方句芒，鸟身人面，乘两龙): he presides over the east, he has a bird's body and a human face, and he rides two dragons. That is the whole entry — yet it was enough. The line is part of a set: east Goumang on two dragons, south Zhurong on two dragons, west Rushou with a snake in his left ear on two dragons, north Yuqiang with snakes at ears and feet. The four directional gods share one chassis and differ in their trim, as if the Classic's compilers were cataloguing the officers of a single celestial bureaucracy.
+## 原文出处与英译
 
-## Wood Rectifier
+The *Classic of Regions Beyond the Seas: East* spends exactly seven characters on Goumang:
 
-The office came from the Zuo Zhuan. In Duke Zhao's twenty-ninth year an official explains the old religion to a skeptical court: each of the five phases has its rectifier (正), and the Wood Rectifier is called Goumang. The same passage preserves his one surviving miracle-story. Duke Ping of Jin fell ill and dreamed of a yellow bear entering his bedchamber; later, ill again, he dreamed of a bird-bodied, human-faced god riding two dragons — Goumang himself. The dream-interpreter congratulated him: the god of life-span had appeared, and the duke's allotted years would run their full course. When the duke demanded a human sacrifice to seal the bargain, the minister Ji Zha rebuked him — the harvest of the five phases belongs to the people, and it is good government, not slaughter, that persuades heaven. Duke Ping lived, and the anecdote became the standard proof that Goumang governs how long a life may run.
+> 东方句芒，鸟身人面，乘两龙。
+>
+> “In the east, Goumang — with the body of a bird and the face of a human, riding upon two dragons.”
 
-## Spring, Birds, and the East
+That is the whole entry — yet it was enough. The line is part of a set: east Goumang on two dragons, south Zhurong on two dragons, west Rushou with a snake in his left ear on two dragons, north Yuqiang with snakes at ears and feet. The four directional gods share one chassis and differ in their trim, as if the Classic's compilers were cataloguing the officers of a single celestial bureaucracy.
+
+The *Zuo Zhuan* supplies his formal office in another one-line definition:
+
+> 木正曰句芒。
+>
+> “The Wood Rectifier is called Goumang.”
+
+Together, the two passages distinguish his vivid portrait from his religious function: the *Classic* shows what Goumang looks like, while the *Zuo Zhuan* explains why he rules wood and spring.
+
+## 外貌与职能：执规而治春
+
+Goumang appears as a towering, green-plumed bird with a grave human face, standing on or riding two dragons. Some depictions give him serpents through his ears, badges of divine rank, while his blue-green color matches the east and the wood phase. His two dragons are not a separate pet or monster; they are the standard vehicle shared by the *Classic*'s directional gods.
+
+The office came from the *Zuo Zhuan*. In Duke Zhao's twenty-ninth year an official explains the old religion to a skeptical court: each of the five phases has its rectifier (正), and the Wood Rectifier is called Goumang. As Wood Rectifier, he governs germination, budding, forests, and the rising east-wind. The same passage preserves his one surviving miracle-story. Duke Ping of Jin fell ill and dreamed of a yellow bear entering his bedchamber; later, ill again, he dreamed of a bird-bodied, human-faced god riding two dragons — Goumang himself. The dream-interpreter congratulated him: the god of life-span had appeared, and the duke's allotted years would run their full course. When the duke demanded a human sacrifice to seal the bargain, the minister Ji Zha rebuked him — the harvest of the five phases belongs to the people, and it is good government, not slaughter, that persuades heaven. Duke Ping lived, and the anecdote became the standard proof that Goumang governs how long a life may run.
 
 The *Monthly Ordinances* (月令) of the Book of Rites turned Goumang into ritual procedure: in the first month of spring the ruler must greet the east in person, reward the officials of agriculture, and forbid all executions — because the east is the sector of wood, and wood is the phase of everything starting to grow. The bird body fits the same logic: the east is where the sun and its bird-carrier rise, and the spring wind blows from the sea the bird-god patrols. Later centuries gradually retired him from state ceremony into the almanac and the temple mural, but the iconography never drifted: green plumage, grave face, two dragons — the spring of the world, riding to work.
 
-## Modern Echoes
+His name still travels into the present. Launched in August 2022, the Goumang satellite — formally the Terrestrial Ecosystem Carbon Inventory Satellite — tracks vegetation and carbon flux across Earth's forests, the same green kingdoms the deity once tended. It is a quietly perfect naming: the ancient guardian of wood, reborn as an eye in the sky watching whether the world's forests live or die. Goumang is one officeholder in a much larger celestial bureaucracy — see [Why China Names Its Spacecraft After Mythology](/articles/why-china-names-spacecraft-after-mythology/).
 
-The god with a bird's body and a human face, who rode two dragons and governed the forests of the east, now measures the breathing of the entire planet. Launched in August 2022, the Goumang satellite — formally the Terrestrial Ecosystem Carbon Inventory Satellite — tracks vegetation and carbon flux across Earth's forests, the same green kingdoms the deity once tended. It is a quietly perfect naming: the ancient guardian of wood, reborn as an eye in the sky watching whether the world's forests live or die.
+## Goumang beside Shaohao and Rushou
 
-Goumang is one officeholder in a much larger celestial bureaucracy — see [Why China Names Its Spacecraft After Mythology](/articles/why-china-names-spacecraft-after-mythology/).
+The *Zuo Zhuan* connects Goumang's office to the lineage of **Shaohao** (少昊). It names four younger sons of Shaohao — Chong, Gai, Xiu, and Xi — and assigns their divine offices through the five phases: Chong serves as Goumang of wood, Gai as [Rushou](/creatures/rushou/) of metal, and Xiu and Xi together as Xuanming of water. This is a genealogy of office and cult, not a license to treat every later story about Shaohao's children as part of one fixed family tree.
+
+Goumang and Rushou also form a seasonal pair. Goumang holds the east, spring, green wood, and beginnings; Rushou holds the west, autumn, white metal, and the completion or cutting down of things. Both ride two dragons in the *Classic*, but their iconography and functions diverge: Goumang's bird body evokes sunrise, flight, and growth, while Rushou's serpent-earing and axe-bearing apparition belong to judgment and execution. The ruler's spring rites welcome growth and suspend executions; autumn rites honor metal, gather the harvest, and enforce the law. Read side by side, the two gods show wood and metal as complementary officers in the five-phase order rather than rivals.
+
+## FAQ
+
+**Is “gou mang” the same god as Goumang?**
+Yes. **gou mang** is the unaccented spelling of the Mandarin name *gòu máng*, and 句芒 is the Chinese name. “Gou Mang” appears as a spaced English variant, while “Goumang” is the conventional closed spelling used here.
+
+**What does “goumang god of wood” mean?**
+The phrase describes Goumang's formal role as **Wood Rectifier (木正)**: he presides over wood, spring, the east, vegetation, and new growth. His *Zuo Zhuan* dream-appearance also connects him with life-span.
+
+**Is Goumang a Chinese dragon?**
+No. Goumang is a deity with a bird's body and a human face. He rides two dragons, but the dragons are his mount, not his body.
+
+**Is 句芒 the same being as Rushou?**
+No. 句芒 is Goumang, the wood-and-spring office; 蓐收 is Rushou, the metal-and-autumn office. They are linked through the *Zuo Zhuan*'s account of Shaohao's sons and opposed as spring growth and autumn completion.
+
+**Where can I read about Goumang's fellow gods and beasts?**
+Use the site's [神兽图鉴 creature lookup](/creatures) to search by name and continue through the related entries, or bring Goumang into your own story with the [name generator's guardian-beast tool](/name-generator).
+
+## 继续查其他神兽
+
+Return to the [神兽图鉴](/creatures) to look up other gods and beasts by name, compare Goumang with [Rushou](/creatures/rushou/), or meet a guardian beast through the [name generator](/name-generator). Every entry keeps its source text beside its translation and lore.
 
 ---
 
