@@ -15,7 +15,6 @@ interface PagesContext {
   env?: Record<string, unknown>;
 }
 
-const EVENT_ID_PATTERN = /^evt_[0-9a-f]{16}$/;
 const EVENT_NAME_PATTERN = /^[a-z][a-z0-9_]{1,39}$/;
 const RESERVED_EVENT_NAMES = new Set([
   'purchase',
@@ -50,18 +49,51 @@ function resolveDatabase(env: Record<string, unknown> | undefined): D1DatabaseLi
   return undefined;
 }
 
-function badRequest(message: string): Response {
-  return new Response(JSON.stringify({ error: message }), {
-    status: 400,
-    headers: { 'content-type': 'application/json; charset=utf-8' },
+function jsonResponse(
+  body: Record<string, unknown>,
+  status: number,
+  extraHeaders?: Record<string, string>,
+): Response {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: {
+      'content-type': 'application/json; charset=utf-8',
+      ...extraHeaders,
+    },
   });
 }
 
+function badRequest(message: string): Response {
+  return jsonResponse({ error: message }, 400);
+}
+
 function serverError(message: string): Response {
-  return new Response(JSON.stringify({ error: message }), {
-    status: 500,
-    headers: { 'content-type': 'application/json; charset=utf-8' },
-  });
+  return jsonResponse({ error: message }, 500);
+}
+
+function methodNotAllowed(): Response {
+  return jsonResponse({ error: 'method not allowed' }, 405, { allow: 'POST' });
+}
+
+function generateEventId(): string {
+  const bytes = new Uint8Array(8);
+  const cryptoObj = (globalThis as {
+    crypto?: { getRandomValues?: (array: Uint8Array) => Uint8Array };
+  }).crypto;
+
+  if (cryptoObj && typeof cryptoObj.getRandomValues === 'function') {
+    cryptoObj.getRandomValues(bytes);
+  } else {
+    for (let i = 0; i < bytes.length; i += 1) {
+      bytes[i] = Math.floor(Math.random() * 256);
+    }
+  }
+
+  let hex = '';
+  for (const byte of bytes) {
+    hex += byte.toString(16).padStart(2, '0');
+  }
+  return `evt_${hex}`;
 }
 
 export async function onRequestPost(context: PagesContext): Promise<Response> {
@@ -90,11 +122,6 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
 
     if (!isRecord(parsed)) {
       return badRequest('invalid body');
-    }
-
-    const id = parsed.id;
-    if (typeof id !== 'string' || !EVENT_ID_PATTERN.test(id)) {
-      return badRequest('invalid id');
     }
 
     const name = parsed.name;
@@ -136,6 +163,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
       sid = parsed.sid;
     }
 
+    const id = generateEventId();
     const occurredAt = new Date().toISOString();
 
     await db
@@ -145,8 +173,15 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
       .bind(id, name, path, propsJson, occurredAt, sid)
       .run();
 
-    return new Response(null, { status: 204 });
+    return jsonResponse({ ok: true, id }, 200);
   } catch {
     return serverError('unable to store event');
   }
+}
+
+export async function onRequest(context: PagesContext): Promise<Response> {
+  if (context?.request?.method === 'POST') {
+    return onRequestPost(context);
+  }
+  return methodNotAllowed();
 }

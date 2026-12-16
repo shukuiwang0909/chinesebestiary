@@ -6,11 +6,16 @@ const CLARITY_SRC = 'https://www.clarity.ms/tag/';
 const CLOUDFLARE_BEACON_SRC = 'https://static.cloudflareinsights.com/beacon.min.js';
 
 type ClarityFunction = ((...args: unknown[]) => void) & { q?: unknown[] };
+type PlausibleFunction = (
+  eventName: string,
+  options?: { props?: Record<string, string | number | boolean> },
+) => void;
 
 interface AnalyticsWindow extends Window {
   dataLayer?: unknown[];
   gtag?: (...args: unknown[]) => void;
   clarity?: ClarityFunction;
+  plausible?: PlausibleFunction;
   __shipsiteAnalyticsInitialized?: boolean;
 }
 
@@ -44,7 +49,7 @@ function appendScript(src: string, options: ScriptOptions = {}): void {
   document.head.appendChild(script);
 }
 
-export function initAnalytics(): void {
+export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.analyticsTags): void {
   if (!import.meta.env.PROD) return;
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
 
@@ -52,7 +57,6 @@ export function initAnalytics(): void {
   if (w.__shipsiteAnalyticsInitialized) return;
   w.__shipsiteAnalyticsInitialized = true;
 
-  const tags = siteConfig.analyticsTags as AnalyticsConfig | undefined;
   if (!tags) return;
 
   if (tags.ga4) {
@@ -62,7 +66,7 @@ export function initAnalytics(): void {
     };
     w.gtag = gtag;
     gtag('js', new Date());
-    gtag('config', tags.ga4);
+    gtag('config', tags.ga4, { send_page_view: false });
     appendScript(`${GA4_SRC}${encodeURIComponent(tags.ga4)}`, { async: true });
   }
 
@@ -89,6 +93,13 @@ export function initAnalytics(): void {
   }
 
   if (tags.plausible?.src && tags.plausible?.domain) {
+    if (!w.plausible) {
+      const plausible: PlausibleFunction & { q?: unknown[] } = function (...args: unknown[]) {
+        const queue = plausible.q || (plausible.q = []);
+        queue.push(args);
+      };
+      w.plausible = plausible;
+    }
     appendScript(tags.plausible.src, {
       defer: true,
       attributes: { 'data-domain': tags.plausible.domain },

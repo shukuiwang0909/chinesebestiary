@@ -3,6 +3,7 @@
 ---
 <script>
   import { initAnalytics } from '../scripts/analytics';
+  import { siteConfig } from '../config/site';
 
-  initAnalytics();
+  initAnalytics(siteConfig.analyticsTags);
 </script>

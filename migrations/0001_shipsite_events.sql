@@ -1,6 +1,6 @@
--- Additive schema for the shipsite_events table.
--- Table and non-unique indexes only: no triggers, no retention or cleanup,
--- no backfill and no destructive statements.
+-- Additive schema for the shipsite_events table: table and non-unique indexes only.
+-- Strictly additive: CREATE TABLE / CREATE INDEX statements only, safe to apply
+-- to the preview and production D1 databases.
 
 CREATE TABLE IF NOT EXISTS shipsite_events (
   id TEXT PRIMARY KEY,
