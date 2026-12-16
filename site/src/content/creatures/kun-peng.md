@@ -54,11 +54,11 @@ seo:
   related_entries: ["hundun", "nuwa", "fenghuang", "nine-tailed-fox"]
 ---
 
-## 鲲是什么：一句话答案
+## peng kun 是什么：页首一句答案，兼顾 kun peng 与 peng kun 两种词序
 
-**Kun is the colossal fish in the opening of Zhuangzi’s “Free and Easy Wandering” that transforms into the bird Peng—one being in two forms, not two coexisting animals—and whether readers search “fish called kun,” “peng kun,” “fish kun,” or “kun fish,” they are asking the same question: Chinese fixes 鲲鹏 fish before bird, while English freely reverses the names.**
+**Kun peng — also searched as peng kun — is the colossal fish called kun in the Northern Darkness of the Zhuangzi’s “Free and Easy Wandering” that transforms into the giant bird Peng: one being in two forms, not two coexisting animals, and whether readers search “kun peng,” “peng kun,” “fish called kun,” “fish kun,” or “kun fish,” they are asking the same question — Chinese fixes 鲲鹏 fish before bird, while English freely reverses the names.**
 
-## 《逍遥游》原文与逐句英译
+## 原文四句与逐句英译（保留现有）
 
 Yes. In the lines that open the *Zhuangzi*, the kun (鲲) is a fish by plain statement of the text: it is named as a fish in the first sentence, and it stays one until it transforms. The passage is short enough to quote whole, line by line:
 
@@ -90,7 +90,20 @@ Yes. In the lines that open the *Zhuangzi*, the kun (鲲) is a fish by plain sta
 
 This is the sentence nearly every English translation renders as "there is a fish called kun", and it is the phrase that brings most readers to this page. One correction belongs here, because it is the commonest error about the creature: the paragraph is from the *Zhuangzi*, not from the *Shanhaijing* (Classic of Mountains and Seas). The two books are habitually shelved together as ancient Chinese bestiaries, and the *Shanhaijing* does name a great Peng bird of the far north — briefly, and with no transformation in it — so retellings fold the two into a single "Shanhaijing" account. The fish is Zhuangzi's; the catalogue of marvels knows only the bird. The full episode, including the small creatures who laugh at the flight, is retold in [the Kun-Peng transformation story](/stories/kun-peng-transforms/).
 
-## 化而为鹏：那一次转变写了什么
+## 原创例子：一处现代常见误读逐条对照原文
+
+A common modern misreading runs like this: “The *Shanhaijing* says the kun was a whale that turned into a separate giant bird, and the two animals lived in the north together.” Here is that claim set line by line against the actual source:
+
+| 常见误读（modern misreading） | 原文逐条对照（what the source says） |
+| --- | --- |
+| “The *Shanhaijing* says…” | The passage opens the *Zhuangzi*’s “Free and Easy Wandering,” not the *Shanhaijing*. |
+| “the kun was a whale” | 北冥有鱼，其名为鲲 — “In the Northern Darkness there is a fish, and its name is Kun.” It is a fish named Kun, with no whale identification. |
+| “a separate giant bird” | 化而为鸟，其名为鹏 — “It transforms and becomes a bird, and its name is Peng.” One creature changes form; the text does not say two animals coexist. |
+| “the two animals lived in the north together” | 鹏之背，不知其几千里也 — the bird’s back is beyond measure, and the journey is one-way toward the Southern Darkness; no shared northern dwelling is described. |
+
+The misreading is useful because each error can be checked against a specific line: the source names one fish, one transformation, and one bird, and it belongs to philosophy rather than to the *Shanhaijing*’s catalogue of marvels.
+
+### 化而为鹏：那一次转变写了什么
 
 The *Zhuangzi* says that the Kun transforms and becomes a bird called Peng. The Peng's back is likewise beyond measure, and when it rouses itself to fly, its wings hang like clouds from the sky. Its takeoff churns three thousand *li* of water, and it climbs ninety thousand *li* on the spiraling cyclone (扶摇, fuyao), setting out on the great seasonal wind. These extraordinary measurements establish the creature's immense scale; they are not presented as zoological measurements of a known animal.
 
@@ -102,13 +115,17 @@ The text refuses measurement on purpose. The formula 不知其几千里也 — "
 
 Colour is where the text is silent and the artists are not. The *Zhuangzi* assigns no colour to either form. The Qing illustration tradition behind this page's plate — the Peng soaring above the northern dark sea, from the *Gujin Tushu Jicheng* — and modern ink-wash treatments alike read the kun as ink-black, the colour of the Northern Darkness it inhabits and of the water element it belongs to, with the peng rendered in blue-black and gold as the same being in its sky form. Treat that palette as later pictorial convention: it fits the poem, but the poem does not state it.
 
-## 小大之辩：庄子拿它辩论什么
+### 小大之辩：庄子拿它辩论什么
 
 English-speaking readers often ask what the Kun-Peng 'means.' Zhuangzi answers in the episode that follows, when a small bird laughs at the Peng: where does that one think it is going? From the bird's vantage, ninety thousand *li* is a category error — no one needs to go that far, and no life lasts long enough to bother.
 
 Zhuangzi's point is not that the Peng wins a contest. It is that every being judges the world by the scale of its own life: a morning mushroom cannot conceive of a month, and a cicada cannot conceive of a season. The Kun-Peng supplies a frame of reference so large that smaller perspectives reveal their limits. To be free and easy (逍遥, xiaoyao) is to stop demanding that every creature share your scale.
 
-## 是不是鲸：原型说法的来去
+## 庄子与山海经的分工：鲲鹏不属于山海经
+
+Kunpeng does not belong to the *Shanhaijing* (Classic of Mountains and Seas): the fish Kun and the transformation into Peng come from the *Zhuangzi*, while the *Shanhaijing* is a separate catalogue of marvels that names only a great Peng bird of the far north, with no transformation in it. Keeping the two books apart is the first step in reading the creature correctly.
+
+### 是不是鲸：原型说法的来去
 
 The opening account belongs to a philosophical parable, not a natural-history catalogue. Modern attempts to identify the Kun-Peng with a whale or another giant sea animal are therefore later explanations, not claims made in the *Zhuangzi*. Such theories may help explain the image's appeal, but none securely identifies the creature; the parable's deliberately impossible scale is central to its argument. The [real-world investigation of the Kun-Peng and the whale theory](/real-world/kun-peng/) examines that distinction in detail.
 
@@ -118,7 +135,7 @@ It helps to keep two inheritances apart. On one side stands the Shanhaijing kun 
 
 So the two halves of the compound come from two kinds of writing — the fish from philosophy, the bird from the catalogue of marvels — and it was later commentators who did the harmonising, identifying the Northern Darkness with the Bohai Gulf or the Arctic and treating the pair as one being in two states. [The real-world investigation of the whale theory](/real-world/kun-peng/) states the distinction bluntly: the whale reading "mistakes the Zhuangzi for the Shanhaijing." Both halves are old, but they are not the same kind of creature from the same shelf.
 
-## 李白的鹏与后世用法
+### 李白的鹏与后世用法
 
 Centuries later, the Tang dynasty poet Li Bai (701–762) used the bird as a self-portrait in 'To Li Yong' (上李邕): 'One day the great Peng rises with the wind, spiraling straight up ninety thousand *li*' (大鹏一日同风起，扶摇直上九万里). Lines of this kind are still quoted when someone sets out to do something audaciously ambitious. In modern Chinese, 'Kun-Peng spreading its wings' (鲲鹏展翅) is an idiom for grand endeavor taking flight. The fish became a bird in the parable; the philosophy then became a poetic metaphor and a blessing.
 
@@ -149,7 +166,7 @@ For further reading:
 
 Browse the rest in [the searchable bestiary](/creatures/), grouped by Four Perils, Four Divine and pinyin, or set the Kun-Peng against another colossus in the [beast-versus comparison](/versus/).
 
-## 常见问题：鲲与鹏是一只还是两只
+## 常见问题：一只还是两只、多大、原型
 
 ### What is the fish called Kun?
 
@@ -170,6 +187,16 @@ No real animal has been securely identified with it. Whale theories are modern i
 ### What does Kun-Peng symbolize?
 
 In the *Zhuangzi*, it dramatizes the difference between small and great perspectives. In later poetry and modern Chinese, the Peng in particular often symbolizes ambition, ascent, and grand endeavor taking flight.
+
+### Where does the Kun-Peng story come from?
+
+It comes from the opening of the *Zhuangzi*’s first chapter, “Free and Easy Wandering” (逍遥游), a Warring States philosophical text. The *Shanhaijing* names a separate great Peng bird of the far north but does not contain the Kun fish or the transformation, so Kunpeng itself does not belong to the *Shanhaijing*.
+
+## 回到图鉴与取名工具
+
+To keep reading, open the [searchable bestiary](/creatures/) for the full creature index, or try the site’s name tools: the [Chinese name generator](/name-generator/) for a name built from classical imagery, and the [creature battle](/versus/) to set the Kun-Peng against another colossus. The [Kun-Peng transformation story](/stories/kun-peng-transforms/) has the complete Zhuangzi episode, and the [whale-theory investigation](/real-world/kun-peng/) checks the modern prototype claim against the text.
+
+Browse related entries: [Yingyu](/creatures/yingyu/), [Luan Bird](/creatures/luan-bird/), [Yuqiang](/creatures/yuqiang/), [Zhulong](/creatures/zhulong/), and [Xiezhi](/creatures/xiezhi/).
 
 ---
 
