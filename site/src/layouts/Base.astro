@@ -8,6 +8,8 @@ interface Props {
 }
 import SiteNav from '../components/SiteNav.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import Analytics from '../components/Analytics.astro';
+import EventTracker from '../components/EventTracker.astro';
 
 const { title, description, image, wide = false, ogType = 'website' } = Astro.props;
 const ogImage = new URL(image ?? '/images/og-default.jpg', Astro.site);
@@ -36,13 +38,8 @@ const ogImage = new URL(image ?? '/images/og-default.jpg', Astro.site);
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" />
   <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
-  <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-8D19N0VGQP"></script>
-  <script is:inline>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8D19N0VGQP');
-  </script>
+  <Analytics />
+  <EventTracker />
   <style>
     :root {
       --ink: #1a1a2e;
