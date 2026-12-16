@@ -8,7 +8,7 @@ pubDate: 2026-10-19
 
 In 1986, workers deepening a drainage ditch in Guanghan, Sichuan, hit bronze. Over the next months, archaeologists excavated two ritual pits crammed with objects that fit no category in Chinese Bronze Age scholarship: bronze masks with eyes on cylindrical stalks, a standing human figure nearly two meters tall, a sacred tree over four meters high hung with jade discs and bronze birds, gold foil poured over wooden forms, elephant tusks stacked by the dozen. New pits were found in 2020 and yielded more. The site is called Sanxingdui (三星堆) — Three Star Mounds — and thirty-eight years after its discovery, it remains one of the most discussed and least resolved questions in Chinese archaeology.
 
-The standard account of Chinese Bronze Age civilization centers on the Yellow River valley: Erlitou, Zhengzhou, Anyang, the Shang and Zhou dynasties. Sanxingdui was 1,500 kilometers to the southwest, in the Chengdu plain, making objects on a scale and with an aesthetic that shared almost nothing with the Shang bronzes that were supposed to define the era. The puzzle is not simply "who made these?" — the answer is broadly the Sanxingdui culture, an early phase of the ancient Shu kingdom. The puzzle is: what mythology were they illustrating?
+The standard account of Chinese Bronze Age civilization centers on the Yellow River valley: Erlitou, Zhengzhou, Anyang, the Shang and Zhou dynasties. Sanxingdui was 1,500 kilometers to the southwest, in the Chengdu plain, making objects on a scale and with an aesthetic that shared almost nothing with the Shang bronzes that were supposed to define the era. The puzzle is not simply "who made these?" — the answer is broadly the Sanxingdui culture, an early phase of the ancient Shu kingdom. The puzzle is: what Sanxingdui Chinese mythology were they illustrating?
 
 ## The Vertical Eyes and Cancong
 
@@ -53,6 +53,8 @@ The discovery and continued excavation of Sanxingdui has produced several revisi
 **The "vertical eyes" tradition may be much older than its textual record.** Cancong appears in texts from the Han dynasty, but the Sanxingdui masks were made 1,000–1,200 years earlier. Either the Han texts preserve an oral tradition of extraordinary age, or the masks and the texts are independent expressions of a longer regional convention that associated divine vision with eyes that extended beyond the normal plane of the face.
 
 **The silence of Sanxingdui is itself a datum.** Sanxingdui left no writing. The pits were sealed deliberately — everything in them was burned before burial, suggesting a ritual termination rather than a catastrophe. Whatever the Sanxingdui culture knew about its own mythology, it chose not to write down, and the tradition that continued after its decline did not preserve what came before. The masks and trees survive; the stories that explained them do not.
+
+For the full canon, see the homepage's [Ten Classic Creatures](/) grid.
 
 ---
 
