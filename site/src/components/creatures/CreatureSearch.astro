@@ -106,7 +106,9 @@ const payloadJson = JSON.stringify(payload)
   <script type="application/json" data-creature-search-data set:html={payloadJson}></script>
 </div>
 
-<script is:inline>
+<script>
+  import { trackEvent } from '../../scripts/events';
+
   (function () {
     var COMBINING = /[\u0300-\u036f]/g;
     var SEPARATORS = /[\s\-_·•'"‘’.,，、\/\\()（）\[\]]+/g;
@@ -264,6 +266,11 @@ const payloadJson = JSON.stringify(payload)
         form.addEventListener('submit', function (event) {
           event.preventDefault();
           update();
+          if (input.value.trim() || (select && select.value)) {
+            trackEvent('creature_search', {
+              category: select && select.value ? select.value : 'all',
+            });
+          }
         });
       }
       if (reset) {
