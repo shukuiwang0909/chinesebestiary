@@ -13,6 +13,8 @@ In 2021, a Chinese rover rolled onto the surface of Mars bearing the name of a f
 
 Western coverage tends to treat this as charming cultural branding. That misses the depth. The naming system does three jobs at once: it compresses complex missions into instantly memorable symbols, it asserts cultural continuity with an unbroken classical tradition, and — for those who care to look — it points directly back to source texts, some over two millennia old. This guide traces every major name to its origin, with the original mythology and what the machine actually does.
 
+New to the source texts? Start with the [Ten Classic Creatures of the Shanhaijing on the homepage](/) — the best orientation for why China names spacecraft after mythology — then search every entry in the [creature catalogue](/creatures/) by name, pinyin, or scroll, or trace the sky on the [constellation map](/constellation/).
+
 The full spectrum, grouped by celestial jurisdiction:
 
 | Spacecraft / Program | Mythological Namesake | Source Text | What It Does |
