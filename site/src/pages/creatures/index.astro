@@ -38,6 +38,9 @@ const categoryStats = groups.map(g => ({
 const totalEntries = creatures.length;
 
 const fourPerilsCount = creatures.filter(c => c.data.taxonomy.four_perils).length;
+const fourSymbolsIds = ['qinglong', 'zhu-que', 'bai-hu', 'xuanwu'];
+const fourSymbolsCount = creatures.filter(c => fourSymbolsIds.includes(c.data.id)).length;
+const fourDivineCount = creatures.filter(c => c.data.taxonomy.four_divine).length;
 const categoryFilterAliases: Record<string, string> = {};
 for (const category of CATEGORY_ORDER) {
   categoryFilterAliases[category] = category;
@@ -57,6 +60,94 @@ const categoryFilterData = JSON.stringify({
   fourPerilsLabel: '四凶',
   fourPerilsCount,
 });
+
+const volumeOrder = [
+  '南山经',
+  '西山经',
+  '北山经',
+  '东山经',
+  '中山经',
+  '海外南经',
+  '海外西经',
+  '海外北经',
+  '海外东经',
+  '海内南经',
+  '海内西经',
+  '海内北经',
+  '海内东经',
+  '大荒东经',
+  '大荒南经',
+  '大荒西经',
+  '大荒北经',
+  '海内经',
+  '其他早期文献',
+] as const;
+
+type VolumeLabel = (typeof volumeOrder)[number];
+
+const volumePatterns: Array<[RegExp, VolumeLabel]> = [
+  [/大荒东经/, '大荒东经'],
+  [/大荒南经/, '大荒南经'],
+  [/大荒西经/, '大荒西经'],
+  [/大荒北经/, '大荒北经'],
+  [/海内南经/, '海内南经'],
+  [/海内西经/, '海内西经'],
+  [/海内北经/, '海内北经'],
+  [/海内东经/, '海内东经'],
+  [/海外南经/, '海外南经'],
+  [/海外西经/, '海外西经'],
+  [/海外北经/, '海外北经'],
+  [/海外东经/, '海外东经'],
+  [/海内经/, '海内经'],
+  [/南次[一二三四五六七八九十]经|南山经/, '南山经'],
+  [/西次[一二三四五六七八九十]经|西山经/, '西山经'],
+  [/北次[一二三四五六七八九十]经|北山经/, '北山经'],
+  [/东次[一二三四五六七八九十]经|东山经/, '东山经'],
+  [/中次[一二三四五六七八九十]经|中山经/, '中山经'],
+];
+
+function resolveVolume(chapterZh: string): VolumeLabel {
+  const text = String(chapterZh ?? '');
+  for (const [pattern, label] of volumePatterns) {
+    if (pattern.test(text)) return label;
+  }
+  return '其他早期文献';
+}
+
+function volumeAnchor(label: string): string {
+  return `volume-${label.replace(/[^a-zA-Z0-9\u4e00-\u9fff]+/g, '-').replace(/^-+|-+$/g, '')}`;
+}
+
+function oneLine(text: string, maxLength = 150): string {
+  const clean = String(text ?? '').replace(/\s+/g, ' ').trim();
+  if (!clean) return '';
+  const match = clean.match(/^(.+?[。！？.!?])(?:\s|$)/);
+  let sentence = match ? match[1] : clean;
+  if (sentence.length > maxLength) {
+    sentence = `${sentence.slice(0, maxLength - 1).trimEnd()}…`;
+  }
+  return sentence;
+}
+
+const volumeMap = new Map<string, typeof creatures>();
+for (const c of creatures) {
+  const volume = resolveVolume(c.data.source?.chapter_zh ?? '');
+  const list = volumeMap.get(volume) ?? [];
+  list.push(c);
+  volumeMap.set(volume, list);
+}
+
+const volumeGroups = volumeOrder
+  .filter(label => volumeMap.has(label))
+  .map(label => ({
+    label,
+    items: (volumeMap.get(label) ?? [])
+      .slice()
+      .sort((a, b) =>
+        a.data.name.pinyin_plain.localeCompare(b.data.name.pinyin_plain) ||
+        a.data.id.localeCompare(b.data.id),
+      ),
+  }));
 
 const starterIds = [
   'nine-tailed-fox',
@@ -102,6 +193,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
   pinyinPlain: c.data.name.pinyin_plain,
   altNames: c.data.name.alt_names,
   category: c.data.taxonomy.category,
+  volume: resolveVolume(c.data.source?.chapter_zh ?? ''),
   summary: c.data.content_summary,
 })))
   .replace(/</g, '\\u003c')
@@ -113,20 +205,27 @@ const finderData = JSON.stringify(creatures.map(c => ({
     <h2>What This Catalogue Is <span class="zh">总目是什么：山海经与这 72 个条目的取舍范围</span></h2>
     <p class="section-intro">Explore shanhaijing creatures by name, pinyin, Chinese characters, or category. Each entry connects the original passage with a fresh English translation, visual history, and tabletop reference material. Start with the finder below: it searches the whole catalogue at once.</p>
 
-    <form id="creature-finder" class="finder" aria-describedby="finder-help">
-      <div class="finder-field finder-query">
-        <label for="finder-query">Name, pinyin, or Chinese name</label>
-        <input id="finder-query" name="query" type="search" placeholder="Try fox, 九尾狐, or Nüwa" autocomplete="off" />
+    <form id='creature-finder' class='finder' aria-describedby='finder-help'>
+      <div class='finder-field finder-query'>
+        <label for='finder-query'>Name, pinyin, or Chinese name</label>
+        <input id='finder-query' name='query' type='search' placeholder='Try fox, 九尾狐, or Nüwa' autocomplete='off' />
       </div>
-      <div class="finder-field">
-        <label for="finder-category">Category</label>
-        <select id="finder-category" name="category">
-          <option value="">All categories</option>
+      <div class='finder-field'>
+        <label for='finder-category'>Category</label>
+        <select id='finder-category' name='category'>
+          <option value=''>All categories</option>
           {groups.map(g => <option value={g.cat}>{g.label}</option>)}
         </select>
       </div>
-      <button type="submit" class="finder-button">Find a creature</button>
-      <p id="finder-help" class="finder-help">Choose a category on its own, or enter a name to find a closer match.</p>
+      <div class='finder-field'>
+        <label for='finder-volume'>Volume / 卷次</label>
+        <select id='finder-volume' name='volume'>
+          <option value=''>All volumes</option>
+          {volumeGroups.map(v => <option value={v.label}>{v.label} ({v.items.length})</option>)}
+        </select>
+      </div>
+      <button type='submit' class='finder-button'>Find a creature</button>
+      <p id='finder-help' class='finder-help'>Choose a category or volume on its own, or enter a name to find a closer match.</p>
     </form>
     <noscript><p class="finder-help">Enable JavaScript for the quick finder, or use the site search and the category catalogue below.</p></noscript>
 
@@ -241,6 +340,129 @@ const finderData = JSON.stringify(creatures.map(c => ({
         ))}
       </ol>
     </div>
+  </section>
+
+  <section id='volume-overview' class='page-section'>
+    <h2>按卷浏览：每一卷收了几条 <span class='zh'>Browse by volume: how many entries per volume</span></h2>
+    <p class='section-intro'>This shanhaijing bestiary is organized by the volume of the <em>Classic of Mountains and Seas</em> (山海经) where each passage is quoted. The {totalEntries} entries below are the full shanhaijing creatures list in this catalogue, grouped by volume so you can see at a glance how many beings each section contributes. It is a practical Shanhaijing beasts list for readers who want to read the classic’s geography as well as its monsters.</p>
+    <ul class='volume-stats'>
+      {volumeGroups.map(v => (
+        <li data-volume={v.label}>
+          <a href={`#${volumeAnchor(v.label)}`}>
+            <span class='volume-stat-name'>{v.label}</span>
+            <span class='volume-stat-count'>{v.items.length}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section id='volume-table' class='page-section'>
+    <h2>各卷条目表：名称、拼音、一句话外貌与含义 <span class='zh'>Volume-grouped table: name, pinyin, one-line appearance and meaning</span></h2>
+    <p class='section-intro'>Every row links straight to the creature’s entry page. The table covers all {totalEntries} entries, including the previously hard-to-find jiutian-xuannu, lei-gong and long-wang, and gives the name, pinyin, volume location and a one-line summary of appearance and meaning.</p>
+    <h3>卷次分组表：每条一句话外貌与含义</h3>
+    {volumeGroups.map(v => (
+      <div class='volume-group' id={volumeAnchor(v.label)} data-volume-group={v.label}>
+        <h4>{v.label} <span class='volume-stat-count'>{v.items.length}</span></h4>
+        <div class='table-wrap'>
+          <table class='volume-table'>
+            <thead>
+              <tr>
+                <th>Name / 名称</th>
+                <th>Pinyin / 拼音</th>
+                <th>Volume / 卷次与出处</th>
+                <th>One-line appearance &amp; meaning / 一句话外貌与含义</th>
+              </tr>
+            </thead>
+            <tbody>
+              {v.items.map(c => (
+                <tr data-volume-entry={c.data.id} data-volume={v.label}>
+                  <td>
+                    <a href={`/creatures/${c.data.id}/`}>
+                      <strong>{c.data.name.en}</strong>
+                      <span class='zh'> {c.data.name.zh_cn}</span>
+                    </a>
+                  </td>
+                  <td><em>{c.data.name.pinyin}</em></td>
+                  <td>
+                    <span class='volume-label'>{v.label}</span>
+                    <br />
+                    <small>{c.data.source.chapter_zh}</small>
+                  </td>
+                  <td>{oneLine(c.data.content_summary)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    ))}
+  </section>
+
+  <section id='volume-citations' class='page-section'>
+    <h2>表里的出处：卷名与原文位置怎么查 <span class='zh'>How to read the volume and source citation in the table</span></h2>
+    <p>The third column gives two things: the broad volume group used for browsing, and the exact <code>chapter_zh</code> citation printed on the entry page. On an individual creature page, the same citation appears under <strong>Source Text 原文出处</strong> with the original Chinese passage and a line-by-line English translation. Use the volume link in the table to jump between sections, or open the entry to read the full classical quotation and its notes.</p>
+    <p>Where a creature is known from a text outside the <em>Classic of Mountains and Seas</em> — for example the <em>Zuo Zhuan</em>, <em>Book of Rites</em>, or <em>Zhuangzi</em> — the table files it under <strong>其他早期文献</strong> and keeps the actual chapter citation visible rather than pretending it belongs to a Shanhaijing volume. For the site’s citation policy, see <a href='/about/'>About &amp; Sources</a>.</p>
+  </section>
+
+  <section id='direct-entry-links' class='page-section'>
+    <h2>每行直连条目页（含 jiutian-xuannu、lei-gong、long-wang） <span class='zh'>Every row links to an entry page</span></h2>
+    <p>Each table row points directly to its creature page, where the original text, English translation, historical illustration and D&amp;D 5E data block (where supplied) live together. The entries that were previously easy to miss are linked here as well:</p>
+    <ul class='direct-entry-links'>
+      <li><a href='/creatures/jiufeng/'>jiufeng 九凤</a></li>
+      <li><a href='/creatures/jiutian-xuannu/'>jiutian-xuannu 九天玄女</a></li>
+      <li><a href='/creatures/lei-gong/'>lei-gong 雷公</a></li>
+      <li><a href='/creatures/long-wang/'>long-wang 龙王</a></li>
+    </ul>
+  </section>
+
+  <section id='search-usage' class='page-section'>
+    <h2>检索器的位置与按名称/拼音/分类的用法 <span class='zh'>Where the finder sits and how to search by name, pinyin, category or volume</span></h2>
+    <p>The in-page finder sits at the top of this page under “What This Catalogue Is”, and it is the fastest way to jump from the table to a creature entry. Type an English name, Chinese characters, a pinyin spelling with or without tone marks, or an alternate name; narrow by category (神兽、凶兽、祥兽、神、异人) or by volume; then open the matching entry page. The same search index powers the <a href='/creatures/'>72-entry catalogue</a> and the pinyin index below.</p>
+    <p>For chinese mythology creatures searches, try a plain romanisation such as <em>bai hu</em> or <em>jiu feng</em>, a Chinese name such as 九尾狐, or a category such as <strong>Deity 神</strong>. The volume selector jumps to the same volume groups used in the table above.</p>
+  </section>
+
+  <section id='category-comparison' class='page-section'>
+    <h2>按类别对照：四灵、四凶与各类计数 <span class='zh'>Compare by category: Four Symbols, Four Perils and category counts</span></h2>
+    <p>The catalogue’s taxonomy counts are derived from the collection, not typed into the copy. The current breakdown is:</p>
+    <ul class='grouped-links'>
+      {categoryStats.map(s => (
+        <li><a href={`#${s.cat}`}>{s.label}</a> · <strong>{s.count}</strong></li>
+      ))}
+    </ul>
+    <h3>四灵、四凶等成组条目的入口</h3>
+    <p>Grouped entrypoints gather the matched sets without replacing the individual entries:</p>
+    <ul class='grouped-links'>
+      <li><a href='/four-symbols/'>Four Symbols 四象</a> · <strong>{fourSymbolsCount}</strong> entries in this catalogue</li>
+      <li><a href='/four-perils/'>Four Perils 四凶</a> · <strong>{fourPerilsCount}</strong> entries in this catalogue</li>
+      <li><a href='/four-divine/'>Four Divine 四灵</a> · <strong>{fourDivineCount}</strong> entries in this catalogue</li>
+    </ul>
+  </section>
+
+  <section id='scope-summary' class='page-section'>
+    <h2>收录与不收录范围的简短说明 <span class='zh'>A short note on what is included and what is not</span></h2>
+    <p>Included: named gods, omen beasts, fierce beasts, strange peoples and hybrid beings with a locatable early passage that can be quoted and translated. The 72-entry catalogue also keeps a small number of figures whose fullest sources are later than the <em>Classic of Mountains and Seas</em> — such as <a href='/creatures/long-wang/'>Long Wang 龙王</a> from <em>Journey to the West</em> and <a href='/creatures/xuanming/'>Xuanming 玄冥</a> from the <em>Zuo Zhuan</em> — but their entries say so plainly.</p>
+  </section>
+
+  <section id='not-included' class='page-section'>
+    <h2>未收录的是哪些：只出于后世类书的区别 <span class='zh'>What is not included: names attested only in later leishu</span></h2>
+    <p>Not included as separate entries: names that appear only in later encyclopedias (类书), local legend or modern fiction without an earlier quotable passage, as well as the many unnamed “strange beast” formulas that give no usable name. This is the difference between a curated shanhaijing bestiary and a full register of every later leishu citation. If a being is present here but its main source is later, the entry marks that layer rather than blending it into the classic.</p>
+    <p>That distinction matters for the 山海经异兽 label: the catalogue is built from readable, linkable entries, not from every name that later compilers attached to the classic. The existing <a href='#overview'>scope list</a> above states the same rule in short form.</p>
+  </section>
+
+  <section id='entry-handoff' class='page-section'>
+    <h2>从表进条目：原文、英译、图与 D&D 5E 数据块 <span class='zh'>From the table into an entry</span></h2>
+    <p>Every row in the volume table opens a full entry. Inside, you get the source text with line-by-line English translation, the creature’s appearance and symbolism, historical illustration notes, related links, and — where supplied — a D&amp;D 5E stat block. For a quick example of the handoff, open <a href='/creatures/dijiang/'>dijiang 帝江</a> or the <a href='#volume-table'>volume table</a> above.</p>
+  </section>
+
+  <section id='continue-volume' class='page-section'>
+    <h2>继续：星图、故事与取名工具 <span class='zh'>Continue: constellation, stories and name generator</span></h2>
+    <p>When a table row has given you a name, follow it outward: the <a href='/constellation/'>constellation map</a> shows relationships, <a href='/stories/'>stories</a> put the creature into narrative, and the <a href='/name-generator/'>name generator</a> turns the same vocabulary into usable names.</p>
+  </section>
+
+  <section id='continue-reading' class='page-section'>
+    <h2>继续阅读：星图、文章与名字生成器 <span class='zh'>Further reading: constellation, articles and name generator</span></h2>
+    <p>For further reading beyond the catalogue, start with the <a href='/constellation/'>constellation map</a>, browse the <a href='/articles/'>articles index</a>, or try the <a href='/name-generator/'>name generator</a>. One article connects the classic’s beast-names to modern aerospace storytelling: <a href='/articles/nantianmen-project/'>nantianmen project</a>.</p>
   </section>
 
   <section id="entry-anatomy" class="page-section">
@@ -429,12 +651,15 @@ const finderData = JSON.stringify(creatures.map(c => ({
         var entries = JSON.parse(dataElement.textContent || '[]');
         var queryInput = document.getElementById('finder-query');
         var categoryInput = document.getElementById('finder-category');
+        var volumeInput = document.getElementById('finder-volume');
 
         function searchScore(entry, query) {
-          var name = entry.name.toLowerCase();
-          if (name === query) return 8;
-          if (name.indexOf(query) === 0) return 6;
-          if (name.indexOf(query) !== -1) return 4;
+          var names = [entry.name, entry.zh, entry.pinyin, entry.pinyinPlain]
+            .concat(entry.altNames || [])
+            .map(function (value) { return String(value || '').toLowerCase(); });
+          if (names.some(function (value) { return value === query; })) return 8;
+          if (names.some(function (value) { return value.indexOf(query) === 0; })) return 6;
+          if (names.some(function (value) { return value.indexOf(query) !== -1; })) return 4;
           return 1;
         }
 
@@ -450,12 +675,13 @@ const finderData = JSON.stringify(creatures.map(c => ({
           event.preventDefault();
           var query = queryInput.value.trim().toLowerCase();
           var category = categoryInput.value;
+          var volume = volumeInput ? volumeInput.value : '';
           result.replaceChildren();
           hideUpgrade();
 
-          if (!query && !category) {
+          if (!query && !category && !volume) {
             var prompt = document.createElement('p');
-            prompt.textContent = 'Enter a name or choose a category to find a creature.';
+            prompt.textContent = 'Enter a name or choose a category or volume to find a creature.';
             result.appendChild(prompt);
             result.hidden = false;
             return;
@@ -463,6 +689,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
 
           var matches = entries.filter(function (entry) {
             if (category && entry.category !== category) return false;
+            if (volume && entry.volume !== volume) return false;
             if (!query) return true;
             var searchable = [entry.name, entry.zh, entry.pinyin, entry.pinyinPlain]
               .concat(entry.altNames || [])
@@ -489,7 +716,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
           result.appendChild(heading);
           var list = document.createElement('ul');
           list.className = 'finder-match-list';
-          matches.slice(0, 3).forEach(function (entry) {
+          matches.slice(0, 24).forEach(function (entry) {
             var item = document.createElement('li');
             var link = document.createElement('a');
             link.href = '/creatures/' + encodeURIComponent(entry.id) + '/';
@@ -555,7 +782,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
 
   .finder {
     display: grid;
-    grid-template-columns: minmax(12rem, 1fr) minmax(11rem, 0.65fr) auto;
+    grid-template-columns: minmax(12rem, 1fr) minmax(9rem, 0.55fr) minmax(9rem, 0.55fr) auto;
     gap: 0.8rem;
     align-items: end;
     margin: 1.4rem 0 1rem;
@@ -806,6 +1033,77 @@ const finderData = JSON.stringify(creatures.map(c => ({
   .explore-card:hover { border-color: var(--gold); color: var(--ink); }
   .explore-card strong { color: var(--vermillion); font-family: 'Cinzel', Georgia, serif; }
   .explore-card > span { color: #555; font-size: 0.86rem; }
+
+  .volume-stats {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: 0.6rem;
+    margin: 1.2rem 0 0;
+    padding: 0;
+  }
+  .volume-stats a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #e0d9c8;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    background: #fff;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.86rem;
+  }
+  .volume-stats a:hover { border-color: var(--gold); color: var(--vermillion); }
+  .volume-stat-count {
+    color: var(--gold);
+    font-family: 'Cinzel', Georgia, serif;
+    font-weight: 700;
+  }
+  .volume-group { margin: 1.6rem 0 0; }
+  .volume-group h4 {
+    margin: 0 0 0.5rem;
+    padding-left: 0.7rem;
+    border-left: 4px solid var(--gold);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 1rem;
+  }
+  .table-wrap { overflow-x: auto; }
+  .volume-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+    background: #fff;
+  }
+  .volume-table th {
+    text-align: left;
+    padding: 0.5rem 0.6rem;
+    background: #f5f1e8;
+    border-bottom: 2px solid var(--gold);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+  .volume-table td {
+    padding: 0.5rem 0.6rem;
+    border-bottom: 1px solid #e0d9c8;
+    vertical-align: top;
+    line-height: 1.45;
+  }
+  .volume-table tr:last-child td { border-bottom: none; }
+  .volume-table a { color: var(--ink); text-decoration: none; }
+  .volume-table a:hover { color: var(--vermillion); }
+  .volume-label { color: var(--gold); font-family: 'Cinzel', Georgia, serif; font-size: 0.76rem; }
+  .direct-entry-links, .grouped-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin: 0.9rem 0 0;
+    padding-left: 1.2rem;
+  }
+  .direct-entry-links li, .grouped-links li { margin: 0.15rem 0; }
 
   details { border-bottom: 1px solid #e0d9c8; padding: 0.65rem 0; }
   summary { color: var(--ink); cursor: pointer; font-weight: 600; }
