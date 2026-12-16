@@ -1,0 +1,15 @@
+# Cloudflare configuration for the chinesebestiary site (Pages project + Worker).
+# The Worker binds the events D1 database as DB; the placeholder id is resolved
+# by the deploy agent to the real database named chinesebestiary-events in the
+# owner's account (found first, otherwise created). Never replace it with an
+# invented id and never remove this binding.
+name = "chinesebestiary"
+compatibility_date = "2025-01-01"
+
+# D1 migrations live beside the additive shipsite_events migration.
+migrations_dir = "migrations"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "chinesebestiary-events"
+database_id = "00000000-0000-0000-0000-000000000000"

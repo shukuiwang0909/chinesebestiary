@@ -24,6 +24,18 @@
   </div>
 </section>
 
+<script>
+  import { trackEvent } from '../scripts/events';
+
+  document.querySelectorAll('form.subscribe-form').forEach((form) => {
+    if (form.getAttribute('data-events-bound') === 'true') return;
+    form.setAttribute('data-events-bound', 'true');
+    form.addEventListener('submit', () => {
+      trackEvent('subscribe');
+    });
+  });
+</script>
+
 <style>
   .subscribe-band {
     background:
