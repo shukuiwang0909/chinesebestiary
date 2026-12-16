@@ -47,6 +47,10 @@ const creatures = defineCollection({
     // Opt-in: entries flagged freeform render their markdown body first and skip
     // the shared 原文/概述/外貌/能力/象征/文化影响 blocks. Unflagged entries are unchanged.
     freeform: z.boolean().default(false),
+    // Opt-in: when true, render the entry's markdown body as the single ordered
+    // section set and suppress the shared template blocks. Absent/false keeps
+    // the legacy rendering unchanged.
+    bodySections: z.boolean().default(false),
     // === 媒体 Media ===
     media: z.object({
       historical_illustration: z.string().optional(),
