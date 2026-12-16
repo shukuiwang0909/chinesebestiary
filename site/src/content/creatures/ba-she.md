@@ -13,6 +13,7 @@ taxonomy:
   four_perils: false
   four_divine: false
   element: water
+freeform: true
 source:
   chapter_zh: 山海经 · 海内南经 / 海内经
   chapter_en: "Classic of Mountains and Seas, Seas Within the Southern Quarter · Seas Within"
@@ -50,7 +51,9 @@ seo:
   related_entries: ["hou-yi", "xiangliu", "tian-wu", "gonggong"]
 ---
 
-## 巴蛇是什么：读音与三种拼写
+## 巴蛇是什么：页首一句英文答案（含 ba snake 别名）
+
+**Ba She (巴蛇, bā shé), also called the ba snake, is the four-coloured serpent of the *Classic of Mountains and Seas* that swallows elephants whole and takes three years to digest them, leaving medicinal bones.**
 
 Ba She (巴蛇) is pronounced **bā shé** — a level first tone on 巴, a rising second tone on 蛇, the same 蛇 as in 蛇年, the Year of the Snake. The name is written three ways in English circulation, and all three point at the same creature:
 
@@ -60,32 +63,27 @@ Ba She (巴蛇) is pronounced **bā shé** — a level first tone on 巴, a risi
 
 English retellings also call it the **ba snake** or the **ba serpent**, and both are fair descriptions: the classical text gives it no legs, no wings and no human face. A fourth name, **Xiu She (修蛇, "Long Serpent")**, appears in the *Huainanzi* for the same being; Chinese scholarship has treated 修蛇 and 巴蛇 as one creature since at least the Qing commentators. 巴 is the old name of the region around modern Chongqing and the eastern Sichuan basin, so the name can be read plainly as "the serpent of Ba" — the great snake of the southern marches. For the full pronunciation and name data, see the entry header above.
 
-## 原文出处：《海内南经》与英译
+## 原文与逐句英译：山海经·海内南经
 
 The Ba She's primary record is a single short passage in the *Classic of Mountains and Seas*, in the chapter *Seas Within the Southern Quarter* (山海经·海内南经). Almost everything later tradition says about the creature is an elaboration of these twenty-eight characters:
 
-> 巴蛇食象，三岁而出其骨；君子服之，无心腹之疾。其为蛇青、黄、赤、黑。一曰黑蛇青首，在犀牛西。
+> 巴蛇食象，三岁而出其骨；
+> 君子服之，无心腹之疾。
+> 其为蛇青、黄、赤、黑。
+> 一曰黑蛇青首，在犀牛西。
 
-Our working translation:
+Line by line:
 
-> "The Ba She swallows elephants, and after three years expels the bones; if a gentleman consumes them, he will have no ailment of the heart or belly. As a snake it is blue, yellow, red and black. One account says: a black snake with a blue head, west of the rhinoceroses."
+- **巴蛇食象，三岁而出其骨；** — "The Ba She swallows elephants, and after three years expels their bones;"
+- **君子服之，无心腹之疾。** — "if a gentleman consumes them, he will have no ailment of the heart or belly."
+- **其为蛇青、黄、赤、黑。** — "As a snake it is blue, yellow, red and black."
+- **一曰黑蛇青首，在犀牛西。** — "One account says: a black snake with a blue head, west of the rhinoceroses."
 
-The passage does four things in one breath. It names the creature; it records its prey and its digestion time; it turns the leftovers into medicine; and it gives two competing colour descriptions, side by side, without choosing between them. A second, later witness is the *Huainanzi* (淮南子·本经训, c. 139 BCE), which lists the beast among the monsters Hou Yi was sent to clear from the world and closes the story: 断修蛇于洞庭 — "he severed the Long Serpent at Dongting." The *Chuci*'s *Questions to Heaven* (天问) alludes to the same image in a riddle — one snake swallowing an elephant, what does that look like? — which shows the story was already proverbial before the Han. For the full citation set, see the source block at the head of this page.
+The passage does four things in one breath. It names the creature; it records its prey and its digestion time; it turns the leftovers into medicine; and it gives two competing colour descriptions, side by side, without choosing between them. A second, later witness is the *Huainanzi* (淮南子·本经训, c. 139 BCE), which lists the beast among the monsters Hou Yi was sent to clear from the world and closes the story: 断修蛇于洞庭 — "he severed the Long Serpent at Dongting." The *Huainanzi* passage runs 羿射九日，落为沃焦……断修蛇于洞庭。 — "Yi shot down the nine suns... severed the Long Serpent at Dongting." The *Chuci*'s *Questions to Heaven* (天问) alludes to the same image in a riddle — one snake swallowing an elephant, what does that look like? — which shows the story was already proverbial before the Han. The [bestiary index](/creatures/) keeps every creature's original text and line-by-line English translation together the same way.
 
-## 外貌与能力
+Key sources: *Classic of Mountains and Seas*, *Seas Within the Southern Quarter* (山海经·海内南经) · *Huainanzi*, "Original Canon" (淮南子·本经训, c. 139 BCE) · *Chuci*, *Questions to Heaven* (天问, c. 4th century BCE). Translations are this site's own.
 
-The *Shanhaijing* gives no measurements, only consequences. A snake that swallows an elephant must, by the plain logic of the text, be longer and thicker than an elephant is tall — later Chinese illustration and modern estimates both settle in the range of thirty metres and up. The four colours — blue-green (青), yellow, red, black — are the entry's most distinctive detail, and the text does not say whether they run in bands, patch the body, or shift across the scales. The alternative reading, "a black snake with a blue head," is the more biological description, and the fact that the compilers kept both suggests they were copying from more than one source.
-
-The abilities follow directly from the description:
-
-- **Swallowing prey larger than itself in bulk** — the throat and gut must expand far beyond any ordinary serpent's, and the creature survives the process.
-- **A metabolism measured in years** — one meal of elephant sustains it for three years, which makes it sluggish, heavy and very hard to kill while digesting.
-- **A body that converts what it eats** — the bones it finally expels are not waste but medicine, effective against 心腹之疾, ailments of the heart and belly.
-- **Command of marsh and river** — it is placed in the southern wetlands near Dongting, water country where a body that size would reshape channels simply by moving through them.
-
-It has no wings, no horns, no fire and no voice in the classical record. Everything it does, it does with mass, patience and digestion.
-
-## 吞象传说：三年吐骨
+## 吞象传说与后世用法
 
 The legend that defines the Ba She is the elephant. Not a creature the size of an elephant — the elephant itself, the largest land animal known to classical Chinese civilization, which still ranged through southern China in early historical times.
 
@@ -93,36 +91,60 @@ The text's metabolism is precise: 三岁而出其骨, "after three years it expe
 
 The medicinal detail is the most characteristic inversion in the entry. The most destructive creature in its marsh produces, over three years, something that heals. The scale of the medicine matches the scale of what produced it. The image was so vivid that it hardened into the idiom **巴蛇吞象** — "the Ba She swallowing an elephant" — used for greed or ambition that tries to consume something impossibly large, the same picture the *Questions to Heaven* turns into a riddle. And the story has an ending: the *Huainanzi* records that Hou Yi severed the Long Serpent at Dongting Lake as one of the six world-threatening monsters he was sent to destroy. The verb is 断, to cut or break, not simply to kill — the serpent was large enough that it had to be dismembered.
 
-## 常见误读：它是蛇还是龙
+The *Shanhaijing* gives no measurements, only consequences. A snake that swallows an elephant must, by the plain logic of the text, be longer and thicker than an elephant is tall — later Chinese illustration and modern estimates both settle in the range of thirty metres and up. The four colours — blue-green (青), yellow, red, black — are the entry's most distinctive detail, and the text does not say whether they run in bands, patch the body, or shift across the scales; no natural snake displays such an arrangement. The alternative reading, "a black snake with a blue head," is the more biological description, and the fact that the compilers kept both suggests they were copying from more than one source. Its eyes are large enough to be visible from a significant distance. It moves through marshland and along river systems, and its passage leaves an unmistakable disturbance in the water. It has no wings, no horns, no fire and no voice in the classical record. Everything it does, it does with mass, patience and digestion.
 
-A recurring misreading calls the Ba She a dragon. It is not one, and the classical text is careful about the difference. The *Shanhaijing* calls it plainly 蛇 — a snake — and gives it a snake's equipment: scales, a head, a gut. It has no horns (角), no claws, no pearl, no beard, no power over rain, and no place in the four divine beasts or the dragon kings' bureaucracy. The confusion arises later, from two directions: Ming–Qing illustrations of the elephant-swallowing scene drew the creature with a dragon's blunt muzzle because that was the visual vocabulary available for "enormous serpent"; and the later folklore of Dongting Lake populated the lake with dragon kings, so a giant serpent already resident there was absorbed into dragon-lore by association.
+Its abilities follow directly from the description:
 
-A second misreading makes it a mere big python. That reading ignores the two details the text insists on: four colours at once, and a three-year digestion cycle that ends in usable medicine. A python swallows prey in hours and digests in days. The Ba She is a creature defined by exceeding the snake it resembles. If you want the dragon, read the 龙 entries; if you want a serpent that is only a serpent, and enormous with it, this is the page.
+- **Swallowing prey larger than itself in bulk** — the throat and gut must expand far beyond any ordinary serpent's, and the creature survives the process; it can consume an entire elephant in a single meal.
+- **A metabolism measured in years** — one meal of elephant sustains it for three years; while digesting it is sluggish, heavy and nearly indestructible.
+- **A body that converts what it eats** — the bones it finally expels are not waste but medicine, effective against 心腹之疾, ailments of the heart and belly.
+- **Command of marsh and river** — it is placed in the southern wetlands near Dongting, water country where a body that size would reshape channels simply by moving through them, clearing waterways and dominating the aquatic ecosystem.
 
-## 与相柳、九婴的分野
+The Ba She is the most extreme example of a concept that recurs throughout the *Shanhaijing*: the creature that processes the world's largest things over unimaginable timescales. Swallowing an elephant — itself the largest land animal known to classical Chinese civilization — and taking three years to digest it makes the Ba She a figure for patience, scale, and the transformation of enormous things into useful ones. The medicinal bones are the key detail: something this vast and dangerous, if you survive its territory, produces medicine. In Chinese mythology, the most dangerous creatures often produce the most valuable medicine.
+
+Later usage and references:
+
+- **《山海经·海内南经》** (c. 4th–2nd century BCE) — primary source: the four-colour description, the elephant-swallowing, the three-year digestion and the medicinal bones; also places the creature west of the rhinoceroses in the southern marshes.
+- **《淮南子·本经训》** (c. 139 BCE) — records Hou Yi's destruction of the 修蛇 (Long Serpent) at Dongting Lake as one of his six world-clearing monster-kills; the identification of 修蛇 with 巴蛇 is standard in Chinese scholarship.
+- **巴蛇吞象** (ongoing) — the classical idiom for extreme greed or unrealistic ambition, attempting to consume something impossibly large; the *Chuci*'s *Tian Wen* asks rhetorically: "One snake swallows an elephant — what does that look like?"
+- **《古今图书集成》** (1725) — the *Gujin Tushu Jicheng* (Imperial Encyclopaedia) carries the historical illustration "The Ba Snake devouring an elephant (巴蛇圖)"; the image is reproduced on this page in the public-domain plate above.
+
+## 与相柳及其他蛇形神兽的分辨
 
 The *Shanhaijing* has several great serpentine monsters, and they are routinely blended together in retellings. They are not the same being, and their records differ in ways that matter.
 
-- **巴蛇 Ba She** — one head, one body, four colours, no poison, no flood. Its defining act is swallowing an elephant and taking three years to digest it. It is a monster of appetite and scale, killed by Hou Yi at Dongting in a single severing.
-- **相柳 Xiangliu** — nine heads, the minister of the flood god Gonggong, who ate from nine mountains and left swamps and streams wherever he stepped. His blood was so foul that the ground stayed toxic after death, and Yu had to excavate the site three times before it would hold. Xiangliu is a monster of poison and environmental ruin, not of appetite.
+- **巴蛇 Ba She (this page)** — one head, one body, four colours, no poison, no flood. Its defining act is swallowing an elephant and taking three years to digest it. It is a monster of appetite and scale, killed by Hou Yi at Dongting in a single severing.
+- **[相柳 Xiangliu](/creatures/xiangliu/)** — nine heads, the minister of the flood god Gonggong, who ate from nine mountains and left swamps and streams wherever he stepped. His blood was so foul that the ground stayed toxic after death, and Yu had to excavate the site three times before it would hold. Xiangliu is a monster of poison and environmental ruin, not of appetite.
 - **九婴 Jiuying** — also nine heads, a fire-and-water monster of the wild wastes, whose nine heads spoke and cried like an infant; Hou Yi shot it as well. Its register is elemental and vocal, and it belongs to the same heroic kill-list as the Ba She without sharing a single descriptive trait with it.
 
-That kill-list is the only real connection: Hou Yi, or in Xiangliu's case Yu, clearing the world of the monsters that made it uninhabitable. The nine-headed serpents are problems of corruption and multiplicity; the Ba She is a problem of size and hunger. The site's own matchup page argues the contrast directly — see the Ba She vs Xiangliu battle linked below, where nine heads of corrosive poison are weighed against three years of digestion and the verdict does not go to the elephant-eater.
+That kill-list is the only real connection: Hou Yi, or in Xiangliu's case Yu, clearing the world of the monsters that made it uninhabitable. The nine-headed serpents are problems of corruption and multiplicity; the Ba She is a problem of size and hunger. The site's own matchup page argues the contrast directly — see [Ba She vs Xiangliu](/versus/ba-she-vs-xiangliu/), where nine heads of corrosive poison are weighed against three years of digestion and the verdict does not go to the elephant-eater.
 
-## 在图鉴里的位置：凶兽与四凶
+For a different kind of beast — a white, talking catalogue of demons rather than a giant serpent — see [Bai Ze (白泽)](/creatures/bai-ze/), whose entry explains why it belongs to the lost *Xuanyuan Benji* rather than the *Shanhaijing*.
 
 In this catalogue the Ba She is filed as a **fierce beast (凶兽)** — a being defined by what it does to the world and to people, not by auspicious omen or divine rank. Its taxonomy record is explicit on the point: `category: fierce_beast`, `four_perils: false`, `four_divine: false`, element water. The Ba She is a monster of the heroic kill-list, but it is **not one of the 四凶**, the Four Perils (Taotie, Taowu, Qiongqi, Hun Dun), which are a fixed set of four named troublemakers recorded in the *Zuo Zhuan* and later canonized by their pairing with the four divine beasts. The Ba She belongs to the wider class without belonging to that closed list, and its presence in Hou Yi's six is a separate tradition from the Four Perils' four.
 
 So it sits in the catalogue's 凶兽 band, beside Xiangliu and the other world-threatening creatures, but outside the 四凶 subset that the site tracks with its own flag. Both slices of the catalogue are one click away: [browse the 凶兽 entries](/creatures/?category=凶兽) to see the whole fierce-beast band, or [browse only the 四凶](/creatures/?category=四凶) to see the four the classical canon actually names — and to confirm that Ba She is not among them.
 
-## 接着看：相关神兽与对决
+## 常见问题
 
-The Ba She is best read against the creatures it is confused with and the hero who killed it. **Hou Yi (后羿)** is the archer who severed the Long Serpent at Dongting, and his entry collects the rest of the six monsters he cleared. **Xiangliu (相柳)** is the nine-headed poisoner whose record is contrasted with the Ba She's above. **Tian Wu (天吴)** and **Gonggong (共工)** belong to the same southern water country and the same flood-troubled mythic landscape.
+**Is the Ba She a dragon?** No. A recurring misreading calls the Ba She a dragon, but the classical text is careful about the difference. The *Shanhaijing* calls it plainly 蛇 — a snake — and gives it a snake's equipment: scales, a head, a gut. It has no horns (角), no claws, no pearl, no beard, no power over rain, and no place in the four divine beasts or the dragon kings' bureaucracy. The confusion arises later, from two directions: Ming–Qing illustrations of the elephant-swallowing scene drew the creature with a dragon's blunt muzzle because that was the visual vocabulary available for "enormous serpent"; and the later folklore of Dongting Lake populated the lake with dragon kings, so a giant serpent already resident there was absorbed into dragon-lore by association.
 
-For the direct comparison, the site's **神兽对决** tool puts the Ba She into an argued, original-text matchup: read [Ba She vs Xiangliu](/versus/ba-she-vs-xiangliu/) in full, or open the [full battle index](/versus/) to see every matchup on the site and judge the verdicts yourself.
+**Is it just a big python?** No. That reading ignores the two details the text insists on: four colours at once, and a three-year digestion cycle that ends in usable medicine. A python swallows prey in hours and digests in days. The Ba She is a creature defined by exceeding the snake it resembles. If you want the dragon, read the 龙 entries; if you want a serpent that is only a serpent, and enormous with it, this is the page.
 
-**Read next:** [Hou Yi (后羿)](/creatures/hou-yi/) · [Xiangliu (相柳)](/creatures/xiangliu/) · [Tian Wu (天吴)](/creatures/tian-wu/) · [Gonggong (共工)](/creatures/gonggong/)
+**Is the Ba She one of the Four Perils?** No. It is a fierce beast (凶兽) of the heroic kill-list, but not one of the 四凶; see the taxonomy discussion above and [browse the 四凶](/creatures/?category=四凶) to compare.
 
----
+**Where did it live, and who killed it?** It belongs to the southern marshes and the Dongting Lake region; the *Huainanzi* says Hou Yi severed the Long Serpent (修蛇) at Dongting as one of six world-threatening monsters.
 
-*Sources: Classic of Mountains and Seas, Seas Within the Southern Quarter (山海经·海内南经) · Huainanzi, "Original Canon" (淮南子·本经训, c. 139 BCE) · Chuci, Questions to Heaven (天问, c. 4th century BCE). Translations are this site's own.*
+**What does it eat, and how long does digestion take?** An elephant, and three years — 巴蛇食象，三岁而出其骨。 The bones left after those three years are the medicine described in the same passage.
+
+**Is it "ba she" or "ba snake"?** Both. The pinyin name is **ba she** (bā shé, 巴蛇), and the common English alias is **ba snake**; older Wade-Giles writes **pa-she**, and the closed form **bashe** also appears. All point to the same creature.
+
+## 回到图鉴与取名工具
+
+Everything on this page is part of the site's own bestiary: use the [creature index / 神兽图鉴](/creatures/) to search by name, pinyin, category or volume, and open full entries such as [Xiangliu (相柳)](/creatures/xiangliu/) and [Bai Ze (白泽)](/creatures/bai-ze/). The bestiary index carries each entry's original text, line-by-line English translation, image and 5E data block.
+
+For the next step:
+
+- Compare the serpent on the [creature battle index](/versus/) or read [Ba She vs Xiangliu](/versus/ba-she-vs-xiangliu/) in full.
+- Continue to [Hou Yi (后羿)](/creatures/hou-yi/), [Tian Wu (天吴)](/creatures/tian-wu/) and [Gonggong (共工)](/creatures/gonggong/).
+- Generate a name with the site's [Chinese name generator](/name-generator/) — useful if you need a creature name, pinyin or category for a story or character.
