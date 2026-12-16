@@ -1,13 +1,34 @@
+import { siteConfig, type AnalyticsTags } from '../config/site';
+
 const ENDPOINT = '/api/_site/events';
-const SID_KEY = 'shipsite_sid';
 
 type EventProps = Record<string, string | number | boolean | null | undefined>;
+type CleanEventProps = Record<string, string | number | boolean>;
+
+interface EventPayload {
+  id: string;
+  name: string;
+  path: string;
+  props: CleanEventProps;
+  occurred_at: string;
+  sid: string;
+}
+
+type PlausibleFunction = (
+  eventName: string,
+  options?: { props?: CleanEventProps },
+) => void;
 
 type MeasurementWindow = Window & {
   __shipsitePageViewReported?: boolean;
+  __shipsiteEventsBound?: boolean;
+  __shipsiteEvents?: Array<{ name: string; path: string; at: string }>;
+  gtag?: (...args: unknown[]) => void;
+  plausible?: PlausibleFunction;
+  clarity?: ((...args: unknown[]) => void) & { q?: unknown[] };
 };
 
-let memorySid = '';
+let activeAnalyticsTags: AnalyticsTags = siteConfig.analyticsTags;
 
 function randomHex(length: number): string {
   const bytes = new Uint8Array(Math.ceil(length / 2));
@@ -28,29 +49,18 @@ function randomHex(length: number): string {
   return hex.slice(0, length);
 }
 
-function getSid(): string {
-  if (typeof window === 'undefined') {
-    if (!memorySid) memorySid = randomHex(16);
-    return memorySid;
-  }
-
-  try {
-    const storage = window.sessionStorage;
-    const existing = storage.getItem(SID_KEY);
-
-    if (existing && /^[0-9a-f]{16}$/.test(existing)) {
-      memorySid = existing;
-      return existing;
+function sanitizeProps(props: EventProps): CleanEventProps {
+  const clean: CleanEventProps = {};
+  for (const [key, value] of Object.entries(props || {})) {
+    if (typeof value === 'string') {
+      clean[key] = value.slice(0, 200);
+    } else if (typeof value === 'number' && Number.isFinite(value)) {
+      clean[key] = value;
+    } else if (typeof value === 'boolean') {
+      clean[key] = value;
     }
-
-    const sid = randomHex(16);
-    memorySid = sid;
-    storage.setItem(SID_KEY, sid);
-    return sid;
-  } catch {
-    if (!memorySid) memorySid = randomHex(16);
-    return memorySid;
   }
+  return clean;
 }
 
 function getPageViewProps(): EventProps {
@@ -83,8 +93,15 @@ function getPageViewProps(): EventProps {
       props.entrance = true;
       if (isExternalReferrer) props.referrer = referrerHost;
 
-      const utmSource = new URLSearchParams(window.location.search).get('utm_source');
-      if (utmSource) props.utm_source = utmSource;
+      const params = new URLSearchParams(window.location.search);
+      const utmSource = params.get('utm_source');
+      const utmMedium = params.get('utm_medium');
+      const utmCampaign = params.get('utm_campaign');
+      const utmContent = params.get('utm_content');
+      if (utmSource && utmSource.length <= 100) props.utm_source = utmSource;
+      if (utmMedium && utmMedium.length <= 100) props.utm_medium = utmMedium;
+      if (utmCampaign && utmCampaign.length <= 100) props.utm_campaign = utmCampaign;
+      if (utmContent && utmContent.length <= 100) props.utm_content = utmContent;
     }
   } catch {
     // Measurement must never interrupt the page.
@@ -93,20 +110,30 @@ function getPageViewProps(): EventProps {
   return props;
 }
 
-export function trackEvent(name: string, props: EventProps = {}): void {
+function sendToPlatforms(name: string, props: CleanEventProps): void {
+  if (!import.meta.env.PROD) return;
+  if (typeof window === 'undefined') return;
+
+  const w = window as MeasurementWindow;
+
+  if (activeAnalyticsTags.ga4 && typeof w.gtag === 'function') {
+    w.gtag('event', name, props);
+  }
+
+  if (activeAnalyticsTags.plausible?.domain && typeof w.plausible === 'function') {
+    w.plausible(name, { props });
+  }
+
+  if (typeof w.clarity === 'function') {
+    w.clarity('event', name);
+    w.clarity('set', 'funnel_step', name);
+  }
+}
+
+function postEvent(payload: EventPayload): void {
+  const body = JSON.stringify(payload);
+
   try {
-    if (typeof window === 'undefined' || typeof document === 'undefined') return;
-
-    const payload = {
-      id: `evt_${randomHex(16)}`,
-      name,
-      path: window.location.pathname,
-      props: props ?? {},
-      occurred_at: new Date().toISOString(),
-      sid: getSid(),
-    };
-    const body = JSON.stringify(payload);
-
     if (typeof navigator !== 'undefined' && typeof navigator.sendBeacon === 'function') {
       const queued = navigator.sendBeacon(
         ENDPOINT,
@@ -114,27 +141,103 @@ export function trackEvent(name: string, props: EventProps = {}): void {
       );
       if (queued) return;
     }
+  } catch {
+    // Fall through to fetch.
+  }
 
-    void fetch(ENDPOINT, {
-      method: 'POST',
-      keepalive: true,
-      headers: { 'content-type': 'application/json' },
-      body,
-    }).catch(() => {});
+  void fetch(ENDPOINT, {
+    method: 'POST',
+    keepalive: true,
+    headers: { 'content-type': 'application/json' },
+    body,
+  }).catch(() => {});
+}
+
+export function trackEvent(name: string, props: EventProps = {}): void {
+  try {
+    if (typeof window === 'undefined' || typeof document === 'undefined') return;
+    if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) return;
+
+    const w = window as MeasurementWindow;
+
+    if (name === 'page_view') {
+      if (w.__shipsitePageViewReported) return;
+      w.__shipsitePageViewReported = true;
+    }
+
+    const path = w.location.pathname;
+    const at = new Date().toISOString();
+    const cleanProps = sanitizeProps(props);
+
+    const events = w.__shipsiteEvents || (w.__shipsiteEvents = []);
+    events.push({ name, path, at });
+
+    sendToPlatforms(name, cleanProps);
+
+    postEvent({
+      id: `evt_${randomHex(16)}`,
+      name,
+      path,
+      props: cleanProps,
+      occurred_at: at,
+      sid: '',
+    });
   } catch {
     // Measurement must never interrupt the page.
   }
 }
 
-export function initEvents(): void {
+function bindInteractionEvents(): void {
+  const w = window as MeasurementWindow;
+  if (w.__shipsiteEventsBound) return;
+  w.__shipsiteEventsBound = true;
+
+  document.addEventListener(
+    'click',
+    (event) => {
+      try {
+        const target = event.target;
+        if (!(target instanceof Element)) return;
+
+        const exportTarget = target.closest('a[download], [data-shipsite-export]');
+        if (exportTarget) {
+          trackEvent('export');
+          return;
+        }
+
+        const ctaTarget = target.closest('[data-shipsite-cta], [data-shipsite-checkout]');
+        if (!ctaTarget) return;
+
+        const ctaProps: EventProps = {};
+        const moment = ctaTarget.getAttribute('data-shipsite-moment');
+        const offer = ctaTarget.getAttribute('data-shipsite-offer');
+        const variant = ctaTarget.getAttribute('data-shipsite-variant');
+
+        if (moment) ctaProps.moment = moment;
+        if (offer) ctaProps.offer_id = offer;
+        if (variant) ctaProps.variant = variant;
+
+        trackEvent('cta_click', ctaProps);
+      } catch {
+        // Measurement must never interrupt the page.
+      }
+    },
+    true,
+  );
+}
+
+export function initEvents(tags: AnalyticsTags = siteConfig.analyticsTags): void {
   try {
     if (typeof window === 'undefined') return;
 
+    activeAnalyticsTags = tags;
     const measurementWindow = window as MeasurementWindow;
-    if (measurementWindow.__shipsitePageViewReported) return;
-    measurementWindow.__shipsitePageViewReported = true;
 
-    trackEvent('page_view', getPageViewProps());
+    if (!measurementWindow.__shipsitePageViewReported) {
+      trackEvent('page_view', getPageViewProps());
+    }
+
+    bindInteractionEvents();
   } catch {
     // Measurement must never interrupt the page.
   }
