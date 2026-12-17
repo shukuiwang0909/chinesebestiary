@@ -36,17 +36,85 @@ interface ScriptOptions {
   attributes?: Record<string, string>;
 }
 
-function appendScript(src: string, options: ScriptOptions = {}): void {
-  const script = document.createElement('script');
-  script.src = src;
-  if (options.async) script.async = true;
-  if (options.defer) script.defer = true;
-  if (options.attributes) {
-    for (const [name, value] of Object.entries(options.attributes)) {
-      script.setAttribute(name, value);
-    }
+const loadedVendors = new Set<string>();
+
+function hasExistingScript(src: string): boolean {
+  if (typeof document === 'undefined') return false;
+  const scripts = document.scripts ? Array.from(document.scripts) : [];
+  return scripts.some((script) => script.src === src || script.getAttribute('src') === src);
+}
+
+function privacyAllowsAnalytics(w: AnalyticsWindow): boolean {
+  const privacyWindow = w as AnalyticsWindow & {
+    __shipsitePrivacy?: { analytics?: string | boolean };
+    runtimePrivacy?: { analytics?: string | boolean };
+    __shipsiteConsent?: { analytics?: boolean } | boolean;
+    __shipsiteAnalyticsConsent?: { analytics?: boolean } | boolean;
+  };
+
+  const privacyModes = [privacyWindow.__shipsitePrivacy, privacyWindow.runtimePrivacy];
+  for (const privacy of privacyModes) {
+    if (!privacy) continue;
+    if (privacy.analytics === 'none' || privacy.analytics === false) return false;
   }
-  document.head.appendChild(script);
+
+  const consent = privacyWindow.__shipsiteConsent;
+  if (consent === false) return false;
+  if (typeof consent === 'object' && consent !== null && consent.analytics === false) return false;
+
+  const explicitConsent = privacyWindow.__shipsiteAnalyticsConsent;
+  if (explicitConsent === false) return false;
+  if (
+    typeof explicitConsent === 'object' &&
+    explicitConsent !== null &&
+    explicitConsent.analytics === false
+  ) {
+    return false;
+  }
+
+  if (typeof document !== 'undefined') {
+    const consentState = document.documentElement?.dataset?.shipsiteAnalyticsConsent;
+    if (consentState === 'denied') return false;
+  }
+
+  if (typeof navigator !== 'undefined') {
+    const navigatorWithGpc = navigator as Navigator & { globalPrivacyControl?: boolean };
+    if (navigatorWithGpc.globalPrivacyControl === true) return false;
+  }
+
+  return true;
+}
+
+function appendScript(src: string, options: ScriptOptions = {}, vendorKey = src): void {
+  if (!src) return;
+  if (loadedVendors.has(vendorKey)) return;
+  if (hasExistingScript(src)) {
+    loadedVendors.add(vendorKey);
+    return;
+  }
+
+  loadedVendors.add(vendorKey);
+
+  try {
+    const script = document.createElement('script');
+    script.src = src;
+    if (options.async) script.async = true;
+    if (options.defer) script.defer = true;
+    if (options.attributes) {
+      for (const [name, value] of Object.entries(options.attributes)) {
+        script.setAttribute(name, value);
+      }
+    }
+    script.addEventListener('error', () => {}, { once: true });
+    const parent = document.head || document.documentElement;
+    if (!parent) {
+      loadedVendors.delete(vendorKey);
+      return;
+    }
+    parent.appendChild(script);
+  } catch {
+    loadedVendors.delete(vendorKey);
+  }
 }
 
 export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.analyticsTags): void {
@@ -55,44 +123,65 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
 
   const w = window as AnalyticsWindow;
   if (w.__shipsiteAnalyticsInitialized) return;
+  if (!privacyAllowsAnalytics(w)) return;
+
+  if (!tags) {
+    w.__shipsiteAnalyticsInitialized = true;
+    return;
+  }
+
   w.__shipsiteAnalyticsInitialized = true;
 
-  if (!tags) return;
-
-  if (tags.ga4) {
+  const ga4Id = typeof tags.ga4 === 'string' ? tags.ga4.trim() : '';
+  if (ga4Id) {
     w.dataLayer = w.dataLayer || [];
-    const gtag: (...args: unknown[]) => void = function () {
-      w.dataLayer!.push(arguments);
-    };
+    const gtag: (...args: unknown[]) => void =
+      typeof w.gtag === 'function'
+        ? w.gtag
+        : function () {
+            w.dataLayer!.push(arguments);
+          };
     w.gtag = gtag;
     gtag('js', new Date());
-    gtag('config', tags.ga4, { send_page_view: false });
-    appendScript(`${GA4_SRC}${encodeURIComponent(tags.ga4)}`, { async: true });
+    gtag('config', ga4Id, { send_page_view: false });
+    appendScript(`${GA4_SRC}${encodeURIComponent(ga4Id)}`, { async: true }, 'ga4');
   }
 
-  if (tags.gtm) {
+  const gtmId = typeof tags.gtm === 'string' ? tags.gtm.trim() : '';
+  if (gtmId) {
     w.dataLayer = w.dataLayer || [];
     w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
-    appendScript(`${GTM_SRC}${encodeURIComponent(tags.gtm)}`, { async: true });
+    appendScript(`${GTM_SRC}${encodeURIComponent(gtmId)}`, { async: true }, 'gtm');
   }
 
-  if (tags.clarity) {
+  const clarityId = typeof tags.clarity === 'string' ? tags.clarity.trim() : '';
+  if (clarityId) {
     const clarity: ClarityFunction = function () {
       const queue = clarity.q || (clarity.q = []);
       queue.push(arguments);
     };
     w.clarity = w.clarity || clarity;
-    appendScript(`${CLARITY_SRC}${encodeURIComponent(tags.clarity)}`, { async: true });
+    appendScript(`${CLARITY_SRC}${encodeURIComponent(clarityId)}`, { async: true }, 'clarity');
   }
 
-  if (tags.cloudflare) {
-    appendScript(CLOUDFLARE_BEACON_SRC, {
-      defer: true,
-      attributes: { 'data-cf-beacon': JSON.stringify({ token: tags.cloudflare }) },
-    });
+  const cloudflareToken =
+    typeof tags.cloudflare === 'string' ? tags.cloudflare.trim() : '';
+  if (cloudflareToken) {
+    appendScript(
+      CLOUDFLARE_BEACON_SRC,
+      {
+        defer: true,
+        attributes: { 'data-cf-beacon': JSON.stringify({ token: cloudflareToken }) },
+      },
+      'cloudflare',
+    );
   }
 
-  if (tags.plausible?.src && tags.plausible?.domain) {
+  const plausibleSrc =
+    typeof tags.plausible?.src === 'string' ? tags.plausible.src.trim() : '';
+  const plausibleDomain =
+    typeof tags.plausible?.domain === 'string' ? tags.plausible.domain.trim() : '';
+  if (plausibleSrc && plausibleDomain) {
     if (!w.plausible) {
       const plausible: PlausibleFunction & { q?: unknown[] } = function (...args: unknown[]) {
         const queue = plausible.q || (plausible.q = []);
@@ -100,9 +189,13 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
       };
       w.plausible = plausible;
     }
-    appendScript(tags.plausible.src, {
-      defer: true,
-      attributes: { 'data-domain': tags.plausible.domain },
-    });
+    appendScript(
+      plausibleSrc,
+      {
+        defer: true,
+        attributes: { 'data-domain': plausibleDomain },
+      },
+      'plausible',
+    );
   }
 }
