@@ -7,7 +7,8 @@ export interface PlausibleAnalyticsTag {
 
 export interface AnalyticsTags {
   ga4: string;
-  cloudflare: string;
+  gtm?: string;
+  cloudflare?: string;
   plausible: PlausibleAnalyticsTag;
 }
 

@@ -5,5 +5,9 @@
   import { initAnalytics } from '../scripts/analytics';
   import { siteConfig } from '../config/site';
 
-  initAnalytics(siteConfig.analyticsTags);
+  try {
+    initAnalytics(siteConfig.analyticsTags);
+  } catch {
+    // Analytics must never block page rendering.
+  }
 </script>
