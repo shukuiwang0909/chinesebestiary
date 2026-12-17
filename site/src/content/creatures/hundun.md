@@ -134,3 +134,67 @@ The phrase combines the old English label for Chinese marvels with the creature'
 For the wider roster, start with the site's [神兽图鉴](/creatures/), grouped by Four Perils, Four Divine, and pinyin, and move from Hundun to [Taotie](/creatures/taotie/), [Qiongqi](/creatures/qiongqi/), [Taowu](/creatures/taowu/), and [Dijiang](/creatures/dijiang/) without losing the thread. In the site's beast-versus comparisons, Hundun also meets [Yanwei vs Hundun](/versus/yanwei-vs-hundun/), where two heads meet no face.
 
 If Hundun's faceless form, dance, or chaotic symbolism fits the world you are building, use its traits as a guardian-beast motif rather than a generic kaiju label, then open the site's [取名工具](/name-generator/) to create a name grounded in the same mythic setting.
+
+## What is Hundun? 一句话英文定义（可整句引用）
+
+> **Hundun (混沌) is the faceless chaos being of Chinese mythology, first described in the *Classic of Mountains and Seas* as Dijiang (帝江) — a six-legged, four-winged yellow sack without a face — and later named the central emperor of the *Zhuangzi*'s parable and counted among the Four Perils (四凶).**
+
+That sentence is the site's single-sentence definition and may be quoted as it stands. In hundun chinese mythology, the two passages below are the primary checkable sources; they also explain why English writers use both the joined spelling hundun and the spaced form hun dun.
+
+## 出处表：作品·卷次·原文·英译（山海经·西次三经 帝江 / 庄子·应帝王 浑沌）
+
+| 作品 Work | 卷次 Chapter | 原文 Original Chinese | English translation |
+| --- | --- | --- | --- |
+| 山海经 *Classic of Mountains and Seas* | 西次三经 · West, Part III（帝江 Dijiang） | 又西三百五十里，曰天山，多金玉，有青雄黄。有神焉，其状如黄囊，赤如丹火，六足四翼，浑敦无面目，是识歌舞，实为帝江也。 | “Three hundred and fifty li further west stands Mount Tian, rich in gold and jade, where green realgar is found. There is a god there shaped like a yellow sack, crimson as cinnabar fire, with six legs and four wings — faceless and unformed, yet it knows song and dance. This is indeed Dijiang.” |
+| 庄子 *Zhuangzi* | 应帝王 · Chapter 7, Responding to Emperors and Kings（浑沌 Hundun） | 南海之帝为儵，北海之帝为忽，中央之帝为浑沌。儵与忽时相与遇于浑沌之地，浑沌待之甚善。儵与忽谋报浑沌之德，曰：人皆有七窍，以视听食息，此独无有，尝试凿之。日凿一窍，七日而浑沌死。 | “The ruler of the southern sea was Shu (儵, 'Swift'), the ruler of the northern sea was Hu (忽, 'Sudden'), and the ruler of the central realm was Hundun (Chaos). Shu and Hu often met on the land of Hundun, and Hundun treated them with great generosity. The two plotted to repay that kindness, saying: 'Every person has seven openings — for sight, hearing, eating, and breath. This one alone has none. Let us try boring some.' Each day they bored one opening; on the seventh day, Hundun died.” |
+
+The original-text cells repeat the passages already quoted above on this page, so the table and the block quotations can be checked against one another.
+
+## 异体字与异写：浑敦 / 浑沌 / 混沌 / hun dun / Hun-t'un 各自出自哪里
+
+| 写法 Spelling | 出处与说明 Source and note |
+| --- | --- |
+| 浑敦 | *山海经·西次三经*: the phrase 浑敦无面目 describes Dijiang. Here 浑敦 is an adjective meaning muddled, unformed, or faceless. |
+| 浑沌 | *庄子·应帝王*: 中央之帝为浑沌, the name of the central emperor in the seven-orifices parable. |
+| 混沌 | The standard Chinese philosophical and modern word for primal chaos, used in the Pangu tradition (*Sanwu Liji* 三五历纪, 3rd century CE) and as the entry's main Chinese title. |
+| hun dun | Plain Hanyu Pinyin of hùn dùn, used in English-language prose and as the entry's `pinyin_plain` romanization. |
+| Hun-t'un | Wade-Giles romanization, the older sinological and museum-label spelling noted in the introduction above. |
+
+## 帝江与浑沌：两说的出处与原典依据，并列不裁定
+
+| 读法 Reading | 出处 Source | 原典依据 Textual basis |
+| --- | --- | --- |
+| 帝江 Dijiang | *山海经·西次三经* | 有神焉，其状如黄囊，赤如丹火，六足四翼，浑敦无面目，是识歌舞，实为帝江也。 The passage names Dijiang and uses 浑敦 as a descriptor. |
+| 浑沌 Hundun | *庄子·应帝王* | 南海之帝为儵，北海之帝为忽，中央之帝为浑沌……日凿一窍，七日而浑沌死。 The passage names Hundun as the central emperor. |
+
+Later readers, including the Ming illustrated editions discussed above, often identified the two; modern fiction sometimes separates them. This page sets the two readings side by side with their sources and does not adjudicate between them. For the fuller discussion, see [Dijiang and Hundun: one being or two?](/creatures/dijiang/).
+
+## 四凶归属的出处，与它为何被后世算入四凶
+
+The Four Perils attribution comes from the *Zuo Zhuan* (左传), Duke Wen, Year 18:
+
+> 流四凶族浑敦、穷奇、梼杌、饕餮，投诸四裔，以御魑魅。
+
+The *Zuo Zhuan* names 浑敦 first among four incorrigible clans — Hundun, Qiongqi, Taowu, and Taotie — and has the sage-king Shun exile them to the four frontiers. In the *Zuo Zhuan* the vice attached to Hundun is that he hides virtue and befriends the wicked, a failure of discernment often summarized as chaos and wilful ignorance. The *Classic of Mountains and Seas* passage itself does not mention the Four Perils; the hundun four perils identification belongs to this later reception, where the exiled clan-name was fused with the faceless Dijiang and with the Hundun of the *Zhuangzi*. The full quartet is laid out on the site's [Four Perils page](/four-perils/).
+
+## 原创对照例：把两段原文并排放，指出一处共同的「无面孔」母题，并标明这是本站的读法
+
+| 山海经·西次三经（帝江） | 庄子·应帝王（浑沌） |
+| --- | --- |
+| 有神焉，其状如黄囊，赤如丹火，六足四翼，**浑敦无面目**，是识歌舞，实为帝江也。 | 中央之帝为浑沌。……人皆有七窍，以视听食息，**此独无有**，尝试凿之。日凿一窍，七日而浑沌死。 |
+
+**本站读法（This site's own reading）：** both passages make absence the point. The *Shanhaijing* says 浑敦无面目, “muddled and without a face”; the *Zhuangzi* says 此独无有, “this one alone has none” of the seven openings. Read side by side, the shared motif is a being defined by having no face or openings at all. This comparison is the site's own reading of the two passages, not a claim stated in either classical text.
+
+## 英文资料常用引文与本站差异（不点名比较，只列可核对的原文）
+
+English-language treatments vary in how they render the key words. The checkable original wording is listed here so readers can compare translations without relying on any secondary summary:
+
+- 浑敦无面目 — the site translates “faceless and unformed”; the phrase itself is the test for whether a translation treats 浑敦 as an adjective.
+- 是识歌舞 — the site translates “yet it knows song and dance.”
+- 中央之帝为浑沌 — the site translates “the ruler of the central realm was Hundun (Chaos).”
+- 人皆有七窍，以视听食息，此独无有 — the site translates “Every person has seven openings — for sight, hearing, eating, and breath. This one alone has none.”
+- 日凿一窍，七日而浑沌死 — the site translates “Each day they bored one opening; on the seventh day, Hundun died.”
+
+## 回到图鉴总目按卷浏览，或用它取名（页面已有的取名器入口）
+
+To keep browsing by source volume, open the site's [本站图鉴总目（按卷全表逐条直连）](/creatures/#volume-table), where every entry is grouped by *Shanhaijing* volume and linked directly. You can also return to the [Four Perils](/four-perils/) roster or the [Dijiang entry](/creatures/dijiang/). If you want a name built from the same vocabulary, the page's existing [取名工具](/name-generator/) entry creates one from the bestiary's classical morphemes.
