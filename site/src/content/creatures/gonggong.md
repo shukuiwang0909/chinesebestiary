@@ -71,6 +71,8 @@ His one great scene belongs to the *Huainanzi*. Long ago, the text says, Gonggon
 
 The *Zuo Zhuan* preserves the historical memory under the myth: there was a clan of Gonggong, said to have "regulated by water," and their chiefs figure among the failed contenders of the age of Yao — violent men, one nearly chosen as sovereign, all remembered for stirring floods and ruining the realm. The Classic gives the god his monstrous household: Xiangliu, the nine-headed minister whose appetite flattened nine mountains into swamp, and whose poisoned blood, after Yu the Great cut him down, rendered three whole valleys sterile. Father of the earth god Houtu, master of the nine-headed devourer, scapegoat of the Yellow River's annual tantrums — Gonggong is water at its most ungovernable.
 
+Where Gonggong is water without restraint, the faceless [hundun (混沌)](/creatures/hundun/) is form without shape — another primordial troublemaker in the old rosters, and a useful counterpart to the flood god's ungovernable element.
+
 ## Fire and Water
 
 Later ages could not leave father and son in peace. The five-phase scheme needed water's champion to stand against fire's, and so Gonggong and Zhurong were recast as natural enemies — a duel modern retellings render with relish, though no early text stages it. The Classic says something more interesting: that water descends from fire, that the flood god fathers the earth god, that destruction and stability are one bloodline. When the pillar broke, the waters ran southeast — and where they settled, silt became farmland, and the world, tilted and drowned and imperfect, became habitable. Every flood plain is, in the old reading, Gonggong's apology.
