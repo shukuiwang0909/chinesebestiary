@@ -151,6 +151,8 @@ The **suanni dnd** treatment below condenses the frontmatter stat block into a t
 
 **貔貅（pixiu）** guards accumulated wealth and good fortune, **[白泽（baize）](/creatures/bai-ze/)** knows the names and natures of spirits and monsters, and **狴犴（bì àn）** guards prison gates and the authority of law; the suanni's distinct charge is sacred smoke, fire, and stillness.
 
+For the opposite extreme — a being with no face at all rather than a borrowed lion's face — see the faceless chaos of the Four Perils, [hundun (混沌)](/creatures/hundun/).
+
 ## 常见问题：为什么是狮子、狮子与龙的关系、日文石狮
 
 **Why is the suanni a lion if the original text calls it a pig?**
