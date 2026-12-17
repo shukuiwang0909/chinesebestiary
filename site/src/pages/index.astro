@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import CreatureCard from '../components/CreatureCard.astro';
 import SubscribeBand from '../components/SubscribeBand.astro';
+import { homepageAnswerSections, HOMEPAGE_SEARCH_HREF } from '../data/homepageAnswer';
 
 const creatures = await getCollection('creatures');
 const sorted = creatures.sort((a, b) => a.data.id.localeCompare(b.data.id));
@@ -39,6 +40,177 @@ const sorted = creatures.sort((a, b) => a.data.id.localeCompare(b.data.id));
       </div>
     </div>
   </section>
+
+  <div class="home-answer">
+    {homepageAnswerSections.map((section) => {
+      if (section.id === 'first-screen-answer') {
+        return (
+          <section id={section.id} class="answer-section answer-lead" aria-labelledby={`${section.id}-heading`}>
+            <p class="answer-eyebrow">One-line answer</p>
+            <h2 id={`${section.id}-heading`}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            {section.links && section.links.length > 0 && (
+              <div class="answer-links">
+                {section.links.map((link) => (
+                  <a class="answer-link-card" href={link.href}>
+                    <strong>{link.label}</strong>
+                    <span>{link.description}</span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </section>
+        );
+      }
+
+      if (section.id === 'scope-and-sources') {
+        return (
+          <section id={section.id} class="answer-section" aria-labelledby={`${section.id}-heading`}>
+            <p class="answer-eyebrow">Scope and sources</p>
+            <h2 id={`${section.id}-heading`}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            <h3>Shanhaijing volumes covered</h3>
+            <ul class="volume-chip-list">
+              {section.volumes.map((volume) => <li>{volume}</li>)}
+            </ul>
+            <ul class="source-note-list">
+              {section.sourceNotes.map((note) => <li>{note}</li>)}
+            </ul>
+            {section.links && section.links.length > 0 && (
+              <div class="answer-links">
+                {section.links.map((link) => (
+                  <a class="answer-link-card" href={link.href}>
+                    <strong>{link.label}</strong>
+                    <span>{link.description}</span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </section>
+        );
+      }
+
+      if (section.id === 'xingxing-example') {
+        const example = section.example;
+        return (
+          <section id={section.id} class="answer-section" aria-labelledby={`${section.id}-heading`}>
+            <p class="answer-eyebrow">Verifiable example</p>
+            <h2 id={`${section.id}-heading`}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            <div class="worked-example">
+              <div class="worked-example-header">
+                <h3>{example.nameEn} <span class="zh">{example.nameZh}</span></h3>
+                <p class="worked-example-meta"><em>{example.pinyin}</em> · {example.sourceChapterEn}</p>
+                <p class="worked-example-location">{example.sourcePassageLocation}</p>
+              </div>
+              <blockquote class="worked-example-source">
+                <p class="zh">{example.originalText}</p>
+                <p><em>{example.englishTranslation}</em></p>
+                <p><small>{example.sourceChapterZh}</small></p>
+              </blockquote>
+              <h3>How to read it</h3>
+              <ol class="worked-example-guide">
+                {example.readingGuide.map((step) => <li>{step}</li>)}
+              </ol>
+              <p class="worked-example-actions">
+                <a href={example.entryHref}>Open the xingxing entry →</a>
+                <span aria-hidden="true"> · </span>
+                <a href={example.storyHref}>Read the wine-trap story →</a>
+              </p>
+            </div>
+            {section.links && section.links.length > 0 && (
+              <div class="answer-links">
+                {section.links.map((link) => (
+                  <a class="answer-link-card" href={link.href}>
+                    <strong>{link.label}</strong>
+                    <span>{link.description}</span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </section>
+        );
+      }
+
+      if (section.id === 'differentiators') {
+        return (
+          <section id={section.id} class="answer-section" aria-labelledby={`${section.id}-heading`}>
+            <p class="answer-eyebrow">What makes it different</p>
+            <h2 id={`${section.id}-heading`}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            <div class="feature-grid">
+              {section.features.map((feature) => (
+                <div class="feature-card">
+                  <h3>
+                    {feature.href ? <a href={feature.href}>{feature.label}</a> : feature.label}
+                  </h3>
+                  <p>{feature.description}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      }
+
+      if (section.id === 'how-to-start') {
+        const startLinks = section.entries.filter(
+          (entry) => !section.categoryLinks.some((category) => category.href === entry.href),
+        );
+        return (
+          <section id={section.id} class="answer-section" aria-labelledby={`${section.id}-heading`}>
+            <p class="answer-eyebrow">How to start</p>
+            <h2 id={`${section.id}-heading`}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            <div class="search-box-callout" role="search">
+              <div>
+                <p class="search-box-callout-label">Bestiary search box</p>
+                <p class="search-box-callout-text">Search 72 creatures by name, pinyin, Chinese characters, or alternate name, then open the entry for original text, translation, and 5E stat block.</p>
+              </div>
+              <a class="search-box-callout-link" href={HOMEPAGE_SEARCH_HREF}>Open the search tool →</a>
+            </div>
+            <h3>Start links</h3>
+            <ul class="answer-link-list">
+              {startLinks.map((entry) => (
+                <li>
+                  <a href={entry.href}><strong>{entry.label}</strong></a>
+                  <span>{entry.description}</span>
+                </li>
+              ))}
+            </ul>
+            <h3>Browse by category</h3>
+            <div class="answer-links">
+              {section.categoryLinks.map((category) => (
+                <a class="answer-link-card" href={category.href}>
+                  <strong>{category.label}</strong>
+                  <span>{category.description}</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        );
+      }
+
+      if (section.id === 'faq') {
+        return (
+          <section id={section.id} class="answer-section" aria-labelledby={`${section.id}-heading`}>
+            <p class="answer-eyebrow">FAQ</p>
+            <h2 id={`${section.id}-heading`}>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            <div class="faq-list">
+              {section.faqs.map((item) => (
+                <details>
+                  <summary>{item.question}</summary>
+                  <p>{item.answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        );
+      }
+
+      return null;
+    })}
+  </div>
 
   <h2>Creatures <span class="zh">神兽</span></h2>
   <div class="grid">
@@ -154,4 +326,197 @@ const sorted = creatures.sort((a, b) => a.data.id.localeCompare(b.data.id));
   .section-card ul { margin: 0; padding-left: 1.1rem; }
   .section-card li { margin: 0.5rem 0; font-size: 0.9rem; }
   .section-card p { font-size: 0.9rem; margin: 0.5rem 0; }
+
+  /* Homepage answer sections */
+  .home-answer { margin: 0 0 2.5rem; }
+  .answer-section {
+    background: #fff;
+    border: 1px solid #e0d9c8;
+    border-top: 3px solid var(--gold);
+    border-radius: 5px;
+    padding: 1.5rem 1.75rem;
+    margin: 0 0 1.25rem;
+  }
+  .answer-lead {
+    border-top-color: var(--vermillion);
+    background: linear-gradient(180deg, #fffdf8 0%, #fff 100%);
+  }
+  .answer-eyebrow {
+    margin: 0 0 0.35rem;
+    color: var(--gold);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .answer-section h2 { margin-top: 0; }
+  .answer-section h3 { margin-top: 1.6rem; }
+  .answer-section > p { font-size: 0.95rem; }
+  .answer-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 0.8rem;
+    margin: 1.1rem 0 0;
+  }
+  .answer-link-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid #e0d9c8;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 4px 4px 0;
+    background: var(--paper);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .answer-link-card:hover { border-color: var(--gold); color: var(--ink); }
+  .answer-link-card strong {
+    color: var(--vermillion);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.88rem;
+  }
+  .answer-link-card span { color: #555; font-size: 0.82rem; line-height: 1.5; }
+  .volume-chip-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    list-style: none;
+    margin: 0.7rem 0 1rem;
+    padding: 0;
+  }
+  .volume-chip-list li {
+    padding: 0.2rem 0.55rem;
+    border: 1px solid #e0d9c8;
+    border-radius: 2rem;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Noto Serif SC", "Songti SC", serif;
+    font-size: 0.82rem;
+  }
+  .source-note-list {
+    margin: 0.4rem 0 0;
+    padding-left: 1.2rem;
+    color: #555;
+    font-size: 0.86rem;
+  }
+  .source-note-list li { margin: 0.35rem 0; }
+  .worked-example {
+    margin: 1.2rem 0 0;
+    padding: 1.2rem 1.25rem;
+    border: 1px solid #e0d9c8;
+    border-radius: 4px;
+    background: var(--paper);
+  }
+  .worked-example-header h3 {
+    margin-top: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+  .worked-example-meta, .worked-example-location {
+    margin: 0.25rem 0;
+    color: var(--mist);
+    font-size: 0.86rem;
+  }
+  .worked-example-source { margin: 1rem 0; }
+  .worked-example-source .zh { font-size: 1.05rem; }
+  .worked-example-guide {
+    padding-left: 1.3rem;
+    color: #333;
+    font-size: 0.9rem;
+  }
+  .worked-example-guide li { margin: 0.45rem 0; }
+  .worked-example-actions { margin: 1rem 0 0; font-size: 0.88rem; }
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 0.9rem;
+    margin: 1.1rem 0 0;
+  }
+  .feature-card {
+    padding: 1rem 1.1rem;
+    border: 1px solid #e0d9c8;
+    border-top: 3px solid var(--gold);
+    border-radius: 4px;
+    background: var(--paper);
+  }
+  .feature-card h3 {
+    margin-top: 0;
+    border-bottom: none;
+    padding-bottom: 0;
+    font-size: 0.95rem;
+  }
+  .feature-card p {
+    margin: 0.4rem 0 0;
+    color: #555;
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+  .search-box-callout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem 1.2rem;
+    margin: 1.1rem 0 0;
+    padding: 1rem 1.1rem;
+    border: 1px solid #e0d9c8;
+    border-top: 3px solid var(--vermillion);
+    border-radius: 4px;
+    background: #fffdf8;
+  }
+  .search-box-callout-label {
+    margin: 0 0 0.2rem;
+    color: var(--vermillion);
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .search-box-callout-text {
+    margin: 0;
+    color: #555;
+    font-size: 0.86rem;
+    line-height: 1.5;
+  }
+  .search-box-callout-link {
+    display: inline-block;
+    padding: 0.55rem 1rem;
+    border-radius: 3px;
+    background: var(--vermillion);
+    color: #fff;
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.85rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .search-box-callout-link:hover { background: #a5301f; color: #fff; }
+  .answer-link-list { margin: 0.7rem 0 0; padding-left: 1.2rem; }
+  .answer-link-list li { margin: 0.55rem 0; }
+  .answer-link-list a { text-decoration: none; }
+  .answer-link-list span {
+    display: block;
+    color: #555;
+    font-size: 0.84rem;
+    line-height: 1.5;
+    margin-top: 0.15rem;
+  }
+  .faq-list details {
+    border-bottom: 1px solid #e0d9c8;
+    padding: 0.65rem 0;
+  }
+  .faq-list details:last-child { border-bottom: none; }
+  .faq-list summary {
+    color: var(--ink);
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .faq-list details p {
+    margin: 0.6rem 0 0.2rem;
+    color: #444;
+    font-size: 0.9rem;
+  }
+  @media (max-width: 46rem) {
+    .answer-section { padding: 1.2rem 1.1rem; }
+  }
 </style>
