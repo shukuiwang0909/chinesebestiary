@@ -52,27 +52,54 @@ seo:
   related_entries: ["chi-you", "queen-mother-of-the-west", "kui", "luan-bird"]
 ---
 
-## The Strategist Descends
+Jiutian Xuannü (九天玄女), the mysterious lady of the nine heavens, is the Chinese goddess of military strategy who enters the historical record in the Han-dynasty apocryphon *longyu hetu* (《龙鱼河图》) as the heavenly envoy sent to grant the Yellow Emperor the divine tallies that subdue Chiyou, and who later appears in chapter 42 of *Water Margin* to hand Song Jiang three scrolls of the Heavenly Book.
 
-The Yellow Emperor's war against Chiyou was going badly. Chiyou commanded fogs that blinded armies, weapons of bronze, and a retinue of war-beasts; the Emperor's forces fought nine engagements without a decision. Then, in the words of the *Longyu Hetu* — a Han-dynasty apocryphon that survives in quotation — "Heaven sent the Mysterious Lady down, to grant the Yellow Emperor the divine tallies of war, and Chiyou was subdued." Later expansions of the legend fill in her curriculum: formations, signals, the eighty drums made from the hide of the [kui beast](/creatures/kui/), the tallies that commanded wind and rain.
+## The Two Source Passages, by Era Layer
 
-One honesty is required here. The *Classic of Mountains and Seas* records this same war in its *Great Wilderness: North* — and in the Classic's version, the victory goes to Yinglong the winged dragon and to Ba, the drought-demon daughter. Xuannü is not there. She enters the war cycle in the Han apocrypha, centuries later, and wins the popular version so completely that most retellings now give her the credit the Classic gives to the dragon. This entry catalogues the goddess as she is: a creature of the later tradition, standing just outside the Shanhaijing's door.
+The Yellow Emperor's war against Chiyou was going badly. Chiyou commanded fogs that blinded armies, weapons of bronze, and a retinue of war-beasts; the Emperor's forces fought nine engagements without a decision. Then, in the words of the *Longyu Hetu* — a Han-dynasty apocryphon that survives in quotation — "Heaven sent the Mysterious Lady down, to grant the Yellow Emperor the divine tallies of war, and Chiyou was subdued."
 
-## The Heavenly Books
+**Han apocryphon layer — *Longyu Hetu* (《龙鱼河图》), preserved in quotation in the *Taiping Yulan*.** The *Longyu Hetu* is a Han-dynasty apocryphon (谶纬) that survives only in quotations; the line below is quoted in the *Taiping Yulan* and is the earliest attested stratum of her legend:
 
-Her second great appearance is a novel. In chapter 42 of *Water Margin* (16th century), the outlaw Song Jiang — cornered by soldiers in a derelict temple at Huandao Village — is rescued by an apparition of the goddess, who serves him celestial wine and dates and then hands him three scrolls: the Heavenly Books. With them comes a mandate and a warning. The mandate: act on Heaven's behalf, be loyal and righteous, protect the state and its people, turn from wrong to right. The warning: the scrolls may be shown to no unworthy man, and if Song Jiang betrays the ethic, the books will burn him.
+> 天遣玄女下，授黄帝兵信神符，制伏蚩尤。
+>
+> *Heaven sent the Mysterious Lady down to grant the Yellow Emperor the divine tallies of war, and Chiyou was subdued.*
+
+Later expansions of the legend fill in her curriculum: formations, signals, the eighty drums made from the hide of the [kui beast](/creatures/kui/), the tallies that commanded wind and rain.
+
+**Ming novel layer — *Water Margin* (《水浒传》), chapter 42 (16th century).** Her second great appearance is a novel. In chapter 42 of *Water Margin* (16th century), the outlaw Song Jiang — cornered by soldiers in a derelict temple at Huandao Village — is rescued by an apparition of the goddess, who serves him celestial wine and dates and then hands him three scrolls: the Heavenly Books. With them comes a mandate and a warning. The mandate: act on Heaven's behalf, be loyal and righteous, protect the state and its people, turn from wrong to right. The warning: the scrolls may be shown to no unworthy man, and if Song Jiang betrays the ethic, the books will burn him.
+
+> 还道村受三卷天书，宋公明遇九天玄女。
+>
+> *At Huandao Village he receives the three scrolls of the Heavenly Book; Song Jiang meets the Mysterious Lady of the Nine Heavens.*
 
 It is the same job she did for the Yellow Emperor, down to the detail that the gift is a *text*. Xuannü never wins a battle herself. She decides who wins, by deciding who may read.
 
-## What Her Name Means
+## Why She Is Absent from the Shanhaijing's Yellow Emperor–Chiyou War
 
-*Xuan* (玄) is one of the oldest and least translatable words in the language: the near-black, the abstruse, the color of heaven at its deepest — the same xuan that opens the *Daodejing* ("mystery upon mystery"). *Nü* is simply "lady." The Nine Heavens are the layered vault of the sky. Her title thus names her correctly from any angle: the lady from the highest dark, whose gift is the knowledge hidden in it. Folk etymology has long tied her to the Dark Bird (玄鸟) of the Shang dynasty origin myth — "Heaven commanded the dark bird, which descended and begot Shang" — and some images give her a bird form or an avian escort. Scholars treat the identification as a later fusion; the birds, characteristically, refuse to say.
+One honesty is required here. The *Classic of Mountains and Seas* records this same war in its *Great Wilderness: North* — and in the Classic's version, the victory goes to Yinglong the winged dragon and to Ba, the drought-demon daughter. Xuannü is not there. This is a source-layer problem, not an oversight: the *Shanhaijing* is an earlier textual horizon (roughly 4th–3rd century BCE in its core layers) whose war narrative knows the dragon and the drought goddess; the goddess who grants military texts enters the cycle in the Han apocrypha, centuries later. She then wins the popular version so completely that most retellings now give her the credit the Classic gives to the dragon. This entry catalogues the goddess as she is: a creature of the later tradition, standing just outside the Shanhaijing's door.
 
-## Modern Echoes
+## One Checkable Example: Han Apocryphon vs. Ming Novel
 
-In the [Nantianmen Project](/articles/nantianmen-project/) — the aerospace science-fiction universe built by AVIC's cultural arm since 2017 — the Mysterious Lady lends her name to the fleet's frontline combat craft: the **Xuannü**, an unmanned aerospace superiority fighter. In the fiction she is exactly what the goddess always was: the asset that arrives when the battle cannot otherwise be won. The concept specs published at airshows read like a résumé of the goddess's portfolio: all-domain operation inside and outside the atmosphere, a pulse particle-accelerator cannon pod, hypersonic missiles, full-spectrum stealth, a published length of 24.6 meters with a 14.1-meter wingspan, a 52-ton maximum takeoff weight, and fourteen days of endurance. Eighty-eight of them form the air wing of the [Luan Bird](/creatures/luan-bird/) carrier. First displayed as a model at the 2018 Zhuhai Airshow, the design returned to Chinese state media in 2026 in a new round of "disclosures" — still explicitly framed as science fiction, however blurry the line. Chinese gaming media have nicknamed the craft the "Reaper of the Dark Night" (暗夜死神), a title the goddess would recognize: her own *xuan* is the dark of mystery, and her business has always been the night before a victory.
+Compare the two quotations above as a single test case. In the Han apocryphon layer, the *Longyu Hetu* gives her a single decisive action and a single object: Heaven sends her down to grant the Yellow Emperor the divine tallies of war (兵信神符), and Chiyou is subdued. In the Ming novel layer, *Water Margin* chapter 42 gives her a different object and a different relation to power: she hands Song Jiang three scrolls of the Heavenly Book, adds the mandate to act on Heaven's behalf, and warns that the books may be shown to no unworthy man and will burn a betrayer. The first is a Han apocryphon's talisman of military victory; the second is a 16th-century novel's charter of moral legitimacy — verifiable by checking the two quoted lines against the *Taiping Yulan* and chapter 42 of *Water Margin*.
 
-Jiutian Xuannü is one officeholder in a much larger celestial bureaucracy — see [Why China Names Its Spacecraft After Mythology](/articles/why-china-names-spacecraft-after-mythology/).
+## Her Name and the 2018 Space-Naming Revival
+
+The full name is also written *jiutian xuannü* in running text, with the shorter *xuannü* used on its own; *Xuan* (玄) is one of the oldest and least translatable words in the language — the near-black, the abstruse, the color of heaven at its deepest, the same xuan that opens the *Daodejing* ("mystery upon mystery") — while *nü* is simply "lady" and the Nine Heavens are the layered vault of the sky. Folk etymology has long tied her to the Dark Bird (玄鸟) of the Shang dynasty origin myth — "Heaven commanded the dark bird, which descended and begot Shang" — and some images give her a bird form or an avian escort; scholars treat the identification as a later fusion. In 2018 the name entered modern aerospace storytelling when AVIC's [Nantianmen Project](/articles/nantianmen-project/) displayed a model of the **Xuannü**, an unmanned aerospace superiority fighter, at the Zhuhai Airshow. In the fiction she is exactly what the goddess always was: the asset that arrives when the battle cannot otherwise be won. The concept specs published at airshows read like a résumé of the goddess's portfolio: all-domain operation inside and outside the atmosphere, a pulse particle-accelerator cannon pod, hypersonic missiles, full-spectrum stealth, a published length of 24.6 meters with a 14.1-meter wingspan, a 52-ton maximum takeoff weight, and fourteen days of endurance. Eighty-eight of them form the air wing of the [Luan Bird](/creatures/luan-bird/) carrier. The design returned to Chinese state media in 2026 in a new round of "disclosures" — still explicitly framed as science fiction, however blurry the line. Chinese gaming media have nicknamed the craft the "Reaper of the Dark Night" (暗夜死神), a title the goddess would recognize: her own *xuan* is the dark of mystery, and her business has always been the night before a victory. Jiutian Xuannü is one officeholder in a much larger celestial bureaucracy — see [Why China Names Its Spacecraft After Mythology](/articles/why-china-names-spacecraft-after-mythology/).
+
+## FAQ
+
+**Where does Jiutian Xuannü first appear in a dated text?**
+She first appears in the Han-dynasty apocryphon *Longyu Hetu* (《龙鱼河图》), preserved in quotation in the *Taiping Yulan*, which says Heaven sent her down to grant the Yellow Emperor the divine tallies that subdued Chiyou.
+
+**Is she present in the *Classic of Mountains and Seas* account of the Yellow Emperor–Chiyou war?**
+No. The *Shanhaijing*'s *Great Wilderness: North* account names Yinglong and the drought-demon Ba, not Xuannü; she enters the war cycle in later Han apocrypha.
+
+**What does she give Song Jiang in *Water Margin* chapter 42?**
+She gives him three scrolls of the Heavenly Book, with the mandate to act on Heaven's behalf and the warning that the books may be shown to no unworthy man.
+
+## Continue Searching
+
+Browse the full [creature index](/creatures/), grouped by scroll, to read other entries from the same catalogue. Nearby entries include [Chi You](/creatures/chi-you/) — the defeated war-god of the same Yellow Emperor–Chiyou war — and [Yinglong](/creatures/yinglong/), the winged dragon who fights Chiyou in the *Shanhaijing* account, plus the [kui beast](/creatures/kui/) and [Luan Bird](/creatures/luan-bird/).
 
 ---
 
