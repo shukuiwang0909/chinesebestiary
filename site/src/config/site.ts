@@ -8,6 +8,7 @@ export interface PlausibleAnalyticsTag {
 export interface AnalyticsTags {
   ga4: string;
   gtm?: string;
+  clarity?: string;
   cloudflare?: string;
   plausible: PlausibleAnalyticsTag;
 }
@@ -19,6 +20,7 @@ export interface SiteConfig {
 export const siteConfig: SiteConfig = {
   analyticsTags: {
     ga4: 'G-8D19N0VGQP',
+    clarity: 'zv9f1ln8aq',
     cloudflare: '91e4fe2bd4ba43478e5b15818d22b8d6',
     plausible: {
       src: 'https://plausible.shipsolo.io/js/script.js',
