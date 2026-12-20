@@ -98,11 +98,6 @@ function generateEventId(): string {
 
 export async function onRequestPost(context: PagesContext): Promise<Response> {
   try {
-    const db = resolveDatabase(context?.env);
-    if (!db) {
-      return serverError('events database is not configured');
-    }
-
     const request = context?.request;
     if (!request || typeof request.text !== 'function') {
       return badRequest('invalid request');
@@ -166,14 +161,23 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
     const id = generateEventId();
     const occurredAt = new Date().toISOString();
 
-    await db
-      .prepare(
-        'INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)',
-      )
-      .bind(id, name, path, propsJson, occurredAt, sid)
-      .run();
+    const db = resolveDatabase(context?.env);
+    if (db) {
+      try {
+        await db
+          .prepare(
+            'INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)',
+          )
+          .bind(id, name, path, propsJson, occurredAt, sid)
+          .run();
 
-    return jsonResponse({ ok: true, id }, 200);
+        return jsonResponse({ ok: true, id }, 200);
+      } catch {
+        // Event storage is best-effort; keep the endpoint answering without D1.
+      }
+    }
+
+    return jsonResponse({ ok: true, id, stored: false }, 200);
   } catch {
     return serverError('unable to store event');
   }
