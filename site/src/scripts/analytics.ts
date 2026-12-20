@@ -38,6 +38,11 @@ interface ScriptOptions {
 
 const loadedVendors = new Set<string>();
 
+function pickString(value: unknown, fallback: string | undefined): string {
+  if (typeof value === 'string' && value.trim()) return value.trim();
+  return typeof fallback === 'string' ? fallback.trim() : '';
+}
+
 function hasExistingScript(src: string): boolean {
   if (typeof document === 'undefined') return false;
   const scripts = document.scripts ? Array.from(document.scripts) : [];
@@ -125,14 +130,10 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
   if (w.__shipsiteAnalyticsInitialized) return;
   if (!privacyAllowsAnalytics(w)) return;
 
-  if (!tags) {
-    w.__shipsiteAnalyticsInitialized = true;
-    return;
-  }
-
   w.__shipsiteAnalyticsInitialized = true;
 
-  const ga4Id = typeof tags.ga4 === 'string' ? tags.ga4.trim() : '';
+  const defaults = siteConfig.analyticsTags;
+  const ga4Id = pickString(tags?.ga4, defaults.ga4);
   if (ga4Id) {
     w.dataLayer = w.dataLayer || [];
     const gtag: (...args: unknown[]) => void =
@@ -147,14 +148,14 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
     appendScript(`${GA4_SRC}${encodeURIComponent(ga4Id)}`, { async: true }, 'ga4');
   }
 
-  const gtmId = typeof tags.gtm === 'string' ? tags.gtm.trim() : '';
+  const gtmId = pickString(tags?.gtm, defaults.gtm);
   if (gtmId) {
     w.dataLayer = w.dataLayer || [];
     w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
     appendScript(`${GTM_SRC}${encodeURIComponent(gtmId)}`, { async: true }, 'gtm');
   }
 
-  const clarityId = typeof tags.clarity === 'string' ? tags.clarity.trim() : '';
+  const clarityId = pickString(tags?.clarity, defaults.clarity);
   if (clarityId) {
     const clarity: ClarityFunction = function () {
       const queue = clarity.q || (clarity.q = []);
@@ -164,8 +165,7 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
     appendScript(`${CLARITY_SRC}${encodeURIComponent(clarityId)}`, { async: true }, 'clarity');
   }
 
-  const cloudflareToken =
-    typeof tags.cloudflare === 'string' ? tags.cloudflare.trim() : '';
+  const cloudflareToken = pickString(tags?.cloudflare, defaults.cloudflare);
   if (cloudflareToken) {
     appendScript(
       CLOUDFLARE_BEACON_SRC,
@@ -177,10 +177,14 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
     );
   }
 
-  const plausibleSrc =
-    typeof tags.plausible?.src === 'string' ? tags.plausible.src.trim() : '';
-  const plausibleDomain =
-    typeof tags.plausible?.domain === 'string' ? tags.plausible.domain.trim() : '';
+  const plausibleSrc = pickString(
+    tags?.plausible?.src,
+    defaults.plausible?.src,
+  );
+  const plausibleDomain = pickString(
+    tags?.plausible?.domain,
+    defaults.plausible?.domain,
+  );
   if (plausibleSrc && plausibleDomain) {
     if (!w.plausible) {
       const plausible: PlausibleFunction & { q?: unknown[] } = function (...args: unknown[]) {
