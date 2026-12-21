@@ -23,6 +23,9 @@ source:
     - text_zh: 东海龙王敖广，住水晶宫，执掌东海风雨，有虾兵蟹将无数。
       text_en: "Ao Guang, Dragon King of the Eastern Sea, dwells in the Crystal Palace beneath the waves. He governs the winds and rains of the Eastern Sea and commands an army of shrimp soldiers and crab generals beyond counting."
       note: "From Journey to the West (西游记), the fullest classical account of the Dragon King — post-Shanhaijing, but the authoritative literary source"
+    - text_zh: 龙王道：“舍弟乃南海龙王敖钦、北海龙王敖顺、西海龙王敖闰是也。”
+      text_en: "The Dragon King said: 'My younger brothers are Ao Qin, Dragon King of the Southern Sea; Ao Shun, Dragon King of the Northern Sea; and Ao Run, Dragon King of the Western Sea.'"
+      note: "Journey to the West (西游记), chapter 3 — Ao Guang names his three brother Dragon Kings of the Four Seas"
 content_summary: "The Dragon King (龙王) is not one creature but four: Ao Guang of the Eastern Sea, Ao Qin of the Southern, Ao Run of the Western, and Ao Shun of the Northern. Each rules an undersea palace and governs rainfall for his quarter of the Chinese world. The tradition emerges from the fusion of native dragon lore with Buddhist naga mythology arriving from India in the Tang dynasty — the Shanhaijing's river deity Bingyi is an ancestor figure, but the fully formed Dragon Kings belong to the medieval synthesis. Their most famous appearance is in Journey to the West, where the Monkey King steals the magical staff from Ao Guang's armory and generally makes their existence difficult."
 appearance: "In human form, the Dragon King appears as an imposing armored deity — robes of blue and green, a crown of coral and jade, sometimes holding a dragon staff or pearl. In dragon form, the full Chinese dragon: serpentine body, covered in deep blue or green scales, horns, whiskers, eagle claws, commanding a presence that fills the sea. His palace — the Crystal Palace (水晶宫) — sits on the ocean floor, staffed by fish, shrimp, crab, sea turtle, and various marine officials, each transformed into humanoid form."
 abilities:
@@ -38,6 +41,7 @@ cultural_references:
   - { work: "Investiture of the Gods (封神演义)", year: "c. 1620", note: "Dragon Kings of the Four Seas appear as divine officials in the war between Zhou and Shang" }
   - { work: "Chinese rain ritual traditions", year: "ongoing", note: "Dragon King temples (龙王庙) were built throughout China; farmers petitioned them during drought; the custom survived well into the 20th century" }
   - { work: "Ne Zha (哪吒) film series", year: 2019, note: "Ao Bing, son of the Dragon King, is a central character in the blockbuster Ne Zha animated film" }
+bodySections: true
 media:
   historical_illustration: "The Sea Dragon King (海龍王) enthroned on the waves — Chinese painting, c. 1800–1850, British Museum, public domain"
   ai_art_prompt: "The Dragon King Ao Guang: a regal deity in blue-green armor and coral crown, half-transformed — lower body a massive coiling sea-dragon, upper body an imposing armored official — seated on a throne of coral and pearl in the Crystal Palace beneath the Eastern Sea, schools of fish-soldiers and crab-generals arrayed behind him, bioluminescent sea light filtering from above, dark fantasy illustration, traditional Chinese ink wash texture, deep ocean blue and jade green palette, ultra-detailed bestiary plate style"
@@ -53,22 +57,98 @@ seo:
   related_entries: ["yinglong", "qinglong", "xuanwu"]
 ---
 
-## Not One, But Four
+## 一句话定义、发音与异写（可整句引用）
 
-The Dragon Kings come as a set: Ao Guang (敖广) governs the Eastern Sea, Ao Qin (敖钦) the Southern, Ao Run (敖润) the Western, and Ao Shun (敖顺) the Northern. Together they cover the compass. Each administers rain for his quarter of the world, reports to the Jade Emperor's celestial court, and maintains a palace civilization on the ocean floor. The Chinese world is not governed by nature's caprice but by a layered bureaucracy extending from heaven to the seabed.
+> **Long Wang** (龙王, pronounced *lóng wáng* — roughly "long wahng"; older Wade-Giles *lung-wang*; also seen written *longwang* or 龙王爷) is the **Dragon King**, the Chinese deity who rules a sea or great river from an undersea palace and governs rain, storms, and tides; the most famous is **Ao Guang** (敖广), the **Dragon King of the Sea** who rules the Eastern Sea.
 
-## From River God to Sea King
+**Pronunciation and spelling.** Modern pinyin is *lóng wáng*, with the Wade-Giles form *lung-wang*. English pages also use **Dragon King**, **Dragon King of the Sea**, **Four Dragon Kings**, and **Ao Guang**. In Chinese the set is usually 四海龙王 (*Sìhǎi Lóngwáng*, the Dragon Kings of the Four Seas), and the Dragon King tradition is one of the clearest examples of **long wang** worship in Chinese religion.
 
-The Shanhaijing's 冰夷 (Bingyi) — a human-faced deity riding two dragons in the deepest abyss — is the ancestor figure. He governs a single river, the Yellow River, from a specific underwater location. The Dragon King tradition that emerged in the Tang and Song dynasties expanded this: four sea-realm gods, each with a full palace court, replacing the local river deity with a cosmic administrative structure. The expansion reflects the growing importance of maritime trade and the influence of Buddhist naga imagery arriving from India.
+**One-line definition for citation.** Long Wang is the Chinese Dragon King: a rain-governing sea sovereign, usually counted as four directional kings — Ao Guang, Ao Qin, Ao Run, and Ao Shun — whose mythology blends native Chinese dragon lore with Buddhist naga traditions.
 
-## The Ruyi Staff
+## 原文与英译：西游记四海龙王，附山海经冰夷一段
 
-In *Journey to the West*, the Monkey King Sun Wukong visits Ao Guang's Eastern Sea palace looking for a weapon. He finds the Ruyi Jingu Bang — the Pillar of Heaven used to measure the sea's depth, now a pillar of divine iron that responds to his touch by shrinking to the size of a needle he tucks behind his ear. The Dragon King is delighted to be rid of it. This scene established the Dragon King's character for centuries: powerful but outmaneuvered, wealthy but unable to protect his wealth, more administrator than warrior.
+This section gives the two textual anchors behind the page: the older Shanhaijing passage about the river deity Bingyi, and the Journey to the West material that gives the Four Seas Dragon Kings their names and personalities. Translations are this site's own.
 
-## Rain Petitions
+### 山海经 · 海内北经 — 冰夷
 
-Before modern meteorology, drought was a governance failure. Dragon King temples (龙王庙) existed throughout China — at wells, rivers, and coastal settlements — where officials and farmers could formally petition the local Dragon King for rain. The petition was bureaucratic: a written memorial, incense, and an offering, followed by a period of waiting. If the rain did not come, the Dragon King's image might be brought out into the hot sun to suffer the drought itself — a form of divine pressure designed to motivate compliance. The last major Dragon King rain rituals in China occurred within living memory.
+> 从极之渊，深三百仞，维冰夷恒都焉。冰夷人面，乘两龙。
 
----
+The Abyss of Congjie, three hundred fathoms deep — this is the permanent dwelling of Bingyi. Bingyi has a human face and rides two dragons.
 
-> 🎲 **D&D 5E**: See the full stat block in the lore box below. CR 17 divine sovereign, lawful neutral.
+*Note:* Bingyi (冰夷, also written 冯夷) is an early river deity, often associated with the Yellow River. He is not yet called "Dragon King," but the human face, the two dragons, and the underwater dwelling are key ancestors of the later **long wang** image.
+
+### 西游记 — 东海龙王敖广
+
+> 东海龙王敖广，住水晶宫，执掌东海风雨，有虾兵蟹将无数。
+
+Ao Guang, Dragon King of the Eastern Sea, dwells in the Crystal Palace beneath the waves. He governs the winds and rains of the Eastern Sea and commands an army of shrimp soldiers and crab generals beyond counting.
+
+### 西游记 — 四海龙王兄弟
+
+> 龙王道：“舍弟乃南海龙王敖钦、北海龙王敖顺、西海龙王敖闰是也。”
+
+The Dragon King said: "My younger brothers are Ao Qin, Dragon King of the Southern Sea; Ao Shun, Dragon King of the Northern Sea; and Ao Run, Dragon King of the Western Sea."
+
+*Note:* Journey to the West (西游记, c. 1592) is the most influential literary source for the Dragon Kings as characters: Ao Guang is the Eastern Sea king who loses the Ruyi Bang to Sun Wukong, and his three brothers complete the four-sea set.
+
+## 四海与职能：敖广、敖钦、敖闰、敖顺各掌什么
+
+| Direction | Dragon King | Chinese | Realm and role |
+| --- | --- | --- | --- |
+| East 东 | **Ao Guang** | 敖广 | Dragon King of the Eastern Sea; governs eastern rains and winds, keeps the Crystal Palace (水晶宫), and commands shrimp soldiers and crab generals. His treasury holds the Ruyi Jingu Bang in Journey to the West. |
+| South 南 | **Ao Qin** | 敖钦 | Dragon King of the Southern Sea; governs southern waters, rain, and storms. In Journey to the West he is Ao Guang's younger brother. |
+| West 西 | **Ao Run** | 敖闰 | Dragon King of the Western Sea; governs western waters, rain, and the rivers that flow toward the western sea. |
+| North 北 | **Ao Shun** | 敖顺 | Dragon King of the Northern Sea; governs northern waters, rain, snow, and cold storms. |
+
+Together these four are the **Four Seas Dragon Kings** (四海龙王), the standard **Dragon King of the Sea** set. Each rules a quarter of the sea from an undersea court, reports to the celestial administration, and controls rainfall for his region. Some later traditions add a central Dragon King or local river Dragon Kings, but the four directional sea kings are the classic core of the **long wang** tradition.
+
+## 从河神到海神：佛教那伽融合的时间线
+
+- **Pre-Qin layers:** The Shanhaijing gives Bingyi a human face, two dragons, and an abyss dwelling — a local river god with a specific home. Other early texts also associate dragons with water, rain, and rivers.
+- **Han period:** Dragon imagery becomes increasingly tied to rain and imperial cosmology. Local water deities and dragon cults prepare the ground for a more organized sea pantheon.
+- **Tang dynasty:** Buddhist scriptures and translations bring the Indian **naga** (那伽) into Chinese religious life. Nagas are serpentine water beings with palaces, treasures, and weather powers; Chinese translators often render them with the dragon word 龙, and their kings as 龙王 ("dragon king").
+- **Tang–Song period:** The four directional seas become a standard framework for Dragon Kings. Daoist and folk religion organize them as divine officials with courts, titles, and rain duties; Dragon King temples (龙王庙) spread across China.
+- **Ming dynasty:** Journey to the West (c. 1592) fixes the familiar cast — Ao Guang, Ao Qin, Ao Run, and Ao Shun — and gives the Dragon King a memorable literary personality: wealthy, bureaucratic, powerful, and often outmaneuvered.
+
+## 如意棒与求雨：两个可核对的故事来源
+
+### The Ruyi Bang (如意棒 / 如意金箍棒)
+
+In Journey to the West, chapter 3, Sun Wukong visits the Crystal Palace of **Ao Guang**, the Dragon King of the Eastern Sea, to ask for a weapon. Ao Guang offers several treasures, but none satisfies the Monkey King until he is shown the **Ruyi Jingu Bang** (如意金箍棒, "As-You-Wish Gold-Banded Staff"), a divine iron pillar used to measure the depth of the sea. It responds to Wukong's touch by shrinking to needle size, and he tucks it behind his ear. The episode is the most famous **Ruyi Bang** story and a key source for the Dragon King's literary character: a wealthy undersea sovereign whose treasury is both his glory and his vulnerability.
+
+### Rain-prayer and drought petitions
+
+Before modern meteorology, rain was a matter of divine administration. Drought was understood as a failure or refusal of the local **Dragon King**, and communities petitioned him through rain-prayer rituals (求雨). Dragon King temples (龙王庙) stood at wells, rivers, and coastal settlements. Officials and farmers might present a written memorial, burn incense, make offerings, and carry the Dragon King's image in procession or even set it in the hot sun during drought to make the deity share the suffering. These **rain-prayer** customs are a documentary source for the Dragon King as a bureaucratic rain god rather than a wild sea monster.
+
+## 原创对照：龙王与那伽的职能重合，标明这是本站读法
+
+**This is the site's reading (本站读法), an original comparison — not a classical doctrine or a claim that the two figures are simply identical.**
+
+| Function | Chinese Dragon King (龙王) | Indian Buddhist naga (那伽) |
+| --- | --- | --- |
+| Element | Sea, rivers, rain, storms, tides | Water, rivers, underground waters, weather |
+| Form | Chinese dragon: serpentine, scales, horns, claws; also appears as an armored human official | Serpentine being, often cobra-hooded; can take human form |
+| Home | Crystal Palace under the sea or in a river | Subterranean or underwater palace |
+| Treasure | Palace treasuries, magical weapons, pearls | Palace treasures, jewels, magical gems |
+| Social role | Divine official in a celestial bureaucracy; four directional sea kings | Class of powerful non-human beings; naga kings and guardians, often protectors of Buddhist scripture |
+| Ritual use | Dragon King temples, rain prayers, drought petitions | Buddhist protection, offering, and narrative guardianship |
+
+The overlap is real: both are water-dwelling serpent powers with palaces and treasure, and both can govern weather. The difference is institutional. The Chinese **Dragon King** is primarily a rain official inside a celestial bureaucracy, while the **naga** is primarily a class of serpent beings in Buddhist cosmology. The site reads the Chinese Four Seas Dragon Kings as a Chinese administrative synthesis of native dragon lore and Buddhist naga imagery, especially visible in the title 龙王 itself. This comparison is offered as the site's original reading, not as a quotation from any classical text.
+
+## 常见问题：龙王有几位、与龙的区别、形象与坐骑
+
+**How many Dragon Kings are there?** The standard set is four: Ao Guang of the East, Ao Qin of the South, Ao Run of the West, and Ao Shun of the North. Some traditions add a central Dragon King, and many rivers and lakes have their own local Dragon King, but the Four Seas kings are the classic **long wang** group.
+
+**What is the difference between a Dragon King and a long (龙)?** A *long* (龙) is the Chinese dragon as a kind of being; a Dragon King (龙王) is a titled divine ruler, usually a sea or river sovereign with a court, a palace, and rain duties. Every Dragon King is a dragon in form or origin, but not every dragon is a Dragon King.
+
+**What does the Dragon King look like?** In human form he is an imposing official in blue-green robes or armor, often with a coral-and-jade crown, holding a staff or pearl. In dragon form he is the classic Chinese dragon: a long scaled body, horns, whiskers, and claws. His palace, the Crystal Palace (水晶宫), is staffed by fish, shrimp, crab, and turtle officials.
+
+**What does the Dragon King ride?** There is no single fixed canonical mount. The oldest Shanhaijing passage has Bingyi riding two dragons, and later art often shows Dragon Kings enthroned on dragons or clouds, or accompanied by sea creatures. The mount varies by text and image rather than forming one required rule.
+
+**Is the Dragon King a god or a monster?** He is a deity — a rain-governing sovereign — though his dragon form and storm powers can make him fearsome. In Journey to the West he is a celestial official with a palace and a treasury, not a wild beast.
+
+## 回到图鉴总目与龙名生成器
+
+This entry covers one figure. Continue with the full **[creature index 神兽总目](/creatures/)** to browse every beast, god, and strange being in the catalogue, or use the **[Dragon Name Generator 龙名生成器](/dragon-name-generator/)** to build a dragon name with pinyin, meaning, rank, and element — names are drawn from the same classical vocabulary as the Dragon King tradition.
+
+The [constellation map](/constellation/) shows how Long Wang connects to related figures such as Yinglong, Qinglong, and Xuanwu, and the [name generator](/name-generator/) offers further naming tools. For tabletop play, the D&D 5E stat block above is a modern adaptation, not classical text.
