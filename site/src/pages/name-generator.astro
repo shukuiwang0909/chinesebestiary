@@ -58,6 +58,8 @@ const description = 'Forge your cultivation name (道号): daoist titles, xianxi
 
   <h1>Name Generator <span class="zh">道号生成器</span></h1>
 
+  <p class="tool-hint">Pick a path and element, then press Forge My Name for a dao hao, a realm, and a guardian beast.</p>
+
   <p class="lede">Every cultivator needs a name worthy of tribulation lightning. This generator forges a complete <strong>xianxia identity</strong> in the classical style: a <em>dao hao</em> (道号) built from real classical morphemes, a cultivation realm, a five-element affinity — and a <strong>guardian beast drawn from the original 4th-century BCE bestiary</strong>, each linked to its full entry.</p>
 
   <div class="generator">
@@ -380,6 +382,7 @@ const description = 'Forge your cultivation name (道号): daoist titles, xianxi
 
 <style>
   .lede { font-size: 0.97rem; }
+  .tool-hint { margin: -0.3rem 0 0.9rem; color: var(--mist); font-size: 0.88rem; line-height: 1.5; }
   .generator { background: #fff; border: 1px solid #e0d9c8; border-radius: 4px; padding: 1.5rem; margin: 1.5rem 0; }
   .controls { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: flex-end; }
   .controls label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.85rem; color: var(--mist); }
@@ -446,8 +449,10 @@ const description = 'Forge your cultivation name (道号): daoist titles, xianxi
   details p { font-size: 0.9rem; margin: 0.6rem 0 0.2rem; }
 
   @media (max-width: 46rem) {
+    .generator { padding: 1.1rem; }
     .controls { flex-direction: column; align-items: stretch; }
     .controls select { min-width: 0; }
+    .result-actions { flex-wrap: wrap; }
     .result-zh { font-size: 1.7rem; }
   }
 </style>

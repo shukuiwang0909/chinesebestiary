@@ -73,6 +73,8 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
 
   <h1>Sect Name Generator <span class="zh">宗门名生成器</span></h1>
 
+  <p class="tool-hint">Choose an allegiance and form, then press Found a Sect for a name with pinyin, register, and a patron beast.</p>
+
   <p class="lede">Every cultivator answers to a banner. This xianxia sect name generator builds names the way Chinese authors do: a <strong>two-character classical epithet</strong> fused with an <strong>institution word</strong> that announces the sect's standing — a 宫 is old money, a 谷 is a recluse, an 教 is one sermon away from heresy. Every result carries pinyin, a literal meaning, a register note, and a <strong>patron beast from the Classic of Mountains and Seas</strong>.</p>
 
   <div class="generator" id="generator">
@@ -453,6 +455,7 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
 
 <style>
   .lede { font-size: 0.97rem; }
+  .tool-hint { margin: -0.3rem 0 0.9rem; color: var(--mist); font-size: 0.88rem; line-height: 1.5; }
   .generator { background: #fff; border: 1px solid #e0d9c8; border-radius: 4px; padding: 1.5rem; margin: 1.5rem 0; }
   .controls { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: flex-end; }
   .controls label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.85rem; color: var(--mist); }
@@ -546,8 +549,10 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
   details p { font-size: 0.9rem; margin: 0.6rem 0 0.2rem; }
 
   @media (max-width: 46rem) {
+    .generator { padding: 1.1rem; }
     .controls { flex-direction: column; align-items: stretch; }
     .controls select { min-width: 0; }
+    .result-actions { flex-wrap: wrap; }
     .result-zh { font-size: 1.7rem; }
   }
 </style>

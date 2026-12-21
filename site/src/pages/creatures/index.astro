@@ -201,6 +201,9 @@ const finderData = JSON.stringify(creatures.map(c => ({
   .replace(/&/g, '\\u0026');
 ---
 <Base title="Shanhaijing Creatures: 72 Beasts & Gods | Chinese Bestiary" description="Browse 72 Shanhaijing creatures with the original Chinese text, fresh English translations, historical illustrations, and D&D 5E stat blocks." image="/images/creatures/nine-tailed-fox.jpg" wide={true}>
+  <h1>Shanhaijing Creatures <span class="zh">山海经异兽</span></h1>
+  <p class="tool-hint">Search by name, pinyin or Chinese characters, or filter by category or volume.</p>
+
   <section id="overview" class="page-section">
     <h2>What This Catalogue Is <span class="zh">总目是什么：山海经与这 72 个条目的取舍范围</span></h2>
     <p class="section-intro">Explore shanhaijing creatures by name, pinyin, Chinese characters, or category. Each entry connects the original passage with a fresh English translation, visual history, and tabletop reference material. Start with the finder below: it searches the whole catalogue at once.</p>
@@ -744,6 +747,7 @@ const finderData = JSON.stringify(creatures.map(c => ({
 
 <style>
   .page-section { margin-bottom: 3rem; }
+  .tool-hint { margin: -0.2rem 0 1.2rem; color: var(--mist); font-size: 0.9rem; line-height: 1.6; }
   .section-intro { max-width: 54rem; }
   .page-section h2 .zh {
     display: block;
