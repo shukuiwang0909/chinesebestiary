@@ -13,6 +13,7 @@ taxonomy:
   four_perils: false
   four_divine: false
   element: darkness
+bodySections: true
 source:
   chapter_zh: 龙鱼河图（汉代谶纬，见《太平御览》引）/ 水浒传 · 第四十二回
   chapter_en: "Longyu Hetu (Han apocryphon, as quoted in the Taiping Yulan) · Water Margin, chapter 42"
@@ -52,55 +53,61 @@ seo:
   related_entries: ["chi-you", "queen-mother-of-the-west", "kui", "luan-bird"]
 ---
 
-Jiutian Xuannü (九天玄女), the mysterious lady of the nine heavens, is the Chinese goddess of military strategy who enters the historical record in the Han-dynasty apocryphon *longyu hetu* (《龙鱼河图》) as the heavenly envoy sent to grant the Yellow Emperor the divine tallies that subdue Chiyou, and who later appears in chapter 42 of *Water Margin* to hand Song Jiang three scrolls of the Heavenly Book.
+九天玄女（Jiutian Xuannü，亦写作 jiutian xuannu，英文常译 Mysterious Lady of the Nine Heavens，简称玄女）是中国神话中的战争策略女神：汉代谶纬《龙鱼河图》记她奉天命下授黄帝兵信神符以制伏蚩尤，《水浒传》第四十二回又写她授宋江三卷天书。
 
-## The Two Source Passages, by Era Layer
+## 一句话答案：九天玄女是谁（先答后证）
 
-The Yellow Emperor's war against Chiyou was going badly. Chiyou commanded fogs that blinded armies, weapons of bronze, and a retinue of war-beasts; the Emperor's forces fought nine engagements without a decision. Then, in the words of the *Longyu Hetu* — a Han-dynasty apocryphon that survives in quotation — "Heaven sent the Mysterious Lady down, to grant the Yellow Emperor the divine tallies of war, and Chiyou was subdued."
+一句话答案：九天玄女（Jiutian Xuannü，亦作 jiutian xuannu、玄女，英文 Mysterious Lady of the Nine Heavens）是中国神话中掌管战争策略的女神，最早见于汉代谶纬《龙鱼河图》（《太平御览》引），记她下授黄帝兵信神符以制伏蚩尤，后在《水浒传》第四十二回授宋江三卷天书。
 
-**Han apocryphon layer — *Longyu Hetu* (《龙鱼河图》), preserved in quotation in the *Taiping Yulan*.** The *Longyu Hetu* is a Han-dynasty apocryphon (谶纬) that survives only in quotations; the line below is quoted in the *Taiping Yulan* and is the earliest attested stratum of her legend:
+## 两处出处原文与英译对照：龙鱼河图（太平御览引）与水浒传第四十二回
 
-> 天遣玄女下，授黄帝兵信神符，制伏蚩尤。
->
-> *Heaven sent the Mysterious Lady down to grant the Yellow Emperor the divine tallies of war, and Chiyou was subdued.*
+| 出处 Source | 原文 Original | English translation |
+| --- | --- | --- |
+| 《龙鱼河图》（Longyu Hetu，汉代谶纬，见《太平御览》引 / as quoted in the Taiping Yulan） | 天遣玄女下，授黄帝兵信神符，制伏蚩尤。 | Heaven sent Xuannü down to grant the Yellow Emperor the divine tallies of war, and Chiyou was subdued. |
+| 《水浒传》第四十二回（Water Margin, chapter 42，16 世纪 / 16th century） | 还道村受三卷天书，宋公明遇九天玄女。 | At Huandao Village he receives the three scrolls of the Heavenly Book; Song Gongming meets the Mysterious Lady of the Nine Heavens. |
 
-Later expansions of the legend fill in her curriculum: formations, signals, the eighty drums made from the hide of the [kui beast](/creatures/kui/), the tallies that commanded wind and rain.
+两行对照的要点：第一行是现存最早的一层材料，《龙鱼河图》原本已佚，此句靠《太平御览》的引用保存；第二行是明代小说的名场面，交付物从“兵信神符”换成了“三卷天书”。
 
-**Ming novel layer — *Water Margin* (《水浒传》), chapter 42 (16th century).** Her second great appearance is a novel. In chapter 42 of *Water Margin* (16th century), the outlaw Song Jiang — cornered by soldiers in a derelict temple at Huandao Village — is rescued by an apparition of the goddess, who serves him celestial wine and dates and then hands him three scrolls: the Heavenly Books. With them comes a mandate and a warning. The mandate: act on Heaven's behalf, be loyal and righteous, protect the state and its people, turn from wrong to right. The warning: the scrolls may be shown to no unworthy man, and if Song Jiang betrays the ethic, the books will burn him.
+## 为何《山海经》里没有她：黄帝—蚩尤之战只写应龙与女魃
 
-> 还道村受三卷天书，宋公明遇九天玄女。
->
-> *At Huandao Village he receives the three scrolls of the Heavenly Book; Song Jiang meets the Mysterious Lady of the Nine Heavens.*
+《山海经·大荒北经》确实写到同一场黄帝—蚩尤之战，但参战者只有应龙（Yinglong）与女魃（Nüba）：黄帝令应龙攻蚩尤，蚩尤请风伯雨师纵大风雨，黄帝乃下天女曰魃，雨止，遂杀蚩尤。整段没有出现玄女，也没有“授兵信神符”的情节。这不是遗漏，而是文本层次不同：《山海经》核心篇章约成于战国至汉初，其战争叙事属于更早的神话层；九天玄女进入这场战争，要等到汉代谶纬《龙鱼河图》及以后的文本。参见本站 [应龙](/creatures/yinglong/) 与 [女魃](/creatures/nu-ba/) 条目。
 
-It is the same job she did for the Yellow Emperor, down to the detail that the gift is a *text*. Xuannü never wins a battle herself. She decides who wins, by deciding who may read.
+## 一个可核对的例子：汉代谶纬与明代小说的差别
 
-## Why She Is Absent from the Shanhaijing's Yellow Emperor–Chiyou War
+把上表两行当作一次可核对的测试，差别很清楚。汉代谶纬《龙鱼河图》只给她一个动作、一件器物：天命玄女下授黄帝“兵信神符”，结果是“制伏蚩尤”——胜利靠的是军事性的符信。明代《水浒传》第四十二回给她的却是另一件器物、另一种权力关系：三卷天书，外加“替天行道”的托付与“不可妄传”的警告——合法性变成了一部要守伦理的文本。前者可核对《太平御览》所引《龙鱼河图》，后者可核对《水浒传》第四十二回；两者相隔千余年，神格未变，交付物变了。
 
-One honesty is required here. The *Classic of Mountains and Seas* records this same war in its *Great Wilderness: North* — and in the Classic's version, the victory goes to Yinglong the winged dragon and to Ba, the drought-demon daughter. Xuannü is not there. This is a source-layer problem, not an oversight: the *Shanhaijing* is an earlier textual horizon (roughly 4th–3rd century BCE in its core layers) whose war narrative knows the dragon and the drought goddess; the goddess who grants military texts enters the cycle in the Han apocrypha, centuries later. She then wins the popular version so completely that most retellings now give her the credit the Classic gives to the dragon. This entry catalogues the goddess as she is: a creature of the later tradition, standing just outside the Shanhaijing's door.
+## 称谓与读音：jiutian xuannü、玄女、九天玄女
 
-## One Checkable Example: Han Apocryphon vs. Ming Novel
+- **Jiutian Xuannü（jiǔ tiān xuán nǚ，拼音 plain：jiutian xuannu）**：全称“九天玄女”，Wade-Giles 作 chiu-t'ien hsuan-nü；英文常译 Mysterious Lady of the Nine Heavens。
+- **玄女（Xuannü）**：简称，单独出现时通常就指她；“玄”是近黑、幽深、不可测之色，“女”即女子/女神。
+- **九天玄女**：中文全称，字面即“九重天上的玄女”。
 
-Compare the two quotations above as a single test case. In the Han apocryphon layer, the *Longyu Hetu* gives her a single decisive action and a single object: Heaven sends her down to grant the Yellow Emperor the divine tallies of war (兵信神符), and Chiyou is subdued. In the Ming novel layer, *Water Margin* chapter 42 gives her a different object and a different relation to power: she hands Song Jiang three scrolls of the Heavenly Book, adds the mandate to act on Heaven's behalf, and warns that the books may be shown to no unworthy man and will burn a betrayer. The first is a Han apocryphon's talisman of military victory; the second is a 16th-century novel's charter of moral legitimacy — verifiable by checking the two quoted lines against the *Taiping Yulan* and chapter 42 of *Water Margin*.
+三种写法在中文与英文检索里常混用：jiutian xuannü、jiutian xuannu、玄女、九天玄女、Mysterious Lady of the Nine Heavens 指向同一位女神。
 
-## Her Name and the 2018 Space-Naming Revival
+## 她的名字与 2018 年太空命名
 
-The full name is also written *jiutian xuannü* in running text, with the shorter *xuannü* used on its own; *Xuan* (玄) is one of the oldest and least translatable words in the language — the near-black, the abstruse, the color of heaven at its deepest, the same xuan that opens the *Daodejing* ("mystery upon mystery") — while *nü* is simply "lady" and the Nine Heavens are the layered vault of the sky. Folk etymology has long tied her to the Dark Bird (玄鸟) of the Shang dynasty origin myth — "Heaven commanded the dark bird, which descended and begot Shang" — and some images give her a bird form or an avian escort; scholars treat the identification as a later fusion. In 2018 the name entered modern aerospace storytelling when AVIC's [Nantianmen Project](/articles/nantianmen-project/) displayed a model of the **Xuannü**, an unmanned aerospace superiority fighter, at the Zhuhai Airshow. In the fiction she is exactly what the goddess always was: the asset that arrives when the battle cannot otherwise be won. The concept specs published at airshows read like a résumé of the goddess's portfolio: all-domain operation inside and outside the atmosphere, a pulse particle-accelerator cannon pod, hypersonic missiles, full-spectrum stealth, a published length of 24.6 meters with a 14.1-meter wingspan, a 52-ton maximum takeoff weight, and fourteen days of endurance. Eighty-eight of them form the air wing of the [Luan Bird](/creatures/luan-bird/) carrier. The design returned to Chinese state media in 2026 in a new round of "disclosures" — still explicitly framed as science fiction, however blurry the line. Chinese gaming media have nicknamed the craft the "Reaper of the Dark Night" (暗夜死神), a title the goddess would recognize: her own *xuan* is the dark of mystery, and her business has always been the night before a victory. Jiutian Xuannü is one officeholder in a much larger celestial bureaucracy — see [Why China Names Its Spacecraft After Mythology](/articles/why-china-names-spacecraft-after-mythology/).
+“玄”（xuan）是汉语里最古老也最难翻译的词之一：近黑、幽深、天穹深处的颜色，《道德经》开篇“玄之又玄”用的就是它；“女”是女神/夫人；“九天”是层叠的天穹。民间词源还把她的“玄”与商族起源神话里的玄鸟（Dark Bird）联系起来，部分图像因此给她鸟形或神鸟随侍，学者多视为后起的融合。
 
-## FAQ
+2018 年，这个名字进入现代航空航天叙事：中国航空工业集团（AVIC）的 [南天门计划（Nantianmen Project）](/articles/nantianmen-project/) 在珠海航展展出“玄女”无人空天战机的设定模型。公开设定里的她恰如神话中的她——在战局无法取胜时抵达的变量：大气层内外全域作战、脉冲粒子加速炮吊舱、高超声速导弹、全频谱隐身，公布数据包括机长 24.6 米、翼展 14.1 米、最大起飞重量 52 吨、续航 14 天；88 架构成“鸾鸟”空天母舰的舰载机翼。2026 年相关“披露”仍明确以科幻设定呈现。参见 [为什么中国用神话给航天器命名](/articles/why-china-names-spacecraft-after-mythology/)。
 
-**Where does Jiutian Xuannü first appear in a dated text?**
-She first appears in the Han-dynasty apocryphon *Longyu Hetu* (《龙鱼河图》), preserved in quotation in the *Taiping Yulan*, which says Heaven sent her down to grant the Yellow Emperor the divine tallies that subdued Chiyou.
+## 常见疑问
 
-**Is she present in the *Classic of Mountains and Seas* account of the Yellow Emperor–Chiyou war?**
-No. The *Shanhaijing*'s *Great Wilderness: North* account names Yinglong and the drought-demon Ba, not Xuannü; she enters the war cycle in later Han apocrypha.
+**九天玄女最早见于哪部有年代可考的文本？**
+最早的一层是汉代谶纬《龙鱼河图》（Longyu Hetu），原书已佚，此句由《太平御览》引用保存：天遣玄女下，授黄帝兵信神符，制伏蚩尤。
 
-**What does she give Song Jiang in *Water Margin* chapter 42?**
-She gives him three scrolls of the Heavenly Book, with the mandate to act on Heaven's behalf and the warning that the books may be shown to no unworthy man.
+**《山海经》里有九天玄女吗？**
+没有。《山海经·大荒北经》写黄帝—蚩尤之战时只提应龙与女魃，玄女要到汉代谶纬及以后的文本才进入这场战争。
 
-## Continue Searching
+**《水浒传》第四十二回里她给了宋江什么？**
+三卷天书，并附“替天行道”的托付和不可妄传、否则天书将焚身的警告。
 
-Browse the full [creature index](/creatures/), grouped by scroll, to read other entries from the same catalogue. Nearby entries include [Chi You](/creatures/chi-you/) — the defeated war-god of the same Yellow Emperor–Chiyou war — and [Yinglong](/creatures/yinglong/), the winged dragon who fights Chiyou in the *Shanhaijing* account, plus the [kui beast](/creatures/kui/) and [Luan Bird](/creatures/luan-bird/).
+**她的名字和南天门计划的“玄女”战机是什么关系？**
+2018 年南天门计划公开设定中的无人空天战机以“玄女”命名，借用的是本站条目所述同一位战争策略女神的名字。
 
 ---
 
 > 🎲 **D&D 5E**: See the full stat block in the lore box below. CR 18 celestial, lawful neutral.
+
+## 继续检索：图鉴总表与本站取名器
+
+读完本篇，可按名字与星位继续查：先到 [神兽图鉴总表（/creatures）](/creatures/) 按名称与类别浏览，再到 [星图（/constellation）](/constellation/) 按星位对照；想给角色或宠物起名，直接用本站 [取名器（/name-generator）](/name-generator/)。同场战争的相邻条目还有 [蚩尤](/creatures/chi-you/)、[应龙](/creatures/yinglong/) 与 [女魃](/creatures/nu-ba/)。
