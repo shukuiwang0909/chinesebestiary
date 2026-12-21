@@ -475,6 +475,10 @@ const pageJsonLd = {
         <strong>Read the Four Symbols overview <span class='zh'>四象</span></strong>
         <span>Source passages, directional correspondences, and the history of the quartet.</span>
       </a>
+      <a class='route-card' href='/name-generator/'>
+        <strong>Generate a name with the Name Generator <span class='zh'>取名器</span></strong>
+        <span>Pick a name for a creature, a cultivator, or a story character.</span>
+      </a>
       {MANSION_GROUPS.map(g => creatureIds.has(g.creature) ? (
         <a class='route-card route-card--small' href={`/creatures/${g.creature}/`}>
           <strong>{g.creatureZh} {g.creatureEn}</strong>
