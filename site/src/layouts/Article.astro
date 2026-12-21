@@ -43,6 +43,14 @@ const jsonLd = {
       {pubLabel && <>Published {pubLabel}</>}{pubLabel && updLabel && <> · </>}{updLabel && <>Last updated {updLabel}</>}
     </p>
     <slot />
+    <nav class="article-continue" aria-label="Continue exploring">
+      <p class="article-continue-title">Continue exploring</p>
+      <ul>
+        <li><a href="/name-generator/">Name Generator 取名器</a></li>
+        <li><a href="/creatures/">All Creatures 神兽总目</a></li>
+        <li><a href="/constellation/">Constellation Map 星图</a></li>
+      </ul>
+    </nav>
   </article>
   <SubscribeBand />
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
@@ -95,4 +103,26 @@ const jsonLd = {
   .md-article :global(hr) {
     border: none; border-top: 1px solid #e0d9c8; margin: 2rem 0;
   }
+  .article-continue {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e0d9c8;
+  }
+  .article-continue-title {
+    font-family: 'Cinzel', Georgia, serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--mist);
+    margin: 0 0 0.5rem;
+  }
+  .article-continue ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+  }
+  .article-continue a { font-size: 0.9rem; }
 </style>
