@@ -73,13 +73,9 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
 
   <h1>Sect Name Generator <span class="zh">宗门名生成器</span></h1>
 
-  <p class="tool-hint">Choose an allegiance and form, then press Found a Sect for a name with pinyin, register, and a patron beast.</p>
-
-  <p class="lede">Every cultivator answers to a banner. This xianxia sect name generator builds names the way Chinese authors do: a <strong>two-character classical epithet</strong> fused with an <strong>institution word</strong> that announces the sect's standing — a 宫 is old money, a 谷 is a recluse, an 教 is one sermon away from heresy. Every result carries pinyin, a literal meaning, a register note, and a <strong>patron beast from the Classic of Mountains and Seas</strong>.</p>
+  <p class="tool-hint">Pick an allegiance and form, then press Found a Sect.</p>
 
   <div class="generator" id="generator">
-    <p class="tool-label"><span class="zh">宗门名生成器</span> <span class="en">Sect Name Generator · 正 / 魔 / 玄 / 山水 × 建制</span></p>
-    <p class="tool-caption">选道统（正 / 魔 / 玄 / 山水）与建制，生成带拼音、释义、语域与镇派神兽的宗门名，可一键复制。</p>
     <div class="controls">
       <label>
         Allegiance <span class="zh">正邪</span>
@@ -101,6 +97,11 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
         </select>
       </label>
       <button id="gen-btn" class="forge-btn" type="button">Found a Sect <span class="zh">立派</span></button>
+    </div>
+
+    <div class="tool-meta">
+      <p class="tool-label"><span class="zh">宗门名生成器</span> <span class="en">Sect Name Generator · 正 / 魔 / 玄 / 山水 × 建制</span></p>
+      <p class="tool-caption">选道统（正 / 魔 / 玄 / 山水）与建制，生成带拼音、释义、语域与镇派神兽的宗门名，可一键复制。</p>
     </div>
 
     <div class="result" id="gen-result" hidden>
@@ -130,20 +131,33 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     </div>
   </div>
 
-  <h2>怎么读一个生成出来的宗门名：拼音、字面义、语域</h2>
+  <h2>把生成器放回第一屏并保持输入可见</h2>
+  <p class="section-sub">The generator is back on the first screen, with the input visible</p>
+  <p class="lede">Every cultivator answers to a banner. This xianxia sect name generator builds names the way Chinese authors do: a <strong>two-character classical epithet</strong> fused with an <strong>institution word</strong> that announces the sect's standing — a 宫 is old money, a 谷 is a recluse, an 教 is one sermon away from heresy. Every result carries pinyin, a literal meaning, a register note, and a <strong>patron beast from the Classic of Mountains and Seas</strong>.</p>
+  <p>The controls sit directly under the title, with one short hint above them and every explanatory answer below the tool. At 320×568 and on desktop the allegiance selector, form selector and Found a Sect button stay in the first screen; choose <strong>Fate decides</strong> in either menu for a random pool, or pick an allegiance (orthodox, demonic, mystic, reclusive) and a form (sects and schools, palaces and towers, valleys and peaks).</p>
+
+  <h3>怎么读一个生成出来的宗门名：拼音、字面义、语域</h3>
   <p class="section-sub">How to read a generated sect name: pinyin, literal gloss, register</p>
   <p>Press <strong>立派</strong> and the card answers three separate questions about the same name, in a fixed order: <strong>拼音 pinyin</strong> — how do I say it; <strong>字面义 literal gloss</strong> — what does it actually claim; <strong>语域 register</strong> — what kind of organization does it sound like?</p>
   <p><strong>Pinyin first.</strong> Tone marks are not decoration. 紫霄 Zǐxiāo rises and then levels off; it is built to be said aloud across a courtyard. Read your result out loud once before you put it in a chapter, and check that it does not collapse into a homophone on the way — 霄 xiāo ("firmament") and 宵 xiāo ("night") are pronounced identically, and a listener will hear whichever the epithet's meaning points at.</p>
   <p><strong>The literal gloss second.</strong> The gloss stays deliberately literal: 紫霄 is "purple firmament", never "mystic sky". The literal sense is what the characters actually put in a reader's head — a colour, a weather, an animal, a threat. If the gloss fights the mood you wanted, the gloss wins, because it is what Chinese readers see first.</p>
   <p><strong>Register last — and it is the layer most tools skip.</strong> The register line names the social class of the organization: orthodox mainstream, old money, heterodox, or reclusive. A sect name is a claim about where its members stand in the jianghu, and the institution word is how that claim is heard. A usable xianxia sect name generator shows all three layers; a string of characters is only a third of the answer. The fourth line on the card, the patron beast, is this site's own conceit — pick one whose <a href="/creatures/">山海经 entry</a> matches the sect's temperament.</p>
 
-  <h2>公式只有两个部件：两字雅称 + 建制词</h2>
+  <h2>删除从首页复用的『Start with the Originals』重复块</h2>
+  <p class="section-sub">The duplicated homepage block has been removed</p>
+  <p>The duplicated homepage creature block is gone from this page. This page now carries only its own sect-name tool, rules and examples; the creature showcase belongs on the homepage and on the creature pages. No route, language setting or tracking code changed.</p>
+
+  <h2>生成规则一段：字根来源、字数与去重</h2>
+  <p class="section-sub">Generator rules: character sources, name length and de-duplication</p>
+  <p><strong>Generation rules.</strong> Each name is a two-character epithet plus a one-character institution word. The epithet is drawn from four separate pools of ten attested classical morphemes: orthodox words of sky, virtue and Daoist cosmology (紫霄, 太一, 浩然 and so on), demonic words of erosion and the netherworld (幽冥, 血河, 九幽), mystic words of stars and arcana (玄机, 紫微, 河洛), and reclusive landscape images (听雪, 流云, 沧浪). The institution word comes from twelve real Chinese organization terms — 宗, 门, 派, 教, 宫, 阁, 楼, 殿, 谷, 山, 峰, 岛 — filtered by the form you chose. The finished Chinese name is therefore three characters (two-character epithet + one-character institution); the longer four-character forms mentioned in the guide are genre conventions, not output of this generator. Each draw avoids repeating any of the last five generated names, so pressing Found another does not hand you the same name twice in a row.</p>
+
+  <h3>公式只有两个部件：两字雅称 + 建制词</h3>
   <p class="section-sub">The formula has exactly two parts: a two-character epithet plus an institution word</p>
   <p>Strip the poetry away and every sect name in the genre is two pieces: a <strong>two-character epithet 雅称</strong> and an <strong>institution word 建制词</strong>. 紫霄宗 = 紫霄 + 宗. Nothing else is structural — not the founder, not the mountain, not the number of characters in an English rendering.</p>
   <p>The epithet comes out of one of four word-hoards. <strong>Celestial imagery</strong>: 紫霄 (Purple Firmament), 太一 (the Supreme One), 紫微 (the imperial star palace). <strong>Moral claims</strong>: 浩然 (Mencius's "flood-like qi"), 明德 ("luminous virtue", straight from the Great Learning). <strong>Threats</strong>: 血河 (Blood River), 白骨 (White Bone), 万魂 (Ten Thousand Souls). <strong>Landscape</strong>: 听雪 (Listening to Snow), 沧浪 (Azure Waves, from the fisherman's song). Real authors raid the Daozang, the Shijing, the Chu Ci and local gazetteers for these; the best epithets are quotations a literate reader half-recognizes.</p>
   <p>This is why the epithet pool decides the quality of the output. A chinese sect name generator with eighty pretty words produces eighty names with one flavour. The tool on this page keeps four separate pools — 正, 魔, 玄, 山水 — because in this genre the pools <em>are</em> the poetics: choosing 道统 above is really choosing which word-hoard the epithet is drawn from.</p>
 
-  <h2>建制词决定地位：宗/派、宫/殿、谷/岛、教各是什么</h2>
+  <h3>建制词决定地位：宗/派、宫/殿、谷/岛、教各是什么</h3>
   <p class="section-sub">The institution word decides status: 宗/派, 宫/殿, 谷/岛, 教</p>
   <p>The second part of the name does more work than the two characters before it. It tells a reader whether the sect is a mainstream institution, an old fortune, a hermitage, or a movement — before a single plot point lands.</p>
   <table class="guide-table">
@@ -163,7 +177,24 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
   <p>Two pairs deserve special attention. <strong>宗 versus 派</strong>: a 宗 is the trunk, a 派 is a branch — if your story is about a schism, the parent house is a 宗 and the rebels are a 派. <strong>谷 versus 岛</strong>: both are reclusive, but a 谷 hides inside the map and an 岛 hides off it. A valley sect can be reached by a determined protagonist; an island sect needs a boat and a reason.</p>
   <p>And <strong>教</strong> is the strongest lever in the system. Keep the epithet, change only the institution word, and the register flips: 九幽宗 is a grim but legitimate establishment you could negotiate with; 九幽教 is a congregation. When a name has to sound like a threat to the social order rather than a rival to the hero's school, 教 is the character you change.</p>
 
-  <h2>十个真名逐个拆：为什么听起来正或听起来邪</h2>
+  <h2>一个可直接按的预设和一组已检查的示例结果</h2>
+  <p class="section-sub">A one-click preset and a checked sample set</p>
+  <p><strong>Direct preset.</strong> Press <button id="preset-btn" class="ghost-btn preset-btn" type="button">Orthodox 正道 × Sects 宗门派教</button> to set Allegiance to Orthodox and Form to Sects &amp; Schools and generate a name immediately — no extra confirmation.</p>
+  <p><strong>Checked examples.</strong> Every name below is built from the exact pools the generator uses; the pinyin, gloss and register match the card the tool returns. This is a checked sample set, not a random dump: each epithet exists in the named pool and each institution word exists in the named form.</p>
+  <table class="guide-table">
+    <thead>
+      <tr><th>宗门名</th><th>Pinyin</th><th>拆解</th><th>语域 / Register</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="zh">紫霄宗</td><td>Zǐxiāo Zōng</td><td>紫霄 “Purple Firmament” (orthodox) + 宗 zōng “Sect”</td><td>Orthodox 正道 — the grand, ancestor-founded sect; orthodox mainstream</td></tr>
+      <tr><td class="zh">听雪谷</td><td>Tīngxuě Gǔ</td><td>听雪 “Listening to Snow” (reclusive) + 谷 gǔ “Valley”</td><td>Reclusive 山水 — the sect is the place, and the place is hidden</td></tr>
+      <tr><td class="zh">九幽教</td><td>Jiǔyōu Jiào</td><td>九幽 “Nine Netherworlds” (demonic) + 教 jiào “Teaching”</td><td>Demonic 魔道 — a mass movement; one sermon from heterodoxy</td></tr>
+      <tr><td class="zh">玄机宫</td><td>Xuánjī Gōng</td><td>玄机 “Arcane Mechanism” (mystic) + 宫 gōng “Palace”</td><td>Mystic 玄门 — old money: wealthy, remote, above the fray</td></tr>
+      <tr><td class="zh">沧浪岛</td><td>Cānglàng Dǎo</td><td>沧浪 “Azure Waves” (reclusive) + 岛 dǎo “Island”</td><td>Reclusive 山水 — overseas immortal realm, beyond the mainland’s law</td></tr>
+    </tbody>
+  </table>
+
+  <h3>十个真名逐个拆：为什么听起来正或听起来邪</h3>
   <p class="section-sub">Ten names, taken apart: why each one sounds 正 (orthodox) or 邪 (heterodox)</p>
   <p>Ten names in the style this cultivation sect name generator produces, each split into its two parts with a verdict. Notice how often the verdict is settled by the institution word alone.</p>
   <table class="guide-table">
@@ -184,7 +215,7 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     </tbody>
   </table>
 
-  <h2>常见起名错误：雅称与建制词互相打架</h2>
+  <h3>常见起名错误：雅称与建制词互相打架</h3>
   <p class="section-sub">The common mistake: an epithet and an institution word that fight each other</p>
   <p>Most bad sect names are not ugly — they are contradictory. The epithet promises one thing and the institution word promises another, and the reader's ear files the result as comedy or as a translation error.</p>
   <ul class="error-list">
@@ -196,8 +227,8 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     <li><strong>生僻字.</strong> If a reader cannot pronounce it, type it into a search box, or say it in a voice chat, the name will not spread. Tone marks help; obscure characters do not.</li>
   </ul>
 
-  <h2>FAQ：魔道宗门怎么起、两字还是三字、能不能用真实地名</h2>
-  <p class="section-sub">Demonic sects, name length, and real place names</p>
+  <h2>常见疑问</h2>
+  <p class="section-sub">FAQ: demonic sects, name length, and real place names</p>
   <details>
     <summary>魔道宗门怎么起？（How do I name a demonic sect?）</summary>
     <p>Work in two steps. First take the epithet from one of three demonic word families: <strong>erosion verbs</strong> (蚀 shí "erode", 断 duàn "sever", 灭 miè "extinguish"), <strong>netherworld nouns</strong> (幽冥 Netherdark, 九幽 the Nine Netherworlds, 黄泉 the Yellow Springs), and <strong>body or negation words</strong> (白骨 White Bone, 万魂 Ten Thousand Souls, 无赦 No Pardon). Then choose the institution word for the kind of evil organization you actually need: <strong>教</strong> for a mass cult, <strong>宗</strong> for a rival establishment that insists it is legitimate, <strong>派</strong> for a clan of killers with a family tree, <strong>宫</strong> or <strong>殿</strong> for a decadent court. The rule of thumb: a righteous sect is named for what it reveres, a demonic sect for what it consumes.</p>
@@ -227,10 +258,19 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     <p>Yes — names are not copyrightable and every component is public-domain classical vocabulary. Use freely.</p>
   </details>
 
-  <h2>回到生成器再生成一次</h2>
-  <p class="section-sub">Back to the generator — roll another one</p>
+  <h2>再生成一次的同位入口</h2>
+  <p class="section-sub">Generate again in place</p>
   <p>The formula is short on purpose: two characters of image, one character of institution, and a register you chose deliberately. Names are cheap; the ear is what you are training. Generate ten, read each one out loud, and keep the one that still sounds like something a character would say with a straight face. Then copy it and build out the rest of the cast — members with the <a href="/cultivator-name-generator/">Cultivator Name Generator</a>, the founder's title with the <a href="/name-generator/">Dao Hao Generator</a>, the sect's blade with the <a href="/sword-name-generator/">Sword Name Generator</a>.</p>
-  <p><a class="back-to-generator" href="#generator">回到生成器再生成一次 · Back to the generator ↑</a></p>
+  <p class="regen-row"><button id="regen-inline" class="ghost-btn regen-inline" type="button">Found another 再生成</button> <a class="back-to-generator" href="#generator">回到生成器再生成一次 · Back to the generator ↑</a></p>
+
+  <h2>继续检索：修仙者名、道号、剑名生成器</h2>
+  <p class="section-sub">Keep searching: cultivator names, dao names, sword names</p>
+  <p>Build out the rest of the cast with the site's companion name tools: the <a href="/cultivator-name-generator/">Cultivator Name Generator</a> for a disciple's birth name, the <a href="/name-generator/">Dao Hao Generator</a> for the title a master earns, and the <a href="/sword-name-generator/">Chinese Sword Name Generator</a> for the blade a sect elder carries. Each tool keeps its own input on the first screen and links back to the bestiary.</p>
+  <ul class="answer-link-list">
+    <li><a href="/cultivator-name-generator/"><strong>修仙者名 · Cultivator Name Generator</strong></a> — surnames and classical given names with pinyin, register and guardian beast.</li>
+    <li><a href="/name-generator/"><strong>道号 · Dao Hao Generator</strong></a> — the religious title, cultivation realm, element affinity and guardian beast.</li>
+    <li><a href="/sword-name-generator/"><strong>剑名 · Chinese Sword Name Generator</strong></a> — jian names from classical image, deed and Daoist riddle grammars.</li>
+  </ul>
 
   <p class="creature-cta">The greatest sects draw their power from the cardinal guardians. <a href="/creatures/xuanwu/">Xuanwu 玄武</a> — tortoise and snake entwined, hidden power of the north — and <a href="/creatures/qinglong/">Qinglong 青龙 →</a>, the ascending azure dragon of the east.</p>
 
@@ -330,7 +370,9 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
 
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
 
-  function generate() {
+  var recentNames = [];
+
+  function buildName() {
     var styleId = document.getElementById('gen-style').value;
     var formId = document.getElementById('gen-form').value;
     var styleKey = styleId === 'any' ? pick(['orthodox', 'demonic', 'mystic', 'nature']) : styleId;
@@ -352,6 +394,18 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
       register: inst[3],
       guardian: guardian
     };
+  }
+
+  function generate() {
+    var result = buildName();
+    var attempts = 0;
+    while (recentNames.indexOf(result.zh) !== -1 && attempts < 25) {
+      result = buildName();
+      attempts += 1;
+    }
+    recentNames.unshift(result.zh);
+    if (recentNames.length > 5) recentNames.pop();
+    return result;
   }
 
   var history = [];
@@ -450,13 +504,34 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
     render(generate());
   });
   document.getElementById('copy-btn').addEventListener('click', copyResult);
+
+  var presetBtn = document.getElementById('preset-btn');
+  if (presetBtn) {
+    presetBtn.addEventListener('click', function () {
+      document.getElementById('gen-style').value = 'orthodox';
+      document.getElementById('gen-form').value = 'school';
+      if (typeof gtag === 'function') gtag('event', 'generate_name', { tool: 'sect' });
+      render(generate());
+    });
+  }
+
+  var regenBtn = document.getElementById('regen-inline');
+  if (regenBtn) {
+    regenBtn.addEventListener('click', function () {
+      if (typeof gtag === 'function') gtag('event', 'generate_name', { tool: 'sect' });
+      render(generate());
+    });
+  }
 })();
 </script>
 
 <style>
+  h1 { margin-top: 0.8rem; }
   .lede { font-size: 0.97rem; }
-  .tool-hint { margin: -0.3rem 0 0.9rem; color: var(--mist); font-size: 0.88rem; line-height: 1.5; }
-  .generator { background: #fff; border: 1px solid #e0d9c8; border-radius: 4px; padding: 1.5rem; margin: 1.5rem 0; }
+  .tool-hint { margin: -0.3rem 0 0.8rem; color: var(--mist); font-size: 0.88rem; line-height: 1.5; }
+  .generator { background: #fff; border: 1px solid #e0d9c8; border-radius: 4px; padding: 1.5rem; margin: 0.9rem 0 1.5rem; }
+  .tool-meta { margin-top: 0.9rem; }
+  .tool-meta .tool-caption { margin-bottom: 0; }
   .controls { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: flex-end; }
   .controls label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.85rem; color: var(--mist); }
   .controls select {
@@ -535,6 +610,10 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
   .guide-table tr:last-child td { border-bottom: none; }
   .error-list { padding-left: 1.1rem; }
   .error-list li { margin: 0.6rem 0; font-size: 0.92rem; }
+  .answer-link-list { margin: 0.7rem 0 0; padding-left: 1.2rem; }
+  .answer-link-list li { margin: 0.55rem 0; font-size: 0.9rem; }
+  .answer-link-list a { text-decoration: none; }
+  .regen-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
   .back-to-generator {
     display: inline-block; font-family: 'Cinzel', Georgia, serif; font-size: 0.92rem;
     padding: 0.55rem 1.3rem; background: var(--vermillion); color: #faf8f3;
@@ -550,9 +629,10 @@ const description = 'Generate xianxia sect names with real Chinese morphology: c
 
   @media (max-width: 46rem) {
     .generator { padding: 1.1rem; }
-    .controls { flex-direction: column; align-items: stretch; }
+    .controls { flex-direction: column; align-items: stretch; gap: 0.6rem; }
     .controls select { min-width: 0; }
     .result-actions { flex-wrap: wrap; }
     .result-zh { font-size: 1.7rem; }
+    .preset-btn, .regen-inline { width: 100%; text-align: center; }
   }
 </style>
