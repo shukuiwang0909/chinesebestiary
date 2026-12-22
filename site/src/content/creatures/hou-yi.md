@@ -87,7 +87,7 @@ The suns were not the only catastrophe. The *Huainanzi* lists six monsters Yi de
 
 **Xiu She** (修蛇/巴蛇) — a vast serpent in the marshes that swallowed elephants whole; severed at Dongting Lake.
 
-Yi swept the world clean. The six monsters fell. The ten suns became one. Yao's civilization was saved.
+Yi swept the world clean. The six monsters fell — among them the four-coloured elephant-swallower catalogued here as [ba she](/creatures/ba-she/), cut apart at Dongting. The ten suns became one. Yao's civilization was saved.
 
 ## What It Cost
 
