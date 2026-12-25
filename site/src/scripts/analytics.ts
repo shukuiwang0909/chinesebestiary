@@ -1,4 +1,4 @@
-import { siteConfig } from '../config/site';
+import { siteConfig, analyticsTags } from '../config/site';
 
 const GA4_SRC = 'https://www.googletagmanager.com/gtag/js?id=';
 const GTM_SRC = 'https://www.googletagmanager.com/gtm.js?id=';
@@ -43,10 +43,29 @@ function pickString(value: unknown, fallback: string | undefined): string {
   return typeof fallback === 'string' ? fallback.trim() : '';
 }
 
-function hasExistingScript(src: string): boolean {
+function hasExistingScript(src: string, vendorKey = src): boolean {
   if (typeof document === 'undefined') return false;
   const scripts = document.scripts ? Array.from(document.scripts) : [];
-  return scripts.some((script) => script.src === src || script.getAttribute('src') === src);
+  return scripts.some((script) => {
+    const attr = script.getAttribute('src');
+    const value = script.src || attr || '';
+    if (!value) return false;
+    if (value === src || attr === src) return true;
+    switch (vendorKey) {
+      case 'ga4':
+        return value.includes('googletagmanager.com/gtag/js');
+      case 'gtm':
+        return value.includes('googletagmanager.com/gtm.js');
+      case 'clarity':
+        return value.includes('clarity.ms/tag/');
+      case 'cloudflare':
+        return value.includes('static.cloudflareinsights.com/beacon.min.js');
+      case 'plausible':
+        return value.includes('plausible');
+      default:
+        return false;
+    }
+  });
 }
 
 function privacyAllowsAnalytics(w: AnalyticsWindow): boolean {
@@ -93,7 +112,7 @@ function privacyAllowsAnalytics(w: AnalyticsWindow): boolean {
 function appendScript(src: string, options: ScriptOptions = {}, vendorKey = src): void {
   if (!src) return;
   if (loadedVendors.has(vendorKey)) return;
-  if (hasExistingScript(src)) {
+  if (hasExistingScript(src, vendorKey)) {
     loadedVendors.add(vendorKey);
     return;
   }
@@ -132,8 +151,10 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
 
   w.__shipsiteAnalyticsInitialized = true;
 
+  const settings = tags ?? siteConfig.analyticsTags;
   const defaults = siteConfig.analyticsTags;
-  const ga4Id = pickString(tags?.ga4, defaults.ga4);
+  const staticTags = analyticsTags;
+  const ga4Id = pickString(settings?.ga4, pickString(defaults.ga4, staticTags.ga4));
   if (ga4Id) {
     w.dataLayer = w.dataLayer || [];
     const gtag: (...args: unknown[]) => void =
@@ -148,14 +169,17 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
     appendScript(`${GA4_SRC}${encodeURIComponent(ga4Id)}`, { async: true }, 'ga4');
   }
 
-  const gtmId = pickString(tags?.gtm, defaults.gtm);
+  const gtmId = pickString(settings?.gtm, pickString(defaults.gtm, staticTags.gtm));
   if (gtmId) {
     w.dataLayer = w.dataLayer || [];
     w.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
     appendScript(`${GTM_SRC}${encodeURIComponent(gtmId)}`, { async: true }, 'gtm');
   }
 
-  const clarityId = pickString(tags?.clarity, defaults.clarity);
+  const clarityId = pickString(
+    settings?.clarity,
+    pickString(defaults.clarity, staticTags.clarity),
+  );
   if (clarityId) {
     const clarity: ClarityFunction = function () {
       const queue = clarity.q || (clarity.q = []);
@@ -165,7 +189,10 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
     appendScript(`${CLARITY_SRC}${encodeURIComponent(clarityId)}`, { async: true }, 'clarity');
   }
 
-  const cloudflareToken = pickString(tags?.cloudflare, defaults.cloudflare);
+  const cloudflareToken = pickString(
+    settings?.cloudflare,
+    pickString(defaults.cloudflare, staticTags.cloudflare),
+  );
   if (cloudflareToken) {
     appendScript(
       CLOUDFLARE_BEACON_SRC,
@@ -178,12 +205,12 @@ export function initAnalytics(tags: AnalyticsConfig | undefined = siteConfig.ana
   }
 
   const plausibleSrc = pickString(
-    tags?.plausible?.src,
-    defaults.plausible?.src,
+    settings?.plausible?.src,
+    pickString(defaults.plausible?.src, staticTags.plausible?.src),
   );
   const plausibleDomain = pickString(
-    tags?.plausible?.domain,
-    defaults.plausible?.domain,
+    settings?.plausible?.domain,
+    pickString(defaults.plausible?.domain, staticTags.plausible?.domain),
   );
   if (plausibleSrc && plausibleDomain) {
     if (!w.plausible) {
