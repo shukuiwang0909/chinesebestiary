@@ -103,6 +103,60 @@ The Four Perils are a roster before they are a team. The *Zuo Zhuan*, completed 
 
 By Han times, hundun had also outgrown its body and become a name for primordial chaos itself. In the Pangu myth recorded by Xu Zheng in the 3rd century CE, the first being gestates inside a chaos egg like a chick in its shell, then splits it: the light portion rises as heaven and the heavy portion sinks as earth. Readers who arrive through the *Zhuangzi* may also enjoy [Kun-Peng](/creatures/kun-peng/), the giant fish-bird from the same book's opening chapter.
 
+## One quotable definition of Hundun with its source chapter
+
+If you need one sentence and one citation, quote this and attach the chapter to it:
+
+> **Hundun (混沌, also written 浑沌 and, in the older *Shanhaijing* form, 浑敦) is the faceless chaos being of Chinese myth: a yellow sack, red as cinnabar fire, with six legs and four wings and no face, named Dijiang (帝江) in the *Classic of Mountains and Seas, West, Part III* (山海经·西次三经), and recast as the central emperor with none of the seven openings in the *Zhuangzi*, Chapter 7, “Responding to Emperors and Kings” (庄子·应帝王).**
+
+Which chapter you cite depends on what you are quoting. For the body — yellow 黄囊, cinnabar red 赤如丹火, six legs 六足, four wings 四翼, 浑敦无面目, 是识歌舞 — cite 山海经·西次三经, the Mount Tian passage whose closing words are 实为帝江也. For the parable — 中央之帝为浑沌 and the seven days of boring openings — cite 庄子·应帝王. The *Zhuangzi* gives no physical description of Hundun at all, and the *Shanhaijing* passage does not call its subject a chaos emperor; a sentence that cites “Hundun” for both appearances at once is blending two chapters, so name both. That is the difference between this citation-ready definition and the shorter one-sentence definition further down this page, which deliberately merges the two sources.
+
+## Hundun as a kaiju and chaos monster: what games took and what they invented
+
+Nothing in either classical passage gives Hundun great size, a city to trample, or a species. 西次三经 gives a faceless sack of a body that knows song and dance; 应帝王 gives an emperor with no openings who dies when seven are bored. The phrase **hundun kaiju** is modern fan shorthand that matches the faceless mass and the chaos aura of later designs to kaiju imagery — it is a comparison, not a classical category or a title from any game.
+
+What games and modern fantasy took from the texts is small and checkable:
+
+- **The name and the no-face.** *Smite* (Hi-Rez Studios, 2023) added the playable Chinese god Hun Dun, the Faceless. The name — English writers set it as hundun or hun dun — and the blank mask come from the tradition; the god kit, role and voice are the game's own writing.
+- **The music.** The line 是识歌舞 (“it knows song and dance”) is the classical seed for every dancing, entrancing chaos being in later games and art.
+- **The faceless-as-invulnerable idea.** Since the texts say the being has no eyes, ears or mouth, modern designs treat it as immune to blinding, silencing and poison. That is an inference drawn from the description, not a rule stated in either passage.
+
+What modern media invented, and should be labelled as invention:
+
+- **Plural hunduns.** The classical Hundun is one being. Games and fiction that field a species or a squad of hunduns are using a modern convention.
+- **The aura of chaos.** The idea that Hundun's presence scrambles thought, direction and the sense of self is a modern imaginative expansion; the *Zhuangzi* only says well-meant additions of openings killed him.
+- **Dijiang as a space-time sorcerer.** Post-2006 xianxia *honghuang* webnovels split Dijiang from Hundun and promoted him to leader of the Twelve Ancestral Witches, ruling space and time. No pre-modern text supports the split; the *Shanhaijing* uses 浑敦 as a description of Dijiang, not as a rival deity.
+- **Kaiju-scale city destruction.** No classical source, and no directly credited Hundun film monster; kaiju-styled designs usually borrow the wider Four Perils roster or Dijiang-derived faceless shapes.
+
+## A playable 5E encounter seed built on the faceless emperor
+
+This is the site's own seed, written for the CR 6 stat block already in the lore box on this page (AC 15, HP 150, Speed 30 ft., fly 40 ft. hover, truesight 120 ft., at-will confusion in a 30-ft. radius centred on itself, DC 15; Multiattack two slams +7, 2d12+4; Dance of Chaos, Recharge 5–6, DC 15 Wis save or stunned). It is not an official module, and the numbers below are all drawn from that block rather than added to it.
+
+**Premise.** A high shrine on Mount Tian shelters a faceless keeper that the texts call 浑敦无面目. Pilgrims believe it is an unfinished god, and a well-meaning abbot has hired the party to finish it: to carve seven openings, one per day. That is precisely the charity that kills Hundun in the *Zhuangzi* parable, so the seed turns the party's kindness into the hazard.
+
+**Beat 1 — the dance.** The keeper cannot speak; it has no mouth. It communicates by dancing, and it invites the party to join. No roll is needed to understand that it is welcoming them; the trouble is interpreting what it wants, which Insight or a good question to the abbot can settle.
+
+**Beat 2 — the chisel.** The abbot's plan runs on a seven-day clock, one opening per day, matching 日凿一窍. If the party carves the seventh opening, Hundun dies on the spot and its built-up chaos discharges: every creature within 30 ft. makes a DC 15 Wisdom save or suffers the confusion effect already listed in the stat block for 1 minute. Each earlier opening can be played as a visible lessening — the dancing grows clumsy, the truesight narrows from 120 ft. — without changing the printed numbers.
+
+**Beat 3 — if it is attacked.** Run the CR 6 block as written. The keeper hovers at 40 ft. with fly (hover) and prefers Dance of Chaos and its confusion aura to killing; it is trying to keep the party dancing, not to slaughter them.
+
+**Three exits.** Leave the keeper faceless: it teaches the party a wordless dance, and the DM may grant advantage on one Charisma (Performance) check or a one-day blessing (this is a seed reward, not a printed rule). Complete the seven openings: the keeper dies, the shrine loses its guardian, and the abbot learns the parable too late. Fight it: it disengages rather than pursue beyond the shrine's edge.
+
+## Where later art and stat blocks depart from the two classical passages
+
+Each departure below can be checked against the two quoted passages:
+
+- **Body versus no body.** 西次三经 supplies the whole silhouette — 黄囊, 赤如丹火, 六足四翼, no face. 应帝王 gives the central emperor no appearance at all, so any picture of a sack-bodied Hundun in a *Zhuangzi* scene is later art borrowing the *Shanhaijing* description.
+- **Chapter placement.** Some modern summaries put the Dijiang passage in the “Great Wilderness” chapters. Both this entry and the [dijiang 帝江](/creatures/dijiang/) page place it in 西次三经; cite that chapter, which is where 实为帝江也 appears.
+- **Alignment, CR and Intelligence 5.** Chaotic neutral, CR 6, INT 5 and “monstrosity” are game terms. The classical texts give no alignment; the *Zuo Zhuan* lists 浑敦 as one of four incorrigible clans, a political-moral judgement, not a stat line.
+- **Truesight and immunities.** “Cannot be blinded, charmed or deafened, truesight 120 ft.” is a mechanical way of saying “no eyes, no openings”. The texts state the absence of a face and the knowledge of song and dance; they state no senses and no immunities.
+- **Fire.** 赤如丹火 is a colour, “red as cinnabar fire”. Turning Hundun into a fire creature, with fire damage or a burning aura, is later inference from that colour.
+- **Number.** The plural hunduns belongs to modern games and fiction; the classical Hundun is one being, once the central emperor, once the first name in the Four Perils list.
+- **Dijiang split off.** The Twelve Ancestral Witches and Dijiang's rule over space and time are post-2006 webnovel inventions with no pre-modern support, as the Dijiang entry sets out.
+- **What later art keeps correctly.** Ming and later illustrations show a happy, faceless, dancing sack — which does match 是识歌舞 and 浑敦无面目, so not every later image departs from the text.
+
+**Worked example (input → checked output).** Input: a visitor searches `hundun kaiju game` and asks, “Is Hundun a kaiju, and which game made it playable?” Checked output, in order: (1) not classical — 西次三经 describes a faceless yellow-crimson sack with six legs and four wings that 识歌舞, with no size or city-destroying detail, so “hundun kaiju” is modern comparison only; (2) *Smite* (Hi-Rez Studios, 2023) added the playable Chinese god Hun Dun, the Faceless, checkable in the game's god list and patch notes; (3) the plural hunduns and Dijiang's Twelve Ancestral Witches role are modern additions, not classical. Cited answer: “No classical kaiju; the 2023 Smite god Hun Dun, the Faceless takes the facelessness and chaos theme, while hundun kaiju is fan framing.”
+
 ## 常见问题：九头蛇？kaiju？为什么叫 hun dun
 
 **Is Hundun the same as Dijiang?**
