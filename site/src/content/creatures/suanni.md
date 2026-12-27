@@ -47,8 +47,8 @@ dnd5e:
 seo:
   primary_keyword: "suanni"
   secondary_keywords: ["suanni dragon son", "suanni chinese mythology", "nine dragon sons", "suanni incense burner", "suan ni lion dragon"]
-  meta_title: "Suanni (狻猊) — The Dragon's Fifth Son Who Loves Fire and Sits on Incense Burners"
-  meta_description: "The suanni begins as a pig that eats tigers in the Shanhaijing, and becomes the lion-dragon son who loves smoke and fire — its image decorating incense burners in Buddhist temples across East Asia. Source texts, D&D 5E stat block."
+  meta_title: "Suanni 狻猊 (suān ní): Shanhaijing Dongci Sijing Beast"
+  meta_description: "Suanni 狻猊 (suān ní) in the Shanhaijing's Dongci Sijing (Classic of the Eastern Mountains IV) is a pig-like beast that eats tigers — later the dragon's fifth son who loves incense smoke. Original text, translation and D&D 5E stat block."
   related_entries: ["qinglong", "yinglong", "long-wang"]
 ---
 
