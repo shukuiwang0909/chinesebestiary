@@ -49,8 +49,8 @@ dnd5e:
 seo:
   primary_keyword: "xingxing chinese mythology"
   secondary_keywords: ["猩猩 shanhaijing", "xingxing name knowing ape", "ape that knows your name", "猩猩 mythology english", "chinese ape mythology shanhaijing", "speaking animal chinese mythology", "xingxing creature", "xingxing vs orangutan", "orange ape chinese myth"]
-  meta_title: "Xingxing 猩猩: The Shanhaijing Ape That Speaks and Knows Names"
-  meta_description: "In the Shanhaijing the xingxing 猩猩 is a white-eared ape that walks on two legs, speaks, and knows your name. Original text, translation, FAQ."
+  meta_title: "Xingxing 猩猩 (xīng xīng): Shanhaijing South Mountains III Ape"
+  meta_description: "Xingxing 猩猩 (xīng xīng) in the Shanhaijing's Nancisan Jing (Classic of the Mountains: South, Part III) is a white-eared ape that walks upright and knows your name. Original text, translation and FAQ."
   related_entries: ["bai-ze", "nine-tailed-fox", "fuxi", "boyi"]
 ---
 
