@@ -48,13 +48,13 @@ seo:
   primary_keyword: "suanni"
   secondary_keywords: ["suanni dragon son", "suanni chinese mythology", "nine dragon sons", "suanni incense burner", "suan ni lion dragon"]
   meta_title: "Suanni 狻猊 (suān ní): Shanhaijing Dongci Sijing Beast"
-  meta_description: "Suanni 狻猊 (suān ní) in the Shanhaijing's Dongci Sijing (Classic of the Eastern Mountains IV) is a pig-like beast that eats tigers — later the dragon's fifth son who loves incense smoke. Original text, translation and D&D 5E stat block."
+  meta_description: "Suanni 狻猊 (suān ní) is a pig-like Shanhaijing beast that eats tigers and later became the dragon's fifth son, a smoke-loving lion guardian."
   related_entries: ["qinglong", "yinglong", "long-wang"]
 ---
 
 **Suanni 狻猊** is pronounced **suān ní**, spelled **suanni** in English, and comes from the *Shanhaijing*, **Dongci Sijing (东次四经)**, where the **shanhaijing suanni** is a pig-shaped beast that devours tigers and leopards.
 
-## Suanni 狻猊：一句话答案（读音、英文写法、出自东次四经）
+## What is the shanhaijing suanni 狻猊, and how do you pronounce it as suan ni?
 
 **suān ní** is the Mandarin reading of 狻猊, the beast's name in English as **suanni**. It is said in two even beats, both syllables fully voiced:
 
@@ -153,18 +153,18 @@ The **suanni dnd** treatment below condenses the frontmatter stat block into a t
 
 For the opposite extreme — a being with no face at all rather than a borrowed lion's face — see the faceless chaos of the Four Perils, [hundun (混沌)](/creatures/hundun/).
 
-## 常见问题：为什么是狮子、狮子与龙的关系、日文石狮
+## 常见问题
 
-**Why is the suanni a lion if the original text calls it a pig?**
+### Why is the suanni a lion if the original text calls it a pig?
 The pig is the five-character *Shanhaijing* description. The lion is the Ming-era body, assembled from imported lion imagery, Buddha-seat sculpture, and Yang Shen's account of the dragon's smoke-loving fifth son.
 
-**Is suanni a dragon?**
+### Is suanni a dragon?
 By descent, yes; by body, no. It is one of the dragon's children in the Nine Dragon Sons scheme, but none of those children became dragons. Dragon-scaled paws and dragon authority remain beneath a lion's form.
 
-**Why is it on incense burners?**
+### Why is it on incense burners?
 Because it loves smoke (好烟火) and incense carries prayers upward. A fire-loving beast that never moves is the ideal guardian for a vessel whose purpose is to make smoke.
 
-**Is it the same as Japanese shishi or komainu?**
+### Is it the same as Japanese shishi or komainu?
 They belong to one broad lion-guardian family and share the seated, open-mouthed pose, but they are not identical. The suanni is defined by the Chinese Nine Sons framework and its love of smoke; Japanese *shishi* and *komainu* developed as shrine guardians in their own religious setting.
 
 ## 回到取名工具与相关神兽
