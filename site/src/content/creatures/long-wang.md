@@ -151,4 +151,4 @@ The overlap is real: both are water-dwelling serpent powers with palaces and tre
 
 This entry covers one figure. Continue with the full **[creature index 神兽总目](/creatures/)** to browse every beast, god, and strange being in the catalogue, or use the **[Dragon Name Generator 龙名生成器](/dragon-name-generator/)** to build a dragon name with pinyin, meaning, rank, and element — names are drawn from the same classical vocabulary as the Dragon King tradition.
 
-The [constellation map](/constellation/) shows how Long Wang connects to related figures such as Yinglong, Qinglong, and Xuanwu, and the [name generator](/name-generator/) offers further naming tools. For tabletop play, the D&D 5E stat block above is a modern adaptation, not classical text.
+The [constellation map](/constellation/) shows how Long Wang connects to related figures such as Yinglong, Qinglong, and Xuanwu, and the [name generator](/name-generator/) offers further naming tools. For another great water-dwelling being in the catalogue, see the elephant-swallowing serpent [Ba She (巴蛇)](/creatures/ba-she/). For tabletop play, the D&D 5E stat block above is a modern adaptation, not classical text.
