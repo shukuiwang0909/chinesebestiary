@@ -165,7 +165,7 @@ Later tradition identified them: the *Classic of Mountains and Seas* describes D
 
 **Is Hundun a nine-headed snake?**
 
-No. Hundun's defining form is a yellow, sack-like body with six legs, four wings, and no face or openings. The nine-headed, human-faced serpent is [Xiangliu (相柳), the monster slain by Yu the Great](/creatures/xiangliu/), whose poisonous blood leaves the land barren.
+No. Hundun's defining form is a yellow, sack-like body with six legs, four wings, and no face or openings. The nine-headed, human-faced serpent is [Xiangliu (相柳), the monster slain by Yu the Great](/creatures/xiangliu/), whose poisonous blood leaves the land barren. For a nine-headed bird instead of a serpent, see [Jiufeng (九凤)](/creatures/jiufeng/).
 
 **Why is the name written “hun dun,” and what does it mean?**
 
