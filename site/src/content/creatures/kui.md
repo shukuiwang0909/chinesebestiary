@@ -59,7 +59,7 @@ No explanation is offered for the Kui's single foot. The text does not say it lo
 
 ## The Drum That Won the War
 
-The Yellow Emperor needed to defeat Chi You, who had bronze bones and called storms. Ordinary weapons were insufficient. The solution came from two creatures at the margins of the world: the Kui, for its hide, and the Thunder Beast, for its bones. Combined — hide stretched into drum, bone shaped into beater — they produced a sound heard five hundred li away, a sound that paralyzed Chi You's armies with something between awe and terror. The world's order was established by percussion.
+The Yellow Emperor needed to defeat Chi You, who had bronze bones and called storms. Ordinary weapons were insufficient. The solution came from two creatures at the margins of the world: the Kui, for its hide, and the [Thunder Beast](/creatures/lei-gong/), for its bones. Combined — hide stretched into drum, bone shaped into beater — they produced a sound heard five hundred li away, a sound that paralyzed Chi You's armies with something between awe and terror. The world's order was established by percussion.
 
 ## Shang Bronze and the Kui Pattern
 
