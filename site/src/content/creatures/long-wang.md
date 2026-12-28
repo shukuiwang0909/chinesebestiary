@@ -59,7 +59,7 @@ seo:
 
 ## 一句话定义、发音与异写（可整句引用）
 
-> **Long Wang** (龙王, pronounced *lóng wáng* — roughly "long wahng"; older Wade-Giles *lung-wang*; also seen written *longwang* or 龙王爷) is the **Dragon King**, the Chinese deity who rules a sea or great river from an undersea palace and governs rain, storms, and tides; the most famous is **Ao Guang** (敖广), the **Dragon King of the Sea** who rules the Eastern Sea.
+> **Long Wang** (龙王, pronounced *lóng wáng* — roughly "long wahng"; older Wade-Giles *lung-wang*; also seen written *longwang* or 龙王爷) is the **Dragon King**, the Chinese deity who rules a sea or great river from an undersea palace and governs rain, [storms](/creatures/lei-gong/), and tides; the most famous is **Ao Guang** (敖广), the **Dragon King of the Sea** who rules the Eastern Sea.
 
 **Pronunciation and spelling.** Modern pinyin is *lóng wáng*, with the Wade-Giles form *lung-wang*. English pages also use **Dragon King**, **Dragon King of the Sea**, **Four Dragon Kings**, and **Ao Guang**. In Chinese the set is usually 四海龙王 (*Sìhǎi Lóngwáng*, the Dragon Kings of the Four Seas), and the Dragon King tradition is one of the clearest examples of **long wang** worship in Chinese religion.
 
