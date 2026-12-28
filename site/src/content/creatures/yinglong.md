@@ -58,7 +58,7 @@ The *Great Wilderness: East* plants a paradox at the northeast corner of the wor
 
 ## Wings on a Dragon
 
-Ying means to answer, to respond — the dragon that answers heaven's summons. His answering organ is the pair of great wings no other dragon in the Classic carries: the older Chinese dragon flies by magic, by storm, by will; Yinglong flies the way an obligation is fulfilled, visibly and on purpose. Later ages found the wings so defining that 'yinglong' became the ordinary literary word for a winged dragon of any kind, and painters gave the Ming encyclopedia its standard portrait of him — horned, clawed, and shouldered with pinions, coiling through cloud.
+Ying means to answer, to respond — the dragon that answers [heaven's summons](/creatures/jiutian-xuannu). His answering organ is the pair of great wings no other dragon in the Classic carries: the older Chinese dragon flies by magic, by storm, by will; Yinglong flies the way an obligation is fulfilled, visibly and on purpose. Later ages found the wings so defining that 'yinglong' became the ordinary literary word for a winged dragon of any kind, and painters gave the Ming encyclopedia its standard portrait of him — horned, clawed, and shouldered with pinions, coiling through cloud.
 
 ## River-Drawer of the Great Flood
 
