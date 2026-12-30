@@ -37,7 +37,7 @@ The nine-tailed fox weighs its options and takes note: this creature has no weak
 
 ## The Case for Nine-Tailed Fox
 
-The nine-tailed fox has been winning fights on this mountain for nine hundred years. The fight against the Zheng is just the latest version of a fight the fox has been running forever: *how do I survive the thing that could kill me?*
+The [nine-tailed fox](/creatures/nine-tailed-fox/) has been winning fights on this mountain for nine hundred years. The fight against the Zheng is just the latest version of a fight the fox has been running forever: *how do I survive the thing that could kill me?*
 
 The fox's answer is never: become stronger than the thing. The answer is: make the thing not want to fight you. Become something it doesn't recognize as prey. Become something it wants to protect. Become the environment itself, if necessary.
 
