@@ -17,7 +17,7 @@ seo:
 
 Strip away two thousand years of bronzeware symbolism and the Taotie is one thing: an eating machine with no off switch. The *Shanhaijing* gives it a human face, tiger fangs, human claws, and — crucially — **eyes beneath its forelegs**. Nothing ambushes it; the fox's entire toolkit of illusion, misdirection, and nine-tail feints is watched from four directions at once.
 
-Then there is the appetite. The Taotie swallowed people whole and was *still* not sated. It does not negotiate, it does not sleep on the decision, and it is immune to the only weapon the fox truly has — because you cannot charm a creature that does not want anything from you except your calories. Daji toppled a dynasty over years. The Taotie would have toppled Daji by Thursday.
+Then there is the appetite. The Taotie swallowed people whole and was *still* not sated. It does not negotiate, it does not sleep on the decision, and it is immune to the only weapon the fox truly has — because you cannot charm a creature that does not want anything from you except your calories. Daji — the [nine-tailed fox](/creatures/nine-tailed-fox/) wearing a queen's face — toppled a dynasty over years. The Taotie would have toppled Daji by Thursday.
 
 ## The Case for the Nine-Tailed Fox
 
