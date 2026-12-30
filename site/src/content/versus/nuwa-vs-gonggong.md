@@ -15,7 +15,7 @@ seo:
 
 ## The Case for Nüwa
 
-Nüwa's résumé ends with the sky intact. That is the operational bottom line of the *Huainanzi*'s account: she smelted five-colored stones and patched the breach in heaven, propped the four cardinal poles on a tortoise's legs, killed the black dragon that was ravaging the land, and dammed the floods with reed ash. The *Huainanzi*'s text does not mention a culprit — the sky simply collapsed, the way overstressed structures collapse, and Nüwa repaired it. She is the crisis manager who left the world in better condition than she found it.
+[Nüwa's](/creatures/nuwa/) résumé ends with the sky intact. That is the operational bottom line of the *Huainanzi*'s account: she smelted five-colored stones and patched the breach in heaven, propped the four cardinal poles on a tortoise's legs, killed the black dragon that was ravaging the land, and dammed the floods with reed ash. The *Huainanzi*'s text does not mention a culprit — the sky simply collapsed, the way overstressed structures collapse, and Nüwa repaired it. She is the crisis manager who left the world in better condition than she found it.
 
 Her power is structural: she is one of the few figures in Chinese mythology who both *made* the world (the human-creation tradition preserved in the *Fengsu Tongyi*) and *maintained* it. The sky-repair is not a battle — it is engineering, and Nüwa is its author. Where Gonggong creates a catastrophe from a personal defeat, Nüwa creates a solution from nothing but craft and will. The fire she used to smelt the stones; the tortoise she killed for its legs; the dragon she destroyed as a side-task — these are instruments of a thoroughgoing restoration that Gonggong's head-butt never deserved.
 
