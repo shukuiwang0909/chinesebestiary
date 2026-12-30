@@ -14,7 +14,7 @@ seo:
 
 ## The Pill That Existed Once
 
-The Queen Mother of the West (西王母) kept the elixir of immortality — but kept it carefully. The *Huainanzi*'s cosmological chapters describe it in passing: Yi, having shot the nine suns and cleared the six world-threatening monsters, climbed to the Kunlun mountains and requested the pill. The Queen Mother gave him one.
+[The Queen Mother of the West](/creatures/queen-mother-of-the-west/) (西王母) kept the elixir of immortality — but kept it carefully. The *Huainanzi*'s cosmological chapters describe it in passing: Yi, having shot the nine suns and cleared the six world-threatening monsters, climbed to the Kunlun mountains and requested the pill. The Queen Mother gave him one.
 
 One pill. The text does not say she had more. It says she gave him 不死之药 — medicine of not-dying — and implies, without stating, that the supply was extremely limited.
 

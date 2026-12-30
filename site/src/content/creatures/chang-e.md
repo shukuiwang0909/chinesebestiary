@@ -53,7 +53,7 @@ seo:
 
 ## The Theft
 
-The Huainanzi, compiled in the second century BCE, records the bare facts: Yi (Hou Yi) asked the Queen Mother of the West for the drug of immortality. His wife Heng'e — later called Chang'e — stole it and fled to the moon. The text says she was "melancholy and bereft" afterward. This is everything the earliest full narrative offers.
+The Huainanzi, compiled in the second century BCE, records the bare facts: Yi (Hou Yi) asked [the Queen Mother of the West](/creatures/queen-mother-of-the-west/) for the drug of immortality. His wife Heng'e — later called Chang'e — stole it and fled to the moon. The text says she was "melancholy and bereft" afterward. This is everything the earliest full narrative offers.
 
 The question the text refuses to answer — *why* she took the elixir — has generated two thousand years of interpretation. Two readings have survived in continuous tension.
 
