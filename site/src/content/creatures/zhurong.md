@@ -67,7 +67,7 @@ The Classic itself tells his family story twice, and the two versions do not agr
 
 ## Fire of the South, Ancestor of Chu
 
-The *Seasonal Rules* of the *Huainanzi* give him his full court: in the southern palace, wearing red, feeding on millet and mutton, the god of the summer months — when the ruler must honor the fire phase and forbid all executions that would chill the rising yang. His cult ran deepest in the south. The ruling house of Chu claimed Zhurong as its direct ancestor, and the state temple of the fire god at Danyang was among its holiest sites. Long after the rectifiers faded from state ceremony, Zhurong kept a hearthside post: later tradition installed him among the candidates for god of the kitchen stove — the most domestic of gods, descended from the brightest of offices.
+The *Seasonal Rules* of the *Huainanzi* give him his full court: in the southern palace, wearing red, feeding on millet and mutton, the god of the summer months — when the ruler must honor the fire phase and forbid all executions that would chill the rising yang. His cult ran deepest in the south. The ruling house of Chu claimed Zhurong as its direct ancestor, and the state temple of the fire god at Danyang was among its holiest sites. Long after the rectifiers faded from state ceremony, Zhurong kept a hearthside post: later tradition installed him among the candidates for god of the kitchen stove — the most domestic of gods, descended from the brightest of offices. Fire's loud counterpart in the sky's offices is [Lei Gong (雷公)](/creatures/lei-gong/), the Thunder Duke whose drums answer summer's heat with heaven's judgment.
 
 ## Modern Echoes
 
