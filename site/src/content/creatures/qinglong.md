@@ -58,7 +58,7 @@ The Azure Dragon's body is mapped across thirty-two asterisms in the eastern sky
 
 ## Not a Monster
 
-Chinese dragons are not the treasure-hoarding, fire-breathing enemies of the European tradition. They are transformative, benevolent, and associated with water — rain, rivers, the sea. The Azure Dragon in particular governs beneficial moisture: the spring rains that make crops possible, the rivers that carry commerce, the wells that sustain cities. Its anger is rare; its blessing is the default. This is why the dragon became the imperial symbol: not fearsome power over people but the power that makes life possible.
+Chinese dragons are not the treasure-hoarding, fire-breathing enemies of the European tradition. They are transformative, benevolent, and associated with water — rain, rivers, the sea. The Azure Dragon in particular governs beneficial moisture: the spring rains that make crops possible, the rivers that carry commerce, the wells that sustain cities. Its anger is rare; its blessing is the default. This is why the dragon became the imperial symbol: not fearsome power over people but the power that makes life possible. And at the head of water's divine administration stands the [Dragon King (龙王)](/creatures/long-wang/), the sea sovereign to whom the Azure Dragon's rains are finally accountable.
 
 ## East and Left
 
