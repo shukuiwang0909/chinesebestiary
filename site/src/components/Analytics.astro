@@ -1,12 +1,13 @@
 ---
 // Loads production-only analytics tags once per document. Renders no visible markup.
+// Ids come from static site code only (no API/DB dependency).
 ---
 <script>
   import { initAnalytics } from '../scripts/analytics';
-  import { siteConfig } from '../config/site';
+  import { analyticsTags } from '../config/site';
 
   try {
-    initAnalytics(siteConfig.analyticsTags);
+    initAnalytics(analyticsTags);
   } catch {
     // Analytics must never block page rendering.
   }
