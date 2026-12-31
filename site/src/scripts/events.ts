@@ -124,9 +124,12 @@ function sendToPlatforms(name: string, props: CleanEventProps): void {
     w.plausible(name, { props });
   }
 
-  if (typeof w.clarity === 'function') {
-    w.clarity('event', name);
-    w.clarity('set', 'funnel_step', name);
+  // Clarity calls must be literal and must never throw or block the POST.
+  try {
+    window.clarity?.("event", name);
+    window.clarity?.("set", "funnel_step", name);
+  } catch {
+    // Clarity absent or failing must not interrupt measurement.
   }
 }
 
