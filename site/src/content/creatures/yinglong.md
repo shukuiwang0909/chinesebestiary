@@ -66,7 +66,7 @@ His second career began in a commentary. The *Heavenly Questions* of the *Songs 
 
 ## Southbound
 
-The *Great Wilderness: North* closes the file with the matching notice: Yinglong had slain Chiyou, and had also slain Kuafu; thereupon he went away to dwell in the south — and for this the south receives much rain. The two passages bracket the whole map of the Classic: a war-dragon posted to the southern marches, raining on the rice country ever after. Later tradition settled him comfortably into the lineage of the dragon kings who answer a village's prayer with a storm, and the rain-effigies of the old rite became, in the end, the dragons painted on village rain altars to this day.
+The *Great Wilderness: North* closes the file with the matching notice: Yinglong had slain Chiyou, and had also slain Kuafu; thereupon he went away to dwell in the south — and for this the south receives much rain. The two passages bracket the whole map of the Classic: a war-dragon posted to the southern marches, raining on the rice country ever after. Later tradition settled him comfortably into the lineage of the [Dragon Kings (龙王)](/creatures/long-wang/) who answer a village's prayer with a storm, and the rain-effigies of the old rite became, in the end, the dragons painted on village rain altars to this day.
 
 ---
 
