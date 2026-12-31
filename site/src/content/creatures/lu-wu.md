@@ -42,7 +42,7 @@ seo:
   primary_keyword: "lu wu chinese mythology"
   secondary_keywords: ["lu wu kunlun guardian", "陆吾 shanhaijing", "kunlun mountain guardian china", "nine tailed tiger deity china", "shanhaijing kunlun mountain spirit", "lu wu nine tails"]
   meta_title: "Lu Wu (陆吾) — The Nine-Tailed Tiger Guardian of Kunlun Mountain"
-  meta_description: "Lu Wu has a tiger body with nine tails, a human face, and tiger claws. He governs Kunlun Mountain — Heaven's Lower Capital — and administers the nine divisions of the celestial sky. Original Shanhaijing source text."
+  meta_description: "Lu Wu has a tiger body, nine tails, and a human face, and governs Kunlun, Heaven's Lower Capital. Original Shanhaijing source text and translation."
   related_entries: ["queen-mother-of-the-west", "ying-zhao", "nine-tailed-fox", "qilin"]
 ---
 
