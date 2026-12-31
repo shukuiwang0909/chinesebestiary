@@ -155,6 +155,9 @@ function postEvent(payload: EventPayload): void {
 
 export function trackEvent(name: string, props: EventProps = {}): void {
   try {
+    window.clarity?.('event', name);
+    window.clarity?.('set', 'funnel_step', name);
+
     if (typeof window === 'undefined' || typeof document === 'undefined') return;
     if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) return;
 
