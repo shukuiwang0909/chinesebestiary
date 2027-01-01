@@ -112,6 +112,7 @@ To see where he sits against the beings he is so often confused with, open the c
 
 - [凶兽 Fierce Beasts](/creatures/?category=凶兽) — the category he is usually (mis)placed in.
 - [四凶 The Four Perils](/creatures/?category=四凶) — Hundun, Qiongqi, Taowu and Taotie, the beings he is not.
+- [jiufeng](/creatures/jiufeng/) — the nine-headed phoenix of the Utmost North, another storm-wind being of the northern wilderness.
 
 ---
 
