@@ -62,7 +62,7 @@ seo:
 
 ## A Minister of the Flood God
 
-Xiangliu's only recorded rank is a bureaucratic one: it is "a minister of Gong Gong" (共工之臣). Gong Gong — the water god who, in the *Huainanzi* (c. 139 BCE), fought Zhuanxu for the throne of Heaven and in defeat butted Mount Buzhou until the pillar of the sky snapped — fields in this creature something worse than a predator: a courtier of catastrophe. The Classic of Regions Beyond the Seas gives it nine heads that "feed from nine mountains," and the parallel passage of the Great Wilderness adds that those nine heads sit on a single serpent body "coiled in a ring upon itself," grazing the nine lands. One terse line of the original is the only portrait we get: nine heads with human faces, a snake's body, and green (九首人面，蛇身而青).
+Xiangliu's only recorded rank is a bureaucratic one: it is "a minister of [Gonggong](/creatures/gonggong/)" (共工之臣). Gong Gong — the water god who, in the *Huainanzi* (c. 139 BCE), fought Zhuanxu for the throne of Heaven and in defeat butted Mount Buzhou until the pillar of the sky snapped — fields in this creature something worse than a predator: a courtier of catastrophe. The Classic of Regions Beyond the Seas gives it nine heads that "feed from nine mountains," and the parallel passage of the Great Wilderness adds that those nine heads sit on a single serpent body "coiled in a ring upon itself," grazing the nine lands. One terse line of the original is the only portrait we get: nine heads with human faces, a snake's body, and green (九首人面，蛇身而青).
 
 ## The Blood That Ruined the Land
 
