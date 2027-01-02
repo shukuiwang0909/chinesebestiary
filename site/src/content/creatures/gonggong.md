@@ -54,28 +54,81 @@ dnd5e:
 seo:
   primary_keyword: "gonggong chinese god"
   secondary_keywords: ["gonggong water god", "gonggong smashed mount buzhou", "chinese flood god", "gonggong vs zhurong", "twelve ancestral witches"]
-  meta_title: "Gonggong (共工) — The Water God Who Smashed the Pillar of Heaven"
-  meta_description: "Gonggong (共工): the flood god who broke Mount Buzhou and tilted the sky. Original Shanhaijing genealogy, the Huainanzi catastrophe myth, his nine-headed minister Xiangliu, and lore."
+  meta_title: "Gonggong (共工) is the water god who smashed Mount Buzhou and tilted the sky."
+  meta_description: "Gonggong (共工) is the flood god of early Chinese myth: the Shanhaijing makes him the son of the fire god Zhurong and father of the earth god Houtu, and the Huainanzi credits him with smashing Mount Buzhou, breaking the pillar of heaven, and tilting the sky."
   related_entries: ["zhurong", "xiangliu", "houtu", "kua-fu"]
 ---
 
+## Who Is Gonggong? The One-Sentence Answer
+
+**Gonggong (共工) is the Chinese god of water and floods — son of the fire god Zhurong and father of the earth god Houtu in the Classic of Mountains and Seas, and, in the Huainanzi, the defeated contender who smashed Mount Buzhou, snapped the pillar of heaven, and tilted the whole sky.**
+
+## The Classical Passages, Line by Line
+
+The sources for everything above are short enough to quote in full. Here are the three key passages, broken into clauses with a line-by-line English translation.
+
+**1. The genealogy — Classic of Mountains and Seas, "Within the Seas" (海内经):**
+
+> 戏器生祝融，祝融降处于江水，生共工。
+> "Xiqi bore Zhurong; Zhurong descended and dwelt by the Jiang river; and he begot Gonggong." — the water god is here, startlingly, the *son* of the fire god, in the line of the Flame Emperor.
+
+> 共工生后土，后土生噎鸣，噎鸣生岁十有二。
+> "Gonggong begot Houtu; Houtu begot Yeming; and Yeming begot the twelve years." — Gonggong is the father of Houtu, the earth god; "the twelve years" are the twelve months of the annual cycle.
+
+**2. The catastrophe — Huainanzi (淮南子, c. 139 BCE), "Astral Patterns":**
+
+> 昔者共工与颛顼争为帝，怒而触不周之山，
+> "Long ago Gonggong fought with Zhuanxu for the throne of heaven; and in his rage he struck Mount Buzhou."
+
+> 天柱折，地维绝。
+> "The pillar of heaven snapped, and the mooring cords of earth tore."
+
+> 天倾西北，故日月星辰移焉；
+> "The sky tilted toward the northwest — and that is why the sun, the moon, and the stars shifted there."
+
+> 地不满东南，故水潦尘埃归焉。
+> "The earth sank in the southeast — and that is why the floodwaters and the silt of the world all run down to it."
+
+Note that this, Gonggong's single great scene, comes from the *Huainanzi*, not from the Classic of Mountains and Seas — the Classic records his family and his court but never once shows him acting.
+
+**3. The minister — Classic of Regions Beyond the Seas: North (海外北经):**
+
+> 共工之臣曰相柳氏，九首，以食于九山。
+> "Gonggong's minister was named Lord Xiangliu — with nine heads, feeding upon nine mountains." — the nine-headed serpent later slain by Yu the Great; see the full entry on [Xiangliu](/creatures/xiangliu/).
+
 ## A Son of Fire
 
-The *Classic of Regions Beyond the Seas: North* opens with his court: "Gonggong's minister was named Lord Xiangliu — with nine heads, feeding upon nine mountains." So the Classic's authors knew exactly who Gonggong was, yet in its whole vast circuit they never once show him acting. What they give instead is stranger: a family. The closing genealogy of the *Within the Seas* runs from the Flame Emperor down through Zhurong — the fire god — and Zhurong, descending to dwell by the Jiang river, begot Gonggong. The water god of China is, in the Classic's own arithmetic, the son of fire.
+The *Classic of Regions Beyond the Seas: North* opens with his court, quoted above. So the Classic's authors knew exactly who Gonggong was, yet in its whole vast circuit they never once show him acting. What they give instead is stranger: a family. The closing genealogy of the *Within the Seas* runs from the Flame Emperor down through Zhurong — the fire god — and Zhurong, descending to dwell by the Jiang river, begot Gonggong. The water god of China is, in the Classic's own arithmetic, the son of fire.
 
 ## The Mountain He Broke
 
-His one great scene belongs to the *Huainanzi*. Long ago, the text says, Gonggong fought with Zhuanxu for the sovereignty of the world. Defeated — and here every storyteller savors the sulk of a god who could not bear to lose — he butted Mount Buzhou in his rage. The pillar of heaven snapped; the earth's mooring cords tore; the sky tilted northwest, dragging the sun, moon, and stars after it, while the ground sank in the southeast, and all the waters and silt of the world ran down into the hollow. It is a myth doing triple duty: why heaven tilts, why every great Chinese river runs to the southeast, and why flood follows broken pride. Later tradition stitched the catastrophe into [Nüwa's sky-mending](/creatures/nuwa/) — the smash and the repair as a single disaster — but the *Huainanzi* tells each half separately, and the honest reader should too.
+His one great scene belongs to the *Huainanzi*, quoted line by line above. Defeated by Zhuanxu — and here every storyteller savors the sulk of a god who could not bear to lose — he butted Mount Buzhou in his rage, and the cosmos came apart at the seams. It is a myth doing triple duty: why heaven tilts, why every great Chinese river runs to the southeast, and why flood follows broken pride. Later tradition stitched the catastrophe into [Nüwa's sky-mending](/creatures/nuwa/) — the smash and the repair as a single disaster — but the *Huainanzi* tells each half separately, and the honest reader should too.
 
 ## Lord of Floods and His Court
 
-The *Zuo Zhuan* preserves the historical memory under the myth: there was a clan of Gonggong, said to have "regulated by water," and their chiefs figure among the failed contenders of the age of Yao — violent men, one nearly chosen as sovereign, all remembered for stirring floods and ruining the realm. The Classic gives the god his monstrous household: Xiangliu, the nine-headed minister whose appetite flattened nine mountains into swamp, and whose poisoned blood, after Yu the Great cut him down, rendered three whole valleys sterile. Father of the earth god Houtu, master of the nine-headed devourer, scapegoat of the Yellow River's annual tantrums — Gonggong is water at its most ungovernable. The storms that loose such floods have their own officer: [Lei Gong (雷公)](/creatures/lei-gong/), the Thunder Duke, drums the clouds open from the Thunder Marsh — the thunder that walks ahead of every deluge.
+The *Zuo Zhuan* preserves the historical memory under the myth: there was a clan of Gonggong, said to have "regulated by water," and their chiefs figure among the failed contenders of the age of Yao — violent men, one nearly chosen as sovereign, all remembered for stirring floods and ruining the realm. The Classic gives the god his monstrous household: Xiangliu, the nine-headed minister whose appetite flattened nine mountains into swamp, and whose poisoned blood, after Yu the Great cut him down, rendered whole valleys sterile — read the full account in the [Xiangliu](/creatures/xiangliu/) entry. Father of the earth god Houtu, master of the nine-headed devourer, scapegoat of the Yellow River's annual tantrums — Gonggong is water at its most ungovernable. The storms that loose such floods have their own officer: [Lei Gong (雷公)](/creatures/lei-gong/), the Thunder Duke, drums the clouds open from the Thunder Marsh — the thunder that walks ahead of every deluge.
 
 Where Gonggong is water without restraint, the faceless [hundun (混沌)](/creatures/hundun/) is form without shape — another primordial troublemaker in the old rosters, and a useful counterpart to the flood god's ungovernable element.
 
 ## Fire and Water
 
 Later ages could not leave father and son in peace. The five-phase scheme needed water's champion to stand against fire's, and so Gonggong and Zhurong were recast as natural enemies — a duel modern retellings render with relish, though no early text stages it. The Classic says something more interesting: that water descends from fire, that the flood god fathers the earth god, that destruction and stability are one bloodline. When the pillar broke, the waters ran southeast — and where they settled, silt became farmland, and the world, tilted and drowned and imperfect, became habitable. Every flood plain is, in the old reading, Gonggong's apology.
+
+## What Games and Media Took — and What They Invented
+
+Modern games, webnovels, and film kept the myth's load-bearing beams but freely redecorated the walls. The split:
+
+**Taken from the sources.** The flood-and-water domain, the feud with Zhuanxu over the throne, the smashed Mount Buzhou and the tilted sky, the serpent minister Xiangliu, and the scapegoat-of-floods personality all come straight from the *Huainanzi*, the *Shanhaijing*, and the *Zuo Zhuan*. Any retelling that uses these is standing on text.
+
+**Invented later.** The famous *duel with Zhurong* — the fire-versus-water showdown modern media loves — is a back-formation from the five-phase (五行) scheme; no early text stages the fight. The horned, serpent-tailed giant of modern illustration is late iconography layered onto a deity the *Huainanzi* never describes. And the "Twelve Ancestral Witches" (十二祖巫) system — which casts Gonggong as a primordial water *witch* ranked among twelve siblings — is pure 21st-century fiction.
+
+**One verifiable example.** The "Twelve Ancestral Witches" Gonggong can be checked at its source: the xianxia webnovel 《佛本是道》 (*Fo Ben Shi Dao*) by Meng Ru Shen Ji (梦入神机), serialized from 2006 on the Qidian platform, is the work that popularized the twelve-witch roster — including Gonggong as the water witch — across the entire 洪荒流 ("primordial chaos") genre. Search the novel's title on Qidian's catalog or any major Chinese ebook store and the publication record is directly confirmable; every game and comic that uses "twelve ancestral witches Gonggong" since is borrowing from this 2006 invention, not from any pre-modern text.
+
+## Finding Gonggong in the Bestiary
+
+- Browse the full [creature index](/creatures/) to compare Gonggong with the other water beings of the Classic.
+- Use the site-wide creature search below this article — it matches English names, pinyin, and Chinese characters; try *gong gong*, 共工, or *xiangliu*.
+- Continue with the related entries: [Xiangliu](/creatures/xiangliu/), his nine-headed minister; [Nüwa](/creatures/nuwa/), who mended the sky his rage broke; Houtu, his son the earth god; and Zhurong, his father the fire god.
 
 ---
 
