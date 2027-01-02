@@ -59,7 +59,7 @@ The *Classic of Mountains and Seas* mentions Nüwa exactly once, and the mention
 
 ## The Mending of the Sky
 
-The great rescue belongs to another book entirely. The *Huainanzi* (淮南子, presented to the Han court in 139 BCE) opens its "Discourse on the Obscure Sages" with a catastrophe: the four world-pillars shattered, the nine provinces split, unquenchable fire and unceasing flood. Nüwa's four counter-measures answer in order — five-colored stones to patch the sky, a giant turtle's legs to re-erect the pillars, a black dragon slain to save Ji province (冀州, the old heartland around the middle Yellow River), and reed ash heaped to stem the waters. A later annotator insists that the rulers of men afterward copied her deeds. The 1st-century CE skeptic Wang Chong already cites this account, so the myth was circulating early.
+The great rescue belongs to another book entirely. The *Huainanzi* (淮南子, presented to the Han court in 139 BCE) opens its "Discourse on the Obscure Sages" with a catastrophe: the four world-pillars shattered, the nine provinces split, unquenchable fire and unceasing flood — the wreckage left when the water god [Gonggong](/creatures/gonggong/), defeated by Zhuanxu, smashed Mount Buzhou in his rage. Nüwa's four counter-measures answer in order — five-colored stones to patch the sky, a giant turtle's legs to re-erect the pillars, a black dragon slain to save Ji province (冀州, the old heartland around the middle Yellow River), and reed ash heaped to stem the waters. A later annotator insists that the rulers of men afterward copied her deeds. The 1st-century CE skeptic Wang Chong already cites this account, so the myth was circulating early.
 
 ## Shaping Humanity from Earth
 
